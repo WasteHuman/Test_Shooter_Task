@@ -217,6 +217,7 @@ namespace Opsive.UltimateCharacterController.Items.Actions
         /// <param name="itemAbility">The item ability that is using the item.</param>
         public virtual void StartItemUse(ItemAbility useAbility)
         {
+            Debug.Log("Start using");
             // The use AnimatorAudioState is starting.
             m_UseAnimatorAudioStateSet.StartStopStateSelection(true);
             m_InUse = m_UseAnimatorAudioStateSet.NextState();
@@ -241,6 +242,8 @@ namespace Opsive.UltimateCharacterController.Items.Actions
                 if (m_CharacterUseAttribute != null) {
                     m_CharacterUseAttribute.Value -= m_CharacterUseAttributeAmount;
                 }
+
+            Debug.Log("Item used");
 #if ULTIMATE_CHARACTER_CONTROLLER_MULTIPLAYER
             }
 #endif
@@ -304,6 +307,7 @@ namespace Opsive.UltimateCharacterController.Items.Actions
         /// </summary>
         public virtual void StopItemUse()
         {
+            Debug.Log("Stop using");
             m_InUse = false;
             // The item has been used- inform the state set.
             m_UseAnimatorAudioStateSet.StartStopStateSelection(false);

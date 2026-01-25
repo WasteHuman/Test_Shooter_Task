@@ -1,0 +1,3749 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
+struct Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A;
+struct Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132;
+struct Dictionary_2_tB9BB81653059CFE25FF8A0450787046E2D7DF204;
+struct Dictionary_2_t11F72CCE6D530F6555B6C627635C6C24B781F4C4;
+struct Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA;
+struct Dictionary_2_t46262226BD05F4029478B2BB9E4D432CC7229F63;
+struct Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9;
+struct Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588;
+struct IEnumerable_1_t60509816D8966320E2A9660FC756B6C440ADFC50;
+struct IEnumerable_1_t3825B0CC58C3773A91DBA0B91A820BE4BF8D7E4A;
+struct IEqualityComparer_1_tAE94C8F24AD5B94D4EE85CA9FC59E3409D41CAF7;
+struct KeyCollection_t6D2707668CC28819DEC57D50E661839C7190175C;
+struct List_1_t8A1639802238DEF3222B6CBBC0DEF0B4B5F350EB;
+struct List_1_tB535C233D5241AB30DB8FE78B5BD37E0ED18D640;
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D;
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD;
+struct UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F;
+struct UnityAction_3_t2185EBBFE2640D7FCAA288284348F2461D16314E;
+struct UnityEvent_3_t70B10B97D390C54B78CC9272261A8614FEA69003;
+struct UnityEvent_3_tD7726133E725EC0542DE8E001F03AA7537C757AC;
+struct ValueCollection_t038245E04B5D2A80048D9F8021A23E69A0C9DBAA;
+struct ValueCollection_t467525098E8DA09652BF664A1D0C145106F500FE;
+struct EntryU5BU5D_t9230AA5F364C005090138E930C6F690ED9E78B0D;
+struct KeyValuePair_2U5BU5D_t45C118ABEFD967F9FD580DDB26666C5B7DA7B6B7;
+struct AbilityU5BU5D_tCE2A8EDF376D8D061B7D1168628EAA221C318ACB;
+struct BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct EffectU5BU5D_tE3A3D93A2206E6D0A9BF90893ECB24BF5CA461FD;
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF;
+struct HitboxU5BU5D_tB166E6DB797605E218759C5ACC973CAB1E5D33C4;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct ItemU5BU5D_t42C4623287253EC0C0FBC70CBDA16D3CC39DF418;
+struct ItemAbilityU5BU5D_tB267F3D884F1B7023E09B4965633D6439D116700;
+struct ItemDefinitionBaseU5BU5D_t629509713264728D2C135E319DF38ACD33A5ECB3;
+struct MovementTypeU5BU5D_t5BEA382E9FC4A55BFD762024C22C2EB4F4FA7589;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8;
+struct ScheduledEventBaseU5BU5D_t58F891672597B39C4DC7AD4314A3F716E89A98BE;
+struct SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88;
+struct StateU5BU5D_tEE270E79D5D3A85D68F89BC1E5C73DF7F057627C;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct EquipUnequipActionU5BU5D_t6DC81DA2B195BE5E4A6CCADC3FDE766E1FFF6A38;
+struct AbilityStarter_tD9D17790E840AF04544E86FB9D67E951E6BCA319;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883;
+struct AnimatorMonitor_t6C7FC53121D35C74F7B60094AF46CE1B0F396831;
+struct AnimatorMotion_tD41CAC3B902ACE8FC6E6B03D22B0FD2861330551;
+struct Attribute_tBB26AE9A1B50A0DDC232CC696F97F1CC4A7A59A2;
+struct AttributeManager_tC6191069BD08AF08F57130E3957C6A546077537E;
+struct AttributeModifier_tB40D8E8DA9976479ADC9C561B1841220F35A5B63;
+struct AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01;
+struct AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299;
+struct CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94;
+struct CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE;
+struct CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B;
+struct CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB;
+struct CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024;
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct DebugRaycast_t83D3BE59DF37ACA8E15CD47865D22E4C9CD9D562;
+struct Delegate_t;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct Effect_tCA6950BEBD3A19356A66CF9105323712C0E1F574;
+struct EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C;
+struct EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659;
+struct EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89;
+struct EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8;
+struct EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520;
+struct ExampleGameController_t9574E8609BB0E05A11F632B947262B3AB22C66E7;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct Health_t649A0DE35B5DF024967116DC4E4956CCB2673886;
+struct HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2;
+struct IForceObject_t6D390E8CC140F51903D69099C73FA5620631B06F;
+struct ILookSource_tF35560C2C13B694908DE431A4B72B2E64F96EF37;
+struct InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66;
+struct InvokableCallList_t309E1C8C7CE885A0D2F98C84CEA77A8935688382;
+struct ItemEquipVerifier_tC629DC9F5C56BF7E182C5BB8311FF65FB99E7566;
+struct ItemSetManagerBase_t4B1088A3FA264D82CF2D40540AD2D79CE0EB9A5E;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct MoveTowards_t9233D7CF3BB2D06C516F5EA17215A74A747F6201;
+struct MovementType_tABAABE3DAC156A1C8726B45BBC5EC650036529BF;
+struct NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct PersistentCallGroup_tB826EDF15DC80F71BCBCD8E410FD959A04C33F25;
+struct Rigidbody_t268697F5A994213ED97393309870968BC1C7393C;
+struct Serialization_tC25153FAFACB3A300E231A27EDA6F99B8ACC8000;
+struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99;
+struct String_t;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014;
+struct UnityAbilityBoolEvent_t44B33D93826E4951EFF41811DE8743F575D80D2C;
+struct UnityBoolEvent_t7A9ED47A3EF8C7CF6D4F725111852661D9E2F600;
+struct UnityFloatEvent_tE4EFC3748D415D5BF66A0EC620A4801DEC68D8B0;
+struct UnityFloatVector3Vector3GameObjectEvent_t2F906B082AD586E728B62FABCEE2554616F4C306;
+struct UnityItemAbilityBoolEvent_t21DA60611D5D52D46681F3B95763FD0904723EAF;
+struct UnityMovementTypeBoolEvent_t4C9071A9374FB50F14DF95DAA2E1C39F47F018C6;
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E;
+struct UnityTransformEvent_t5D3F29F7E3DBE8FD5F69D8DF30F08C12F08DA981;
+struct UnityVector3Vector3GameObjectEvent_t28B05EE98892B54B0776EDD956D1B827C5E70364;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct RaycastHitComparer_tF93D40633775F3247CC31C929E0BB98DA01EB5D0;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____9E90DEE7628A8588BF6F16D9286E3F73EF6DB3EA5AAE7333BAFA3F4753A858D1_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____C618D80E7D46D2032F93422D9520A429F5B4D998868860BD65928516706FE52A_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral1592C95E573E1B66F6FCAC6045C291D442EFDCA3;
+IL2CPP_EXTERN_C String_t* _stringLiteral1BE54CB0CE2D07E2038ECDB39481678D8DF4948F;
+IL2CPP_EXTERN_C String_t* _stringLiteral395A4A6CBD4C5CA224E59B309C86E345C322E556;
+IL2CPP_EXTERN_C String_t* _stringLiteral4A2BADFDBA7F33C0F3AFDB0884645AEC517E0213;
+IL2CPP_EXTERN_C String_t* _stringLiteral665990B01C86210A2BB6B573DFFBCF5439891E76;
+IL2CPP_EXTERN_C String_t* _stringLiteral9FF34CEB8F38F703A61D6E44B2470296B30CEEBC;
+IL2CPP_EXTERN_C String_t* _stringLiteralE3C12732F7EAE3AA796D6162549EE3411A862736;
+IL2CPP_EXTERN_C String_t* _stringLiteralFBC1FBDF3F91C0637B6624C6C526B3718C7E46A2;
+IL2CPP_EXTERN_C const RuntimeMethod* CharacterViewModel_HandleEquippedItem_mEE7CD7E6CFA38C5CDAC07CA11FD68B5AF56EC61F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisCharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94_m35F205F3256414076B8B323474773542C8C64839_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisHealth_t649A0DE35B5DF024967116DC4E4956CCB2673886_m9991E1DFD87BEC3B5C4B2FBBEFE6C05839FFE3E6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisNavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F_m45B783D78932EFB8409019F84FED6DF3A492F16F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Remove_m12E336D9093075EAEAAA1D6F5BD190BC8702C788_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_mE9A40D292C64AF71CEAFA527D830180A7401DE2C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_get_Count_m2A585AB54CC6ABAAF264A6F399C7EA0F27E505B4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_get_Values_m6B5232BE8D606B74B17F018FAFBEA6C2CACAD45B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_mC349C14E1B0BA1FA11265C92F4BAA173B8AACA02_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EnemyModel_HandleChangedHealth_m7381DEA0C8D229FF29D81EB74AF146C3E7BCF180_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EnemyModel_HandleEnemyDied_m63A87C7FE2E9B7340AD09CFD905563D824BD9E3E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EnemyView_HandleEnemyDeathEvent_mFC177BF23424A7C7D70F776EDBAF61A0308B06E4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_ToList_TisKeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24_mBE91BEDE1247D44D758644402BEF57BAA857804F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_m44DDCCF5BE076EE01A43CD06C9A0E9BA1919773E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_m80039C1DE81518E308C7371E3633012F0C29E5E3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_m3CEC6F2A8042457C9EA9FA3876701292414AAAD4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_mA969B7323A46F0D74968AED96CEC878F0CACC066_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_m2385E018F3FC0FF1860D80E4A6FFD81BBF98C9A1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_m42793E4968C2D3CA6C656E156663408602E4D37A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ExampleGameController_HandleEnemyDeathEvent_m0F72C370F3BEF08FF7B7949F3C77E428E661B973_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponent_TisCharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94_mF8F2771D3184944DF4FDCE3075AFB6661031E5B5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_TryGetComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m505342760374F6A1C8B06DA558E592B90512F50C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* KeyValuePair_2_get_Key_m9823BF7D2D7CBA27D8776A5075DB3C9AC50497C0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_GetEnumerator_mA73272E8E0958372DEBEDF35B986AD4569E1FEE7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_Instantiate_TisEnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8_m9A4A4189B87073A7834B2B2EC8F9585597C3A873_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UltimateCharacterLocomotion_GetAbility_TisEquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520_mB3ED882E1215F8B6A1819CAE7B9242901F576353_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_3_AddListener_m92DD6D71630C9BCE699232200DE50273BB143D71_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UnityEvent_3_RemoveListener_m498EA27CD817C72527587B1A7D4747D2444326A5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ValueCollection_GetEnumerator_m7C5B56B74B6DE229D0490ECF84659238C0080D82_RuntimeMethod_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_tBB65183F1134474D09FF49B95625D25472B9BA8B 
+{
+};
+struct Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t9230AA5F364C005090138E930C6F690ED9E78B0D* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_t6D2707668CC28819DEC57D50E661839C7190175C* ____keys;
+	ValueCollection_t467525098E8DA09652BF664A1D0C145106F500FE* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tB535C233D5241AB30DB8FE78B5BD37E0ED18D640  : public RuntimeObject
+{
+	KeyValuePair_2U5BU5D_t45C118ABEFD967F9FD580DDB26666C5B7DA7B6B7* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD  : public RuntimeObject
+{
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct ValueCollection_t467525098E8DA09652BF664A1D0C145106F500FE  : public RuntimeObject
+{
+	Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* ____dictionary;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA  : public RuntimeObject
+{
+};
+struct CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B  : public RuntimeObject
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ____character;
+	int32_t ____itemIndex;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnItemEquipped;
+};
+struct CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024  : public RuntimeObject
+{
+	CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* ____model;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnItemEquipped;
+};
+struct EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C  : public RuntimeObject
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ____player;
+	NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* ____agent;
+};
+struct EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659  : public RuntimeObject
+{
+	float ____damage;
+	float ____attackInterval;
+	float ____attackRadius;
+	float ____lastAttackTime;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ____player;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ____enemy;
+};
+struct EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89  : public RuntimeObject
+{
+	String_t* ____name;
+	HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* ____healthSystem;
+	EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* ____enemyAI;
+	EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* ____enemyDamage;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___EnemyDied;
+};
+struct HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2  : public RuntimeObject
+{
+	float ____maxHealth;
+	float ____currentHealth;
+	Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* ___HealthChaged;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___EnemyDied;
+};
+struct ItemExtensions_tBF053DD7010282002C70DFC1FD6EE24F830FAD14  : public RuntimeObject
+{
+};
+struct StateObject_tA78A3CC7AC99F530A8AE019745B9D0BAD3072754  : public RuntimeObject
+{
+	StateU5BU5D_tEE270E79D5D3A85D68F89BC1E5C73DF7F057627C* ___m_States;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8  : public RuntimeObject
+{
+	InvokableCallList_t309E1C8C7CE885A0D2F98C84CEA77A8935688382* ___m_Calls;
+	PersistentCallGroup_tB826EDF15DC80F71BCBCD8E410FD959A04C33F25* ___m_PersistentCalls;
+	bool ___m_CallsDirty;
+};
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct Enumerator_t44124D16E0B2F7308FF4069BE06369B5A83896EB 
+{
+	Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* ____dictionary;
+	int32_t ____index;
+	int32_t ____version;
+	RuntimeObject* ____currentValue;
+};
+struct Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272 
+{
+	Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* ____dictionary;
+	int32_t ____index;
+	int32_t ____version;
+	EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* ____currentValue;
+};
+struct KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 
+{
+	RuntimeObject* ___key;
+	RuntimeObject* ___value;
+};
+struct KeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24 
+{
+	String_t* ___key;
+	EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* ___value;
+};
+struct UnityEvent_3_t70B10B97D390C54B78CC9272261A8614FEA69003  : public UnityEventBase_t4968A4C72559F35C0923E4BD9C042C3A842E1DB8
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___m_InvokeArray;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB 
+{
+	int32_t ___m_Mask;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Scene_tA1DC762B79745EB5140F054C884855B922318356 
+{
+	int32_t ___m_Handle;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D295_t57F2983C5F882DD8EAAECF81F3DDDB9A4527E862 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D295_t57F2983C5F882DD8EAAECF81F3DDDB9A4527E862__padding[295];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D599_t56C31538DBB2E0A82D4FE28D9554337C125E09AF 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D599_t56C31538DBB2E0A82D4FE28D9554337C125E09AF__padding[599];
+	};
+};
+#pragma pack(pop, tp)
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E 
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___FilePathsData;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	bool ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct Enumerator_t81E3046D0BB629D86FAC325CBBF319731C3E36A4 
+{
+	List_1_t8A1639802238DEF3222B6CBBC0DEF0B4B5F350EB* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 ____current;
+};
+struct Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F 
+{
+	List_1_tB535C233D5241AB30DB8FE78B5BD37E0ED18D640* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	KeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24 ____current;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct KeyCode_t75B9ECCC26D858F55040DDFF9523681E996D17E9 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Direction;
+};
+struct RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Point;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Normal;
+	uint32_t ___m_FaceID;
+	float ___m_Distance;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_UV;
+	int32_t ___m_Collider;
+};
+struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
+{
+	intptr_t ___value;
+};
+struct UnityVector3Vector3GameObjectEvent_t28B05EE98892B54B0776EDD956D1B827C5E70364  : public UnityEvent_3_t70B10B97D390C54B78CC9272261A8614FEA69003
+{
+};
+struct AbilityBoolOverride_tBCC7DD3EDBFF3DE31AB60E07B54C9BF7A1A8F19D 
+{
+	int32_t ___value__;
+};
+struct AbilityStartType_t0F52B817D7C691A62AEA23890A3009AF34442333 
+{
+	int32_t ___value__;
+};
+struct AbilityStopType_t6EF0F84D3E2505F102B96560CBDE4BEDA40C470E 
+{
+	int32_t ___value__;
+};
+struct AutoEquipType_tDBA2517C8A388CC35F5A93D77ADBF212A36BD3FA 
+{
+	int32_t ___value__;
+};
+struct UpdateLocation_t5535D0AE166FB93BA09AE5FB8C7ED7BD179931C1 
+{
+	int32_t ___value__;
+};
+struct Ability_t645C58C1A7412DE35745543AE834273804BC2B1F  : public StateObject_tA78A3CC7AC99F530A8AE019745B9D0BAD3072754
+{
+	bool ___m_Enabled;
+	int32_t ___m_StartType;
+	int32_t ___m_StopType;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___m_InputNames;
+	float ___m_LongPressDuration;
+	bool ___m_WaitForLongPressRelease;
+	Serialization_tC25153FAFACB3A300E231A27EDA6F99B8ACC8000* ___m_StarterData;
+	AttributeModifier_tB40D8E8DA9976479ADC9C561B1841220F35A5B63* ___m_AttributeModifier;
+	String_t* ___m_State;
+	bool ___m_StateAppendItemIdentifierName;
+	int32_t ___m_AbilityIndexParameter;
+	AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* ___m_StartAudioClipSet;
+	AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* ___m_StopAudioClipSet;
+	bool ___m_AllowPositionalInput;
+	bool ___m_AllowRotationalInput;
+	int32_t ___m_UseGravity;
+	int32_t ___m_UseRootMotionPosition;
+	int32_t ___m_UseRootMotionRotation;
+	int32_t ___m_DetectHorizontalCollisions;
+	int32_t ___m_DetectVerticalCollisions;
+	AnimatorMotion_tD41CAC3B902ACE8FC6E6B03D22B0FD2861330551* ___m_AnimatorMotion;
+	String_t* ___m_StartEffectName;
+	int32_t ___m_StartEffectIndex;
+	int32_t ___m_AllowEquippedSlotsMask;
+	ItemDefinitionBaseU5BU5D_t629509713264728D2C135E319DF38ACD33A5ECB3* ___m_AllowItemDefinitions;
+	bool ___m_ImmediateUnequip;
+	bool ___m_ReequipSlots;
+	String_t* ___m_AbilityMessageText;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_AbilityMessageIcon;
+	UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* ___m_CharacterLocomotion;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Transform;
+	AnimatorMonitor_t6C7FC53121D35C74F7B60094AF46CE1B0F396831* ___m_AnimatorMonitor;
+	CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE* ___m_CharacterLayerManager;
+	InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66* ___m_Inventory;
+	bool ___m_CheckForAbilityMessage;
+	bool ___m_AbilityMessageCanStart;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___m_ButtonUp;
+	int32_t ___m_Index;
+	int32_t ___m_ActiveIndex;
+	int32_t ___m_InputIndex;
+	float ___m_InputAxisValue;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___m_ActiveInput;
+	float ___m_StartTime;
+	int32_t ___m_ActiveCount;
+	Effect_tCA6950BEBD3A19356A66CF9105323712C0E1F574* ___m_StartEffect;
+	AbilityStarter_tD9D17790E840AF04544E86FB9D67E951E6BCA319* ___m_Starter;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___m_StartAudioSource;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87  : public MulticastDelegate_t
+{
+};
+struct Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A  : public MulticastDelegate_t
+{
+};
+struct Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132  : public MulticastDelegate_t
+{
+};
+struct UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F  : public MulticastDelegate_t
+{
+};
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
+{
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct ItemAbility_t97553773DD408DB68A3DFDA10A79DD48B50EC231  : public Ability_t645C58C1A7412DE35745543AE834273804BC2B1F
+{
+	int32_t ___m_ItemStateIndex;
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct ItemSetAbilityBase_t5070E1FA244E9F623A9DB9CE740E114F17CC54E7  : public ItemAbility_t97553773DD408DB68A3DFDA10A79DD48B50EC231
+{
+	uint32_t ___m_ItemSetCategoryID;
+	EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* ___m_EquipUnequipItemAbility;
+	ItemSetManagerBase_t4B1088A3FA264D82CF2D40540AD2D79CE0EB9A5E* ___m_ItemSetManager;
+	int32_t ___m_ItemSetCategoryIndex;
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* ____viewModel;
+};
+struct DebugRaycast_t83D3BE59DF37ACA8E15CD47865D22E4C9CD9D562  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	float ____range;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ____impactLayers;
+};
+struct EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* ____model;
+	Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* ____health;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___EnemyDeathEvent;
+};
+struct EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520  : public ItemSetAbilityBase_t5070E1FA244E9F623A9DB9CE740E114F17CC54E7
+{
+	int32_t ___m_AutoEquip;
+	int32_t ___m_EquipItemStateIndex;
+	int32_t ___m_UnequipItemStateIndex;
+	int32_t ___m_AimItemSubstateIndexAddition;
+	bool ___m_StartEquipUnequip;
+	int32_t ___m_StartEquipUnequipIndex;
+	int32_t ___m_ActiveItemSetIndex;
+	int32_t ___m_PrevActiveItemSetIndex;
+	EquipUnequipActionU5BU5D_t6DC81DA2B195BE5E4A6CCADC3FDE766E1FFF6A38* ___m_EquipUnequipActions;
+	ItemU5BU5D_t42C4623287253EC0C0FBC70CBDA16D3CC39DF418* ___m_EquipItems;
+	ItemU5BU5D_t42C4623287253EC0C0FBC70CBDA16D3CC39DF418* ___m_UnequipItems;
+	ScheduledEventBaseU5BU5D_t58F891672597B39C4DC7AD4314A3F716E89A98BE* ___m_ItemEvents;
+	bool ___m_CanEquip;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___m_EquippingItems;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___m_UnequippingItems;
+	Dictionary_2_t11F72CCE6D530F6555B6C627635C6C24B781F4C4* ___m_InventoryAmount;
+	bool ___m_ImmediateEquipUnequip;
+	bool ___m_PlayEquipAudio;
+	bool ___m_Aiming;
+};
+struct ExampleGameController_t9574E8609BB0E05A11F632B947262B3AB22C66E7  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ____itemIndex;
+	CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* ____cameraController;
+	CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* ____characterView;
+	EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* ____enemyViewPrefab;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ____enemySpawnPoint;
+	int32_t ____enemyCount;
+	List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ____namesForEnemy;
+	float ____maxEnemyHealth;
+	bool ____allowEnemySpawn;
+	Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* ____enemies;
+};
+struct StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	StateU5BU5D_tEE270E79D5D3A85D68F89BC1E5C73DF7F057627C* ___m_States;
+};
+struct CharacterLocomotion_t6FCD9F784CF82DD7D577575195F9774EFFDD723C  : public StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9
+{
+	bool ___m_UseRootMotionPosition;
+	float ___m_RootMotionSpeedMultiplier;
+	float ___m_RootMotionAirForceMultiplier;
+	bool ___m_UseRootMotionRotation;
+	float ___m_RootMotionRotationMultiplier;
+	float ___m_MotorRotationSpeed;
+	float ___m_Mass;
+	float ___m_SkinWidth;
+	float ___m_SlopeLimit;
+	float ___m_MaxStepHeight;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MotorAcceleration;
+	float ___m_MotorDamping;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MotorAirborneAcceleration;
+	float ___m_MotorAirborneDamping;
+	float ___m_MotorBackwardsMultiplier;
+	float ___m_PreviousAccelerationInfluence;
+	bool ___m_AdjustMotorForceOnSlope;
+	float ___m_MotorSlopeForceUp;
+	float ___m_MotorSlopeForceDown;
+	float ___m_ExternalForceDamping;
+	float ___m_ExternalForceAirDamping;
+	bool ___m_StickToGround;
+	float ___m_Stickiness;
+	float ___m_TimeScale;
+	bool ___m_UseGravity;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_GravityDirection;
+	float ___m_GravityMagnitude;
+	bool ___m_DetectHorizontalCollisions;
+	bool ___m_DetectVerticalCollisions;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___m_ColliderLayerMask;
+	int32_t ___m_MaxCollisionCount;
+	int32_t ___m_MaxSoftForceFrames;
+	int32_t ___m_RotationCollisionCheckCount;
+	int32_t ___m_MaxOverlapIterations;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___m_WallGlideCurve;
+	float ___m_WallBounceModifier;
+	bool ___m_StickToMovingPlatform;
+	float ___m_MovingPlatformSeperationVelocity;
+	float ___m_MinHorizontalMovingPlatformStickSpeed;
+	float ___m_MovingPlatformForceDamping;
+	TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* ___m_SmoothedBones;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Transform;
+	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___m_Rigidbody;
+	AnimatorMonitor_t6C7FC53121D35C74F7B60094AF46CE1B0F396831* ___m_AnimatorMonitor;
+	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___m_Colliders;
+	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___m_IgnoredColliders;
+	int32_t ___m_ColliderCount;
+	int32_t ___m_IgnoredColliderCount;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___m_ColliderGameObjects;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___m_IgnoredColliderGameObjects;
+	CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE* ___m_CharacterLayerManager;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_GroundRaycastHit;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_GroundRaycastOrigin;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_GroundHitTransform;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_HorizontalRaycastHit;
+	RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8* ___m_RaycastHits;
+	RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8* ___m_CombinedRaycastHits;
+	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___m_OverlapColliderHit;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_BlankRaycastHit;
+	Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 ___m_SlopeRay;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_RaycastHit;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Up;
+	float ___m_Height;
+	float ___m_Radius;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MotorThrottle;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_MotorRotation;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_PrevMotorRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MoveDirection;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_Torque;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PrevPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Velocity;
+	bool ___m_CheckRotationCollision;
+	bool ___m_AllowUseGravity;
+	bool ___m_ForceUseGravity;
+	bool ___m_AllowRootMotionPosition;
+	bool ___m_AllowRootMotionRotation;
+	bool ___m_ForceRootMotionPosition;
+	bool ___m_ForceRootMotionRotation;
+	bool ___m_AllowHorizontalCollisionDetection;
+	bool ___m_ForceHorizontalCollisionDetection;
+	bool ___m_AllowVerticalCollisionDetection;
+	bool ___m_ForceVerticalCollisionDetection;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_AnimatorDeltaPosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_AnimatorDeltaRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_LocalRootMotionForce;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_LocalRootMotionRotation;
+	float ___m_SlopeFactor;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_ExternalForce;
+	float ___m_GravityAmount;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_SoftForceFrames;
+	RaycastHitComparer_tF93D40633775F3247CC31C929E0BB98DA01EB5D0* ___m_RaycastHitComparer;
+	Dictionary_2_t46262226BD05F4029478B2BB9E4D432CC7229F63* ___m_ColliderIndexMap;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_ColliderLayers;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_IgnoredColliderLayers;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_InputVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_DeltaRotation;
+	bool ___m_Grounded;
+	bool ___m_CollisionLayerEnabled;
+	bool ___m_AlignToGravity;
+	bool ___m_SmoothGravityYawDelta;
+	bool ___m_ManualMove;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Platform;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PlatformRelativePosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_PlatformRotationOffset;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_PlatformTorque;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PlatformMovement;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PlatformVelocity;
+	bool ___m_GroundedMovingPlatform;
+	bool ___m_PlatformOverride;
+};
+struct Health_t649A0DE35B5DF024967116DC4E4956CCB2673886  : public StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9
+{
+	bool ___m_Invincible;
+	float ___m_TimeInvincibleAfterSpawn;
+	String_t* ___m_HealthAttributeName;
+	String_t* ___m_ShieldAttributeName;
+	HitboxU5BU5D_tB166E6DB797605E218759C5ACC973CAB1E5D33C4* ___m_Hitboxes;
+	int32_t ___m_MaxHitboxCollisionCount;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___m_SpawnedObjectsOnDeath;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___m_DestroyedObjectsOnDeath;
+	bool ___m_DeactivateOnDeath;
+	float ___m_DeactivateOnDeathDelay;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___m_DeathLayer;
+	AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* ___m_TakeDamageAudioClipSet;
+	AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* ___m_HealAudioClipSet;
+	AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* ___m_DeathAudioClipSet;
+	UnityFloatVector3Vector3GameObjectEvent_t2F906B082AD586E728B62FABCEE2554616F4C306* ___m_OnDamageEvent;
+	UnityFloatEvent_tE4EFC3748D415D5BF66A0EC620A4801DEC68D8B0* ___m_OnHealEvent;
+	UnityVector3Vector3GameObjectEvent_t28B05EE98892B54B0776EDD956D1B827C5E70364* ___m_OnDeathEvent;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Transform;
+	RuntimeObject* ___m_ForceObject;
+	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___m_Rigidbody;
+	AttributeManager_tC6191069BD08AF08F57130E3957C6A546077537E* ___m_AttributeManager;
+	Attribute_tBB26AE9A1B50A0DDC232CC696F97F1CC4A7A59A2* ___m_HealthAttribute;
+	Attribute_tBB26AE9A1B50A0DDC232CC696F97F1CC4A7A59A2* ___m_ShieldAttribute;
+	float ___m_SpawnTime;
+	int32_t ___m_AliveLayer;
+	Dictionary_2_tB9BB81653059CFE25FF8A0450787046E2D7DF204* ___m_ColliderHitboxMap;
+	RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8* ___m_RaycastHits;
+	RaycastHitComparer_tF93D40633775F3247CC31C929E0BB98DA01EB5D0* ___m_RaycastHitComparer;
+};
+struct CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94  : public Health_t649A0DE35B5DF024967116DC4E4956CCB2673886
+{
+	bool ___m_ApplyFallDamage;
+	float ___m_MinFallDamageHeight;
+	float ___m_MinFallDamage;
+	float ___m_MaxFallDamage;
+	float ___m_DeathHeight;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___m_DamageCurve;
+	String_t* ___m_DamagedEffectName;
+	int32_t ___m_DamagedEffectIndex;
+	UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* ___m_CharacterLocomotion;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___m_ColliderGameObjects;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_ColliderLayers;
+	Effect_tCA6950BEBD3A19356A66CF9105323712C0E1F574* ___m_DamagedEffect;
+};
+struct UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014  : public CharacterLocomotion_t6FCD9F784CF82DD7D577575195F9774EFFDD723C
+{
+	int32_t ___m_UpdateLocation;
+	String_t* ___m_FirstPersonStateName;
+	String_t* ___m_ThirdPersonStateName;
+	String_t* ___m_MovingStateName;
+	String_t* ___m_AirborneStateName;
+	String_t* ___m_MovementTypeFullName;
+	String_t* ___m_FirstPersonMovementTypeFullName;
+	String_t* ___m_ThirdPersonMovementTypeFullName;
+	float ___m_YawMultiplier;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_MovementTypeData;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_AbilityData;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_ItemAbilityData;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_EffectData;
+	UnityMovementTypeBoolEvent_t4C9071A9374FB50F14DF95DAA2E1C39F47F018C6* ___m_OnMovementTypeActiveEvent;
+	UnityAbilityBoolEvent_t44B33D93826E4951EFF41811DE8743F575D80D2C* ___m_OnAbilityActiveEvent;
+	UnityItemAbilityBoolEvent_t21DA60611D5D52D46681F3B95763FD0904723EAF* ___m_OnItemAbilityActiveEvent;
+	UnityBoolEvent_t7A9ED47A3EF8C7CF6D4F725111852661D9E2F600* ___m_OnGroundedEvent;
+	UnityFloatEvent_tE4EFC3748D415D5BF66A0EC620A4801DEC68D8B0* ___m_OnLandEvent;
+	UnityFloatEvent_tE4EFC3748D415D5BF66A0EC620A4801DEC68D8B0* ___m_OnChangeTimeScaleEvent;
+	UnityTransformEvent_t5D3F29F7E3DBE8FD5F69D8DF30F08C12F08DA981* ___m_OnChangeMovingPlatformsEvent;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___m_Animator;
+	int32_t ___m_KinematicObjectIndex;
+	float ___m_MaxHeight;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MaxHeightPosition;
+	float ___m_YawAngle;
+	float ___m_PrevPlatformYawOffset;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_RawInputVector;
+	bool ___m_Moving;
+	bool ___m_MovingParameter;
+	RuntimeObject* ___m_LookSource;
+	MovementTypeU5BU5D_t5BEA382E9FC4A55BFD762024C22C2EB4F4FA7589* ___m_MovementTypes;
+	AbilityU5BU5D_tCE2A8EDF376D8D061B7D1168628EAA221C318ACB* ___m_Abilities;
+	AbilityU5BU5D_tCE2A8EDF376D8D061B7D1168628EAA221C318ACB* ___m_ActiveAbilities;
+	int32_t ___m_ActiveAbilityCount;
+	bool ___m_DirtyAbilityParameter;
+	MoveTowards_t9233D7CF3BB2D06C516F5EA17215A74A747F6201* ___m_MoveTowardsAbility;
+	ItemEquipVerifier_tC629DC9F5C56BF7E182C5BB8311FF65FB99E7566* ___m_ItemEquipVerifierAbility;
+	ItemAbilityU5BU5D_tB267F3D884F1B7023E09B4965633D6439D116700* ___m_ItemAbilities;
+	ItemAbilityU5BU5D_tB267F3D884F1B7023E09B4965633D6439D116700* ___m_ActiveItemAbilities;
+	int32_t ___m_ActiveItemAbilityCount;
+	bool ___m_DirtyItemAbilityParameter;
+	EffectU5BU5D_tE3A3D93A2206E6D0A9BF90893ECB24BF5CA461FD* ___m_Effects;
+	EffectU5BU5D_tE3A3D93A2206E6D0A9BF90893ECB24BF5CA461FD* ___m_ActiveEffects;
+	int32_t ___m_ActiveEffectCount;
+	Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* ___m_MovementTypeNameMap;
+	MovementType_tABAABE3DAC156A1C8726B45BBC5EC650036529BF* ___m_MovementType;
+	bool ___m_FirstPersonPerspective;
+	bool ___m_Alive;
+	bool ___m_Aiming;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_AbilityMotor;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_ItemSlotStateIndex;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_ItemSlotSubstateIndex;
+};
+struct List_1_tB535C233D5241AB30DB8FE78B5BD37E0ED18D640_StaticFields
+{
+	KeyValuePair_2U5BU5D_t45C118ABEFD967F9FD580DDB26666C5B7DA7B6B7* ___s_emptyArray;
+};
+struct List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_StaticFields
+{
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___s_emptyArray;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D599_t56C31538DBB2E0A82D4FE28D9554337C125E09AF ___9E90DEE7628A8588BF6F16D9286E3F73EF6DB3EA5AAE7333BAFA3F4753A858D1;
+	__StaticArrayInitTypeSizeU3D295_t57F2983C5F882DD8EAAECF81F3DDDB9A4527E862 ___C618D80E7D46D2032F93422D9520A429F5B4D998868860BD65928516706FE52A;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_2__ctor_m8DB7FCC3AD997F665B9CD9BEC16DD4A0BA4BE89D_gshared (Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAction_3__ctor_mCDD6AC8D9457FFC72A03CC0C43CD4426AE7C9CE7_gshared (UnityAction_3_t2185EBBFE2640D7FCAA288284348F2461D16314E* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEvent_3_RemoveListener_m6ED85375D8C7461DAA01AD850EBDC7E2D0678018_gshared (UnityEvent_3_tD7726133E725EC0542DE8E001F03AA7537C757AC* __this, UnityAction_3_t2185EBBFE2640D7FCAA288284348F2461D16314E* ___0_call, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityEvent_3_AddListener_mFC57F167270702E94F06AAA311BFFE61999F3B4D_gshared (UnityEvent_3_tD7726133E725EC0542DE8E001F03AA7537C757AC* __this, UnityAction_3_t2185EBBFE2640D7FCAA288284348F2461D16314E* ___0_call, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m50A62593A87E11ED31B47FE46E633AB3B9A7666C_gshared_inline (Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* __this, float ___0_arg1, float ___1_arg2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueCollection_t038245E04B5D2A80048D9F8021A23E69A0C9DBAA* Dictionary_2_get_Values_mA0C01DEA55329E55380E96BBD04D4D228B437EC5_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t44124D16E0B2F7308FF4069BE06369B5A83896EB ValueCollection_GetEnumerator_m025EE28BE2F31676E08BC3D7C8E39D8232BDBBF8_gshared (ValueCollection_t038245E04B5D2A80048D9F8021A23E69A0C9DBAA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_mFD8FAB8D9FF5EDF9AE3B14CF539A8A34AA9527A8_gshared (Enumerator_t44124D16E0B2F7308FF4069BE06369B5A83896EB* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mB407E755F3B4C51C54D24338D00A352E5B16E7F3_gshared_inline (Enumerator_t44124D16E0B2F7308FF4069BE06369B5A83896EB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mBE11DA1DAFC756EB87E884AADC5EDC4BB72FB032_gshared (Enumerator_t44124D16E0B2F7308FF4069BE06369B5A83896EB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Object_Instantiate_TisRuntimeObject_m75BF3B0A3747B60491845FA41612FE7F795F0A59_gshared (RuntimeObject* ___0_original, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_parent, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m1A840355E8EDAECEA9D0C6F5E51B248FAA449CBD_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t8A1639802238DEF3222B6CBBC0DEF0B4B5F350EB* Enumerable_ToList_TisKeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230_m3BA59800A952CF71A84F1FB9561C897AE9CD052B_gshared (RuntimeObject* ___0_source, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t81E3046D0BB629D86FAC325CBBF319731C3E36A4 List_1_GetEnumerator_mF067420DAFF52D4C46250012FBE1232F35652C7B_gshared (List_1_t8A1639802238DEF3222B6CBBC0DEF0B4B5F350EB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_m15BC821D90EEF37AE31290902208CC60804BC19E_gshared (Enumerator_t81E3046D0BB629D86FAC325CBBF319731C3E36A4* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 Enumerator_get_Current_m2E99DFD369025C91E4B23FA90EE17A41271106A4_gshared_inline (Enumerator_t81E3046D0BB629D86FAC325CBBF319731C3E36A4* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_Remove_m5C7C45E75D951A75843F3F7AADD56ECD64F6BC86_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Dictionary_2_get_Count_m4DDA9442C238A443489115E22B026AD366851549_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m7303D41C6A0DB6D9A9B9F5923546BF98515E7B39_gshared (Enumerator_t81E3046D0BB629D86FAC325CBBF319731C3E36A4* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameObject_TryGetComponent_TisRuntimeObject_m4D430300D2DFB9276DE980D78F60A05D271D3630_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, RuntimeObject** ___0_component, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UltimateCharacterLocomotion_GetAbility_TisRuntimeObject_m24532A4083C4EA7C06BC7FBB64E98C5807615BB6_gshared (UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NavMeshAgent_SetDestination_mD5D960933827F1F14B29CF4A3B6F305C064EBF46 (NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_target, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B (const RuntimeMethod* method) ;
+inline CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* Component_GetComponent_TisCharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94_m35F205F3256414076B8B323474773542C8C64839 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Health_Damage_m117E07A40719D9845F65BE5EC77ACB183E1AC07A (Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* __this, float ___0_amount, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Health_get_Value_mB883FD41E36CE0AB01F63608BF47482921743520 (Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987 (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00 (Delegate_t* ___0_a, Delegate_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3 (Delegate_t* ___0_source, Delegate_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyAI__ctor_mDC1DB64EB1A2AB3DF89C24871D7E93C477879F62 (EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_player, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem__ctor_m68C697C8366D6E6EF5D071768525D3F9D84EAF99 (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, float ___0_maxHealth, const RuntimeMethod* method) ;
+inline void Action_2__ctor_m8DB7FCC3AD997F665B9CD9BEC16DD4A0BA4BE89D (Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_2__ctor_m8DB7FCC3AD997F665B9CD9BEC16DD4A0BA4BE89D_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem_add_HealthChaged_m57BF561E53E2C73C49C323E610E097FF66E7A8C2 (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem_add_EnemyDied_m65429649C65941FB3296C03AE1B7DC8EA00C4633 (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem_Damage_m31AB5A47E88C94D25895546A54E6D11A1868A6FE (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, float ___0_amount, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, RuntimeObject* ___3_arg2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+inline void Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* __this, String_t* ___0_obj, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*, String_t*, const RuntimeMethod*))Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline)(__this, ___0_obj, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* EnemyModel_get_Name_m8C16979CE0C2CA991AED2822D3B3E725E159AD94_inline (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnityVector3Vector3GameObjectEvent_t28B05EE98892B54B0776EDD956D1B827C5E70364* Health_get_OnDeathEvent_m72C47A9E7FEDF206351AF56A4DEF4D24D388A778_inline (Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* __this, const RuntimeMethod* method) ;
+inline void UnityAction_3__ctor_m235E42BD015062FC9A394F06E5EBCC925B1B5655 (UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F*, RuntimeObject*, intptr_t, const RuntimeMethod*))UnityAction_3__ctor_mCDD6AC8D9457FFC72A03CC0C43CD4426AE7C9CE7_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline void UnityEvent_3_RemoveListener_m498EA27CD817C72527587B1A7D4747D2444326A5 (UnityEvent_3_t70B10B97D390C54B78CC9272261A8614FEA69003* __this, UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_3_t70B10B97D390C54B78CC9272261A8614FEA69003*, UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F*, const RuntimeMethod*))UnityEvent_3_RemoveListener_m6ED85375D8C7461DAA01AD850EBDC7E2D0678018_gshared)(__this, ___0_call, method);
+}
+inline Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* Component_GetComponent_TisHealth_t649A0DE35B5DF024967116DC4E4956CCB2673886_m9991E1DFD87BEC3B5C4B2FBBEFE6C05839FFE3E6 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+inline void UnityEvent_3_AddListener_m92DD6D71630C9BCE699232200DE50273BB143D71 (UnityEvent_3_t70B10B97D390C54B78CC9272261A8614FEA69003* __this, UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F* ___0_call, const RuntimeMethod* method)
+{
+	((  void (*) (UnityEvent_3_t70B10B97D390C54B78CC9272261A8614FEA69003*, UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F*, const RuntimeMethod*))UnityEvent_3_AddListener_mFC57F167270702E94F06AAA311BFFE61999F3B4D_gshared)(__this, ___0_call, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* EnemyModel_get_EnemyAI_m9C3EFA021479CE0DA6838AF2B6FCEA83ED778B2A_inline (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyAI_ChaseThePlayer_m0C4F726A2264DB4633FAC42A6A84309FF911C341 (EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* EnemyModel_get_EnemyDamage_m0469D1718FEB018FE71BA355EC9A6FBA6386A2FA_inline (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyDamage_TryTakeDamage_mD29D9272AD6B7C26957E8C77F08C4382A5F40529 (EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* EnemyView_get_Name_m7738433ABE37C56B0CE961F80B23836E4ABC8620 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, const RuntimeMethod* method) ;
+inline NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* Component_GetComponent_TisNavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F_m45B783D78932EFB8409019F84FED6DF3A492F16F (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EnemyAI_SetNavMeshAgent_m6447BE4A005125D0DC83B8DCB5037623D302F1DD_inline (EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* __this, NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* ___0_agent, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyModel_Damage_m8B63DF540D54DD113DFC3C943CA6744F3AB815BB (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, float ___0_amount, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+inline void Action_2_Invoke_m50A62593A87E11ED31B47FE46E633AB3B9A7666C_inline (Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* __this, float ___0_arg1, float ___1_arg2, const RuntimeMethod* method)
+{
+	((  void (*) (Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*, float, float, const RuntimeMethod*))Action_2_Invoke_m50A62593A87E11ED31B47FE46E633AB3B9A7666C_gshared_inline)(__this, ___0_arg1, ___1_arg2, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem_Die_mF9E2480F5C730B64E80C28E34DBC789FBFDDFD95 (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8 (String_t* ___0_format, RuntimeObject* ___1_arg0, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetButton_m2F217DAE69DB3D1324FB848B3C9C84F19A80989E (String_t* ___0_buttonName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D (LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___0_mask, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Physics_Raycast_m56120FFEF0D4F0A44CCA505B5C946E6FB8742F12 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_origin, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_direction, RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5* ___2_hitInfo, float ___3_maxDistance, int32_t ___4_layerMask, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float RaycastHit_get_distance_m035194B0E9BB6229259CFC43B095A9C8E5011C78 (RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_red_mA2E53E7173FDC97E68E335049AB0FAAEE43A844D_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_DrawRay_m138E5FEDB690CF8433B7B7B3446B841DEAE76370 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_start, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_dir, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___2_color, float ___3_duration, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* RaycastHit_get_collider_m84B160439BBEAB6D9E94B799F720E25C9E2D444D (RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) ;
+inline ValueCollection_t467525098E8DA09652BF664A1D0C145106F500FE* Dictionary_2_get_Values_m6B5232BE8D606B74B17F018FAFBEA6C2CACAD45B (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* __this, const RuntimeMethod* method)
+{
+	return ((  ValueCollection_t467525098E8DA09652BF664A1D0C145106F500FE* (*) (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9*, const RuntimeMethod*))Dictionary_2_get_Values_mA0C01DEA55329E55380E96BBD04D4D228B437EC5_gshared)(__this, method);
+}
+inline Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272 ValueCollection_GetEnumerator_m7C5B56B74B6DE229D0490ECF84659238C0080D82 (ValueCollection_t467525098E8DA09652BF664A1D0C145106F500FE* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272 (*) (ValueCollection_t467525098E8DA09652BF664A1D0C145106F500FE*, const RuntimeMethod*))ValueCollection_GetEnumerator_m025EE28BE2F31676E08BC3D7C8E39D8232BDBBF8_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_m80039C1DE81518E308C7371E3633012F0C29E5E3 (Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272*, const RuntimeMethod*))Enumerator_Dispose_mFD8FAB8D9FF5EDF9AE3B14CF539A8A34AA9527A8_gshared)(__this, method);
+}
+inline EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* Enumerator_get_Current_m42793E4968C2D3CA6C656E156663408602E4D37A_inline (Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272* __this, const RuntimeMethod* method)
+{
+	return ((  EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* (*) (Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272*, const RuntimeMethod*))Enumerator_get_Current_mB407E755F3B4C51C54D24338D00A352E5B16E7F3_gshared_inline)(__this, method);
+}
+inline void Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_remove_EnemyDeathEvent_m1341F36B1378B081E89C4ABBAD985792F41A9A5D (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) ;
+inline bool Enumerator_MoveNext_m3CEC6F2A8042457C9EA9FA3876701292414AAAD4 (Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272*, const RuntimeMethod*))Enumerator_MoveNext_mBE11DA1DAFC756EB87E884AADC5EDC4BB72FB032_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_set_targetFrameRate_mB90EEA60DAE55CD71C38D4B7DFDBE2B34EA6B46F (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Screen_set_sleepTimeout_mB375970159A73BB484A2B5E62A943330B83ABF9A (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel__ctor_m258CCAD552217B479E6A3DB73C455246C1E542CB (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_character, int32_t ___1_itemIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel__ctor_mD29579B22320E9D9B43ED36525FFFDA2FA996467 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* ___0_model, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CharacterView_BindViewModel_m328B435E1788598F2F240A6DB58E2FFDDD91D0CC_inline (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* ___0_viewModel, const RuntimeMethod* method) ;
+inline EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* Object_Instantiate_TisEnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8_m9A4A4189B87073A7834B2B2EC8F9585597C3A873 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* ___0_original, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___1_parent, const RuntimeMethod* method)
+{
+	return ((  EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* (*) (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8*, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*, const RuntimeMethod*))Object_Instantiate_TisRuntimeObject_m75BF3B0A3747B60491845FA41612FE7F795F0A59_gshared)(___0_original, ___1_parent, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyDamage__ctor_mDD7F027604E76A7246B061CA7B8D20E4E1CEDC91 (EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* __this, float ___0_damage, float ___1_attackInterval, float ___2_attackRadius, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___3_player, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___4_enemy, const RuntimeMethod* method) ;
+inline String_t* List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8 (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  String_t* (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, int32_t, const RuntimeMethod*))List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyModel__ctor_mDA8BCB26394B8AD6843B5B882CCE4E3D8F2F340A (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, String_t* ___0_name, float ___1_maxHealth, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___2_player, EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* ___3_enemyDamage, const RuntimeMethod* method) ;
+inline void Dictionary_2_set_Item_mC349C14E1B0BA1FA11265C92F4BAA173B8AACA02 (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* __this, String_t* ___0_key, EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9*, String_t*, EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8*, const RuntimeMethod*))Dictionary_2_set_Item_m1A840355E8EDAECEA9D0C6F5E51B248FAA449CBD_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_BindModel_m319FC4618CD8573933394F295F4930E814699679 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* ___0_model, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_add_EnemyDeathEvent_m39CB2D2FB1B8390DFB32D659C0FD0B6E3CD9BF29 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) ;
+inline List_1_tB535C233D5241AB30DB8FE78B5BD37E0ED18D640* Enumerable_ToList_TisKeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24_mBE91BEDE1247D44D758644402BEF57BAA857804F (RuntimeObject* ___0_source, const RuntimeMethod* method)
+{
+	return ((  List_1_tB535C233D5241AB30DB8FE78B5BD37E0ED18D640* (*) (RuntimeObject*, const RuntimeMethod*))Enumerable_ToList_TisKeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230_m3BA59800A952CF71A84F1FB9561C897AE9CD052B_gshared)(___0_source, method);
+}
+inline Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F List_1_GetEnumerator_mA73272E8E0958372DEBEDF35B986AD4569E1FEE7 (List_1_tB535C233D5241AB30DB8FE78B5BD37E0ED18D640* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F (*) (List_1_tB535C233D5241AB30DB8FE78B5BD37E0ED18D640*, const RuntimeMethod*))List_1_GetEnumerator_mF067420DAFF52D4C46250012FBE1232F35652C7B_gshared)(__this, method);
+}
+inline void Enumerator_Dispose_m44DDCCF5BE076EE01A43CD06C9A0E9BA1919773E (Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F*, const RuntimeMethod*))Enumerator_Dispose_m15BC821D90EEF37AE31290902208CC60804BC19E_gshared)(__this, method);
+}
+inline KeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24 Enumerator_get_Current_m2385E018F3FC0FF1860D80E4A6FFD81BBF98C9A1_inline (Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F* __this, const RuntimeMethod* method)
+{
+	return ((  KeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24 (*) (Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F*, const RuntimeMethod*))Enumerator_get_Current_m2E99DFD369025C91E4B23FA90EE17A41271106A4_gshared_inline)(__this, method);
+}
+inline String_t* KeyValuePair_2_get_Key_m9823BF7D2D7CBA27D8776A5075DB3C9AC50497C0_inline (KeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24* __this, const RuntimeMethod* method)
+{
+	return ((  String_t* (*) (KeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24*, const RuntimeMethod*))KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1 (String_t* ___0_a, String_t* ___1_b, const RuntimeMethod* method) ;
+inline bool Dictionary_2_Remove_m12E336D9093075EAEAAA1D6F5BD190BC8702C788 (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* __this, String_t* ___0_key, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9*, String_t*, const RuntimeMethod*))Dictionary_2_Remove_m5C7C45E75D951A75843F3F7AADD56ECD64F6BC86_gshared)(__this, ___0_key, method);
+}
+inline int32_t Dictionary_2_get_Count_m2A585AB54CC6ABAAF264A6F399C7EA0F27E505B4 (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9*, const RuntimeMethod*))Dictionary_2_get_Count_m4DDA9442C238A443489115E22B026AD366851549_gshared)(__this, method);
+}
+inline bool Enumerator_MoveNext_mA969B7323A46F0D74968AED96CEC878F0CACC066 (Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F*, const RuntimeMethod*))Enumerator_MoveNext_m7303D41C6A0DB6D9A9B9F5923546BF98515E7B39_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Scene_tA1DC762B79745EB5140F054C884855B922318356 SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C (Scene_tA1DC762B79745EB5140F054C884855B922318356* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E (String_t* ___0_sceneName, const RuntimeMethod* method) ;
+inline void List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+inline void Dictionary_2__ctor_mE9A40D292C64AF71CEAFA527D830180A7401DE2C (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9*, const RuntimeMethod*))Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared)(__this, method);
+}
+inline bool GameObject_TryGetComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m505342760374F6A1C8B06DA558E592B90512F50C (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014** ___0_component, const RuntimeMethod* method)
+{
+	return ((  bool (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014**, const RuntimeMethod*))GameObject_TryGetComponent_TisRuntimeObject_m4D430300D2DFB9276DE980D78F60A05D271D3630_gshared)(__this, ___0_component, method);
+}
+inline EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* UltimateCharacterLocomotion_GetAbility_TisEquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520_mB3ED882E1215F8B6A1819CAE7B9242901F576353 (UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* __this, const RuntimeMethod* method)
+{
+	return ((  EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* (*) (UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014*, const RuntimeMethod*))UltimateCharacterLocomotion_GetAbility_TisRuntimeObject_m24532A4083C4EA7C06BC7FBB64E98C5807615BB6_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EquipUnequip_StartEquipUnequip_m396CA45CCC2FA1034E9C47068102ECE841AE5A71 (EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* __this, int32_t ___0_itemSetIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetKeyDown_mB237DEA6244132670D38990BAB77D813FBB028D2 (int32_t ___0_key, const RuntimeMethod* method) ;
+inline CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* GameObject_GetComponent_TisCharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94_mF8F2771D3184944DF4FDCE3075AFB6661031E5B5 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Health_get_HealthValue_m6A59FAD9EDB89857211968A6FEABEA3862B581C2 (Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_Diagnostics_m86CE8AABF8B011B5329B7FFB9B4CBBB5D63668B1 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_add_OnItemEquipped_m2074F3A0822BA81BE8E9CE87F4BF1F64891DE57F (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_EquipsTheItem_m275BA8A65570713DCD4EED936791F964D65140D0 (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_Diagnostics_mDDA07FDF81E173CEE62FF0FA67FC844BF92E1DA0 (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86541
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____9E90DEE7628A8588BF6F16D9286E3F73EF6DB3EA5AAE7333BAFA3F4753A858D1_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____C618D80E7D46D2032F93422D9520A429F5B4D998868860BD65928516706FE52A_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)599));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____9E90DEE7628A8588BF6F16D9286E3F73EF6DB3EA5AAE7333BAFA3F4753A858D1_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
+		(&V_0)->___FilePathsData = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)295));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____C618D80E7D46D2032F93422D9520A429F5B4D998868860BD65928516706FE52A_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
+		(&V_0)->___TypesData = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
+		(&V_0)->___TotalFiles = ((int32_t)11);
+		(&V_0)->___TotalTypes = ((int32_t)11);
+		(&V_0)->___IsEditorOnly = (bool)0;
+		MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 86542
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86543
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyAI__ctor_mDC1DB64EB1A2AB3DF89C24871D7E93C477879F62 (EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_player, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyAI.cs:11>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyAI.cs:11>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_player;
+		__this->____player = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____player), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 86544
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyAI_SetNavMeshAgent_m6447BE4A005125D0DC83B8DCB5037623D302F1DD (EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* __this, NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* ___0_agent, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyAI.cs:13>
+		NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* L_0 = ___0_agent;
+		__this->____agent = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____agent), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 86545
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyAI_ChaseThePlayer_m0C4F726A2264DB4633FAC42A6A84309FF911C341 (EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyAI.cs:17>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->____player;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* L_2 = __this->____agent;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyAI.cs:18>
+		NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* L_4 = __this->____agent;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = __this->____player;
+		NullCheck(L_5);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_5, NULL);
+		NullCheck(L_4);
+		bool L_7;
+		L_7 = NavMeshAgent_SetDestination_mD5D960933827F1F14B29CF4A3B6F305C064EBF46(L_4, L_6, NULL);
+	}
+
+IL_0033:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyAI.cs:19>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86546
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyDamage__ctor_mDD7F027604E76A7246B061CA7B8D20E4E1CEDC91 (EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* __this, float ___0_damage, float ___1_attackInterval, float ___2_attackRadius, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___3_player, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___4_enemy, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:16>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:18>
+		float L_0 = ___0_damage;
+		__this->____damage = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:19>
+		float L_1 = ___1_attackInterval;
+		__this->____attackInterval = L_1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:20>
+		float L_2 = ___2_attackRadius;
+		__this->____attackRadius = L_2;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:22>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = ___3_player;
+		__this->____player = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____player), (void*)L_3);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:23>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = ___4_enemy;
+		__this->____enemy = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____enemy), (void*)L_4);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:24>
+		return;
+	}
+}
+// Method Definition Index: 86547
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyDamage_TryTakeDamage_mD29D9272AD6B7C26957E8C77F08C4382A5F40529 (EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisCharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94_m35F205F3256414076B8B323474773542C8C64839_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1BE54CB0CE2D07E2038ECDB39481678D8DF4948F);
+		s_Il2CppMethodInitialized = true;
+	}
+	CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* V_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:28>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->____player;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:29>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:31>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->____enemy;
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_2, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4 = __this->____player;
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_4, NULL);
+		float L_6;
+		L_6 = Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline(L_3, L_5, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:33>
+		float L_7 = __this->____attackRadius;
+		if ((!(((float)L_6) <= ((float)L_7))))
+		{
+			goto IL_008e;
+		}
+	}
+	{
+		float L_8;
+		L_8 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_9 = __this->____lastAttackTime;
+		float L_10 = __this->____attackInterval;
+		if ((!(((float)L_8) >= ((float)((float)il2cpp_codegen_add(L_9, L_10))))))
+		{
+			goto IL_008e;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:35>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->____player;
+		NullCheck(L_11);
+		CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* L_12;
+		L_12 = Component_GetComponent_TisCharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94_m35F205F3256414076B8B323474773542C8C64839(L_11, Component_GetComponent_TisCharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94_m35F205F3256414076B8B323474773542C8C64839_RuntimeMethod_var);
+		V_0 = L_12;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:36>
+		CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* L_13 = V_0;
+		float L_14 = __this->____damage;
+		NullCheck(L_13);
+		Health_Damage_m117E07A40719D9845F65BE5EC77ACB183E1AC07A(L_13, L_14, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:37>
+		float L_15;
+		L_15 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		__this->____lastAttackTime = L_15;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:38>
+		float L_16 = __this->____damage;
+		float L_17 = L_16;
+		RuntimeObject* L_18 = Box(il2cpp_defaults.single_class, &L_17);
+		CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* L_19 = V_0;
+		NullCheck(L_19);
+		float L_20;
+		L_20 = Health_get_Value_mB883FD41E36CE0AB01F63608BF47482921743520(L_19, NULL);
+		float L_21 = L_20;
+		RuntimeObject* L_22 = Box(il2cpp_defaults.single_class, &L_21);
+		String_t* L_23;
+		L_23 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral1BE54CB0CE2D07E2038ECDB39481678D8DF4948F, L_18, L_22, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_23, NULL);
+	}
+
+IL_008e:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyDamage.cs:40>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86548
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyModel_add_EnemyDied_mF69429EA278FD712DC03B74C159D9C8BBE9051DB (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_0 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_1 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_2 = NULL;
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = __this->___EnemyDied;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = V_0;
+		V_1 = L_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_2 = V_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)Castclass((RuntimeObject*)L_4, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var));
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A** L_5 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A**)(&__this->___EnemyDied);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_6 = V_2;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_7 = V_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_9 = V_0;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)L_9) == ((RuntimeObject*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86549
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyModel_remove_EnemyDied_m629276478E7FECA3409538807F044602576E927D (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_0 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_1 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_2 = NULL;
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = __this->___EnemyDied;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = V_0;
+		V_1 = L_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_2 = V_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)Castclass((RuntimeObject*)L_4, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var));
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A** L_5 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A**)(&__this->___EnemyDied);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_6 = V_2;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_7 = V_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_9 = V_0;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)L_9) == ((RuntimeObject*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86550
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* EnemyModel_get_Name_m8C16979CE0C2CA991AED2822D3B3E725E159AD94 (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:15>
+		String_t* L_0 = __this->____name;
+		return L_0;
+	}
+}
+// Method Definition Index: 86551
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* EnemyModel_get_EnemyAI_m9C3EFA021479CE0DA6838AF2B6FCEA83ED778B2A (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:16>
+		EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* L_0 = __this->____enemyAI;
+		return L_0;
+	}
+}
+// Method Definition Index: 86552
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* EnemyModel_get_EnemyDamage_m0469D1718FEB018FE71BA355EC9A6FBA6386A2FA (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:17>
+		EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* L_0 = __this->____enemyDamage;
+		return L_0;
+	}
+}
+// Method Definition Index: 86553
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyModel__ctor_mDA8BCB26394B8AD6843B5B882CCE4E3D8F2F340A (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, String_t* ___0_name, float ___1_maxHealth, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___2_player, EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* ___3_enemyDamage, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EnemyModel_HandleChangedHealth_m7381DEA0C8D229FF29D81EB74AF146C3E7BCF180_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EnemyModel_HandleEnemyDied_m63A87C7FE2E9B7340AD09CFD905563D824BD9E3E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:19>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:21>
+		String_t* L_0 = ___0_name;
+		__this->____name = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____name), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:23>
+		EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* L_1 = ___3_enemyDamage;
+		__this->____enemyDamage = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____enemyDamage), (void*)L_1);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:24>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = ___2_player;
+		EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* L_3 = (EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C*)il2cpp_codegen_object_new(EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C_il2cpp_TypeInfo_var);
+		EnemyAI__ctor_mDC1DB64EB1A2AB3DF89C24871D7E93C477879F62(L_3, L_2, NULL);
+		__this->____enemyAI = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____enemyAI), (void*)L_3);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:26>
+		float L_4 = ___1_maxHealth;
+		HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* L_5 = (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2*)il2cpp_codegen_object_new(HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2_il2cpp_TypeInfo_var);
+		HealthSystem__ctor_m68C697C8366D6E6EF5D071768525D3F9D84EAF99(L_5, L_4, NULL);
+		__this->____healthSystem = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____healthSystem), (void*)L_5);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:27>
+		HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* L_6 = __this->____healthSystem;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_7 = (Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*)il2cpp_codegen_object_new(Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132_il2cpp_TypeInfo_var);
+		Action_2__ctor_m8DB7FCC3AD997F665B9CD9BEC16DD4A0BA4BE89D(L_7, __this, (intptr_t)((void*)EnemyModel_HandleChangedHealth_m7381DEA0C8D229FF29D81EB74AF146C3E7BCF180_RuntimeMethod_var), NULL);
+		NullCheck(L_6);
+		HealthSystem_add_HealthChaged_m57BF561E53E2C73C49C323E610E097FF66E7A8C2(L_6, L_7, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:28>
+		HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* L_8 = __this->____healthSystem;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_9, __this, (intptr_t)((void*)EnemyModel_HandleEnemyDied_m63A87C7FE2E9B7340AD09CFD905563D824BD9E3E_RuntimeMethod_var), NULL);
+		NullCheck(L_8);
+		HealthSystem_add_EnemyDied_m65429649C65941FB3296C03AE1B7DC8EA00C4633(L_8, L_9, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 86554
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyModel_Damage_m8B63DF540D54DD113DFC3C943CA6744F3AB815BB (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, float ___0_amount, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:31>
+		HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* L_0 = __this->____healthSystem;
+		float L_1 = ___0_amount;
+		NullCheck(L_0);
+		HealthSystem_Damage_m31AB5A47E88C94D25895546A54E6D11A1868A6FE(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 86555
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyModel_HandleChangedHealth_m7381DEA0C8D229FF29D81EB74AF146C3E7BCF180 (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, float ___0_health, float ___1_damageAmount, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE3C12732F7EAE3AA796D6162549EE3411A862736);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:35>
+		String_t* L_0 = __this->____name;
+		float L_1 = ___1_damageAmount;
+		float L_2 = L_1;
+		RuntimeObject* L_3 = Box(il2cpp_defaults.single_class, &L_2);
+		float L_4 = ___0_health;
+		float L_5 = L_4;
+		RuntimeObject* L_6 = Box(il2cpp_defaults.single_class, &L_5);
+		String_t* L_7;
+		L_7 = String_Format_mA0534D6E2AE4D67A6BD8D45B3321323930EB930C(_stringLiteralE3C12732F7EAE3AA796D6162549EE3411A862736, L_0, L_3, L_6, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_7, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:36>
+		return;
+	}
+}
+// Method Definition Index: 86556
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyModel_HandleEnemyDied_m63A87C7FE2E9B7340AD09CFD905563D824BD9E3E (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral665990B01C86210A2BB6B573DFFBCF5439891E76);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B2_0 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B1_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:40>
+		String_t* L_0 = __this->____name;
+		String_t* L_1;
+		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_0, _stringLiteral665990B01C86210A2BB6B573DFFBCF5439891E76, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_1, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:41>
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_2 = __this->___EnemyDied;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_3 = L_2;
+		if (L_3)
+		{
+			G_B2_0 = L_3;
+			goto IL_0020;
+		}
+		G_B1_0 = L_3;
+	}
+	{
+		return;
+	}
+
+IL_0020:
+	{
+		String_t* L_4 = __this->____name;
+		NullCheck(G_B2_0);
+		Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B2_0, L_4, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:42>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86557
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* EnemyView_get_Name_m7738433ABE37C56B0CE961F80B23836E4ABC8620 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:15>
+		EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* L_0 = __this->____model;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = EnemyModel_get_Name_m8C16979CE0C2CA991AED2822D3B3E725E159AD94_inline(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 86558
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_add_EnemyDeathEvent_m39CB2D2FB1B8390DFB32D659C0FD0B6E3CD9BF29 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_0 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_1 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_2 = NULL;
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = __this->___EnemyDeathEvent;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = V_0;
+		V_1 = L_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_2 = V_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)Castclass((RuntimeObject*)L_4, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var));
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A** L_5 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A**)(&__this->___EnemyDeathEvent);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_6 = V_2;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_7 = V_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_9 = V_0;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)L_9) == ((RuntimeObject*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86559
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_remove_EnemyDeathEvent_m1341F36B1378B081E89C4ABBAD985792F41A9A5D (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_0 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_1 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* V_2 = NULL;
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = __this->___EnemyDeathEvent;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = V_0;
+		V_1 = L_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_2 = V_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)Castclass((RuntimeObject*)L_4, Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var));
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A** L_5 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A**)(&__this->___EnemyDeathEvent);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_6 = V_2;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_7 = V_1;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_9 = V_0;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)L_9) == ((RuntimeObject*)(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86560
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_OnDestroy_mA3062B19638AE678F4CB084059D23825EAF7DA49 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EnemyView_HandleEnemyDeathEvent_mFC177BF23424A7C7D70F776EDBAF61A0308B06E4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_3_RemoveListener_m498EA27CD817C72527587B1A7D4747D2444326A5_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:19>
+		Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* L_0 = __this->____health;
+		NullCheck(L_0);
+		UnityVector3Vector3GameObjectEvent_t28B05EE98892B54B0776EDD956D1B827C5E70364* L_1;
+		L_1 = Health_get_OnDeathEvent_m72C47A9E7FEDF206351AF56A4DEF4D24D388A778_inline(L_0, NULL);
+		UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F* L_2 = (UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F*)il2cpp_codegen_object_new(UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F_il2cpp_TypeInfo_var);
+		UnityAction_3__ctor_m235E42BD015062FC9A394F06E5EBCC925B1B5655(L_2, __this, (intptr_t)((void*)EnemyView_HandleEnemyDeathEvent_mFC177BF23424A7C7D70F776EDBAF61A0308B06E4_RuntimeMethod_var), NULL);
+		NullCheck(L_1);
+		UnityEvent_3_RemoveListener_m498EA27CD817C72527587B1A7D4747D2444326A5(L_1, L_2, UnityEvent_3_RemoveListener_m498EA27CD817C72527587B1A7D4747D2444326A5_RuntimeMethod_var);
+		return;
+	}
+}
+// Method Definition Index: 86561
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_Start_m50925BAC103B4D4E0811EE87CF54421216A510A5 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisHealth_t649A0DE35B5DF024967116DC4E4956CCB2673886_m9991E1DFD87BEC3B5C4B2FBBEFE6C05839FFE3E6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EnemyView_HandleEnemyDeathEvent_mFC177BF23424A7C7D70F776EDBAF61A0308B06E4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityEvent_3_AddListener_m92DD6D71630C9BCE699232200DE50273BB143D71_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:23>
+		Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* L_0;
+		L_0 = Component_GetComponent_TisHealth_t649A0DE35B5DF024967116DC4E4956CCB2673886_m9991E1DFD87BEC3B5C4B2FBBEFE6C05839FFE3E6(__this, Component_GetComponent_TisHealth_t649A0DE35B5DF024967116DC4E4956CCB2673886_m9991E1DFD87BEC3B5C4B2FBBEFE6C05839FFE3E6_RuntimeMethod_var);
+		__this->____health = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____health), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:24>
+		Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* L_1 = __this->____health;
+		NullCheck(L_1);
+		UnityVector3Vector3GameObjectEvent_t28B05EE98892B54B0776EDD956D1B827C5E70364* L_2;
+		L_2 = Health_get_OnDeathEvent_m72C47A9E7FEDF206351AF56A4DEF4D24D388A778_inline(L_1, NULL);
+		UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F* L_3 = (UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F*)il2cpp_codegen_object_new(UnityAction_3_tB228EA4756A64642E1DACC0078DE5BACACA86C8F_il2cpp_TypeInfo_var);
+		UnityAction_3__ctor_m235E42BD015062FC9A394F06E5EBCC925B1B5655(L_3, __this, (intptr_t)((void*)EnemyView_HandleEnemyDeathEvent_mFC177BF23424A7C7D70F776EDBAF61A0308B06E4_RuntimeMethod_var), NULL);
+		NullCheck(L_2);
+		UnityEvent_3_AddListener_m92DD6D71630C9BCE699232200DE50273BB143D71(L_2, L_3, UnityEvent_3_AddListener_m92DD6D71630C9BCE699232200DE50273BB143D71_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:25>
+		return;
+	}
+}
+// Method Definition Index: 86562
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_Update_mC53DB5056CC506C5B1B84251EE6EC005BEDC39C2 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, const RuntimeMethod* method) 
+{
+	EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* G_B2_0 = NULL;
+	EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* G_B1_0 = NULL;
+	EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* G_B5_0 = NULL;
+	EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* G_B4_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:29>
+		EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* L_0 = __this->____model;
+		EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000c;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		goto IL_0016;
+	}
+
+IL_000c:
+	{
+		NullCheck(G_B2_0);
+		EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* L_2;
+		L_2 = EnemyModel_get_EnemyAI_m9C3EFA021479CE0DA6838AF2B6FCEA83ED778B2A_inline(G_B2_0, NULL);
+		NullCheck(L_2);
+		EnemyAI_ChaseThePlayer_m0C4F726A2264DB4633FAC42A6A84309FF911C341(L_2, NULL);
+	}
+
+IL_0016:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:30>
+		EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* L_3 = __this->____model;
+		EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* L_4 = L_3;
+		if (L_4)
+		{
+			G_B5_0 = L_4;
+			goto IL_0021;
+		}
+		G_B4_0 = L_4;
+	}
+	{
+		return;
+	}
+
+IL_0021:
+	{
+		NullCheck(G_B5_0);
+		EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* L_5;
+		L_5 = EnemyModel_get_EnemyDamage_m0469D1718FEB018FE71BA355EC9A6FBA6386A2FA_inline(G_B5_0, NULL);
+		NullCheck(L_5);
+		EnemyDamage_TryTakeDamage_mD29D9272AD6B7C26957E8C77F08C4382A5F40529(L_5, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:31>
+		return;
+	}
+}
+// Method Definition Index: 86563
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_HandleEnemyDeathEvent_mFC177BF23424A7C7D70F776EDBAF61A0308B06E4 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_normal, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___2_source, const RuntimeMethod* method) 
+{
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B2_0 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B1_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:33>
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = __this->___EnemyDeathEvent;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000b;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		return;
+	}
+
+IL_000b:
+	{
+		String_t* L_2;
+		L_2 = EnemyView_get_Name_m7738433ABE37C56B0CE961F80B23836E4ABC8620(__this, NULL);
+		NullCheck(G_B2_0);
+		Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B2_0, L_2, NULL);
+		return;
+	}
+}
+// Method Definition Index: 86564
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_BindModel_m319FC4618CD8573933394F295F4930E814699679 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* ___0_model, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisNavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F_m45B783D78932EFB8409019F84FED6DF3A492F16F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:37>
+		EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* L_0 = ___0_model;
+		__this->____model = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____model), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:38>
+		EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* L_1 = __this->____model;
+		NullCheck(L_1);
+		EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* L_2;
+		L_2 = EnemyModel_get_EnemyAI_m9C3EFA021479CE0DA6838AF2B6FCEA83ED778B2A_inline(L_1, NULL);
+		NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* L_3;
+		L_3 = Component_GetComponent_TisNavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F_m45B783D78932EFB8409019F84FED6DF3A492F16F(__this, Component_GetComponent_TisNavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F_m45B783D78932EFB8409019F84FED6DF3A492F16F_RuntimeMethod_var);
+		NullCheck(L_2);
+		EnemyAI_SetNavMeshAgent_m6447BE4A005125D0DC83B8DCB5037623D302F1DD_inline(L_2, L_3, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:39>
+		return;
+	}
+}
+// Method Definition Index: 86565
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView_Damage_m9DB43F96C6C1019D08BE39B27897B2C23518BF28 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, float ___0_amount, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyView.cs:41>
+		EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* L_0 = __this->____model;
+		float L_1 = ___0_amount;
+		NullCheck(L_0);
+		EnemyModel_Damage_m8B63DF540D54DD113DFC3C943CA6744F3AB815BB(L_0, L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 86566
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EnemyView__ctor_m6A08093A34E2577C990AA8F7ADF5F7ABFE237404 (EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86567
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem_add_HealthChaged_m57BF561E53E2C73C49C323E610E097FF66E7A8C2 (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* V_0 = NULL;
+	Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* V_1 = NULL;
+	Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* V_2 = NULL;
+	{
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_0 = __this->___HealthChaged;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_1 = V_0;
+		V_1 = L_1;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_2 = V_1;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*)Castclass((RuntimeObject*)L_4, Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132_il2cpp_TypeInfo_var));
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132** L_5 = (Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132**)(&__this->___HealthChaged);
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_6 = V_2;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_7 = V_1;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_9 = V_0;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*)L_9) == ((RuntimeObject*)(Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86568
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem_remove_HealthChaged_m6E3F6A130DB2E751E00093A0B5D35BEB8AD268C9 (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* V_0 = NULL;
+	Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* V_1 = NULL;
+	Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* V_2 = NULL;
+	{
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_0 = __this->___HealthChaged;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_1 = V_0;
+		V_1 = L_1;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_2 = V_1;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*)Castclass((RuntimeObject*)L_4, Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132_il2cpp_TypeInfo_var));
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132** L_5 = (Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132**)(&__this->___HealthChaged);
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_6 = V_2;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_7 = V_1;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_9 = V_0;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*)L_9) == ((RuntimeObject*)(Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86569
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem_add_EnemyDied_m65429649C65941FB3296C03AE1B7DC8EA00C4633 (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___EnemyDied;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___EnemyDied);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86570
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem_remove_EnemyDied_m077D4109780973BA96887CB892E896181D0EE978 (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___EnemyDied;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___EnemyDied);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86571
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem__ctor_m68C697C8366D6E6EF5D071768525D3F9D84EAF99 (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, float ___0_maxHealth, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:14>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:16>
+		float L_0 = ___0_maxHealth;
+		__this->____currentHealth = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:17>
+		float L_1 = ___0_maxHealth;
+		__this->____maxHealth = L_1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:18>
+		return;
+	}
+}
+// Method Definition Index: 86572
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem_Damage_m31AB5A47E88C94D25895546A54E6D11A1868A6FE (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, float ___0_amount, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1592C95E573E1B66F6FCAC6045C291D442EFDCA3);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* G_B4_0 = NULL;
+	Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* G_B3_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:22>
+		float L_0 = ___0_amount;
+		if ((!(((float)L_0) < ((float)(0.0f)))))
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:23>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:25>
+		float L_1 = __this->____currentHealth;
+		float L_2 = ___0_amount;
+		__this->____currentHealth = ((float)il2cpp_codegen_subtract(L_1, L_2));
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:26>
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_3 = __this->___HealthChaged;
+		Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* L_4 = L_3;
+		if (L_4)
+		{
+			G_B4_0 = L_4;
+			goto IL_0023;
+		}
+		G_B3_0 = L_4;
+	}
+	{
+		goto IL_002f;
+	}
+
+IL_0023:
+	{
+		float L_5 = __this->____currentHealth;
+		float L_6 = ___0_amount;
+		NullCheck(G_B4_0);
+		Action_2_Invoke_m50A62593A87E11ED31B47FE46E633AB3B9A7666C_inline(G_B4_0, L_5, L_6, NULL);
+	}
+
+IL_002f:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:28>
+		float L_7 = __this->____currentHealth;
+		if ((!(((float)L_7) <= ((float)(0.0f)))))
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:29>
+		HealthSystem_Die_mF9E2480F5C730B64E80C28E34DBC789FBFDDFD95(__this, NULL);
+	}
+
+IL_0042:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:31>
+		float L_8 = ___0_amount;
+		float L_9 = L_8;
+		RuntimeObject* L_10 = Box(il2cpp_defaults.single_class, &L_9);
+		String_t* L_11;
+		L_11 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral1592C95E573E1B66F6FCAC6045C291D442EFDCA3, L_10, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_11, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:32>
+		return;
+	}
+}
+// Method Definition Index: 86573
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HealthSystem_Die_mF9E2480F5C730B64E80C28E34DBC789FBFDDFD95 (HealthSystem_tDF5967398C6C25C7F4928E42B820497B0E6EF7B2* __this, const RuntimeMethod* method) 
+{
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B1_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:36>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___EnemyDied;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000b;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		return;
+	}
+
+IL_000b:
+	{
+		NullCheck(G_B2_0);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B2_0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/HealthSystem.cs:37>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86574
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugRaycast_Update_m9B55B89AC0B1BC70EE43BA2B36B314D339A1B2B9 (DebugRaycast_t83D3BE59DF37ACA8E15CD47865D22E4C9CD9D562* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral395A4A6CBD4C5CA224E59B309C86E345C322E556);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFBC1FBDF3F91C0637B6624C6C526B3718C7E46A2);
+		s_Il2CppMethodInitialized = true;
+	}
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/DebugRaycast.cs:12>
+		bool L_0;
+		L_0 = Input_GetButton_m2F217DAE69DB3D1324FB848B3C9C84F19A80989E(_stringLiteralFBC1FBDF3F91C0637B6624C6C526B3718C7E46A2, NULL);
+		if (!L_0)
+		{
+			goto IL_00bc;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/DebugRaycast.cs:14>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_1, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_3, NULL);
+		float L_5 = __this->____range;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_6 = __this->____impactLayers;
+		int32_t L_7;
+		L_7 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D(L_6, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		bool L_8;
+		L_8 = Physics_Raycast_m56120FFEF0D4F0A44CCA505B5C946E6FB8742F12(L_2, L_4, (&V_0), L_5, L_7, NULL);
+		if (!L_8)
+		{
+			goto IL_008c;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/DebugRaycast.cs:16>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
+		L_9 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_9);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_9, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
+		L_11 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_11);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_11, NULL);
+		float L_13;
+		L_13 = RaycastHit_get_distance_m035194B0E9BB6229259CFC43B095A9C8E5011C78((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, L_13, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_15;
+		L_15 = Color_get_red_mA2E53E7173FDC97E68E335049AB0FAAEE43A844D_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_m138E5FEDB690CF8433B7B7B3446B841DEAE76370(L_10, L_14, L_15, (2.0f), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/DebugRaycast.cs:17>
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_16;
+		L_16 = RaycastHit_get_collider_m84B160439BBEAB6D9E94B799F720E25C9E2D444D((&V_0), NULL);
+		NullCheck(L_16);
+		String_t* L_17;
+		L_17 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_16, NULL);
+		String_t* L_18;
+		L_18 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral395A4A6CBD4C5CA224E59B309C86E345C322E556, L_17, NULL);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_18, NULL);
+		return;
+	}
+
+IL_008c:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/DebugRaycast.cs:20>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19;
+		L_19 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_19);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_19, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_21;
+		L_21 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_21);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_21, NULL);
+		float L_23 = __this->____range;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_22, L_23, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_25;
+		L_25 = Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_m138E5FEDB690CF8433B7B7B3446B841DEAE76370(L_20, L_24, L_25, (2.0f), NULL);
+	}
+
+IL_00bc:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/DebugRaycast.cs:22>
+		return;
+	}
+}
+// Method Definition Index: 86575
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugRaycast__ctor_mA44010E30DBD8DCB6FADE5D7E66BE3656FF5EF7D (DebugRaycast_t83D3BE59DF37ACA8E15CD47865D22E4C9CD9D562* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/DebugRaycast.cs:7>
+		__this->____range = (100.0f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86576
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExampleGameController_OnDestroy_mC4AF356008F6AEBA0C03FF589716099397D40C32 (ExampleGameController_t9574E8609BB0E05A11F632B947262B3AB22C66E7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Values_m6B5232BE8D606B74B17F018FAFBEA6C2CACAD45B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m80039C1DE81518E308C7371E3633012F0C29E5E3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_m3CEC6F2A8042457C9EA9FA3876701292414AAAD4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_m42793E4968C2D3CA6C656E156663408602E4D37A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ExampleGameController_HandleEnemyDeathEvent_m0F72C370F3BEF08FF7B7949F3C77E428E661B973_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueCollection_GetEnumerator_m7C5B56B74B6DE229D0490ECF84659238C0080D82_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:31>
+		Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* L_0 = __this->____enemies;
+		NullCheck(L_0);
+		ValueCollection_t467525098E8DA09652BF664A1D0C145106F500FE* L_1;
+		L_1 = Dictionary_2_get_Values_m6B5232BE8D606B74B17F018FAFBEA6C2CACAD45B(L_0, Dictionary_2_get_Values_m6B5232BE8D606B74B17F018FAFBEA6C2CACAD45B_RuntimeMethod_var);
+		NullCheck(L_1);
+		Enumerator_t6C3F6CCF3287010B681C732EB51124C15B5C1272 L_2;
+		L_2 = ValueCollection_GetEnumerator_m7C5B56B74B6DE229D0490ECF84659238C0080D82(L_1, ValueCollection_GetEnumerator_m7C5B56B74B6DE229D0490ECF84659238C0080D82_RuntimeMethod_var);
+		V_0 = L_2;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0036:
+			{
+				Enumerator_Dispose_m80039C1DE81518E308C7371E3633012F0C29E5E3((&V_0), Enumerator_Dispose_m80039C1DE81518E308C7371E3633012F0C29E5E3_RuntimeMethod_var);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_002b_1;
+			}
+
+IL_0013_1:
+			{
+				//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:31>
+				EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* L_3;
+				L_3 = Enumerator_get_Current_m42793E4968C2D3CA6C656E156663408602E4D37A_inline((&V_0), Enumerator_get_Current_m42793E4968C2D3CA6C656E156663408602E4D37A_RuntimeMethod_var);
+				//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:33>
+				Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_4 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+				Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_4, __this, (intptr_t)((void*)ExampleGameController_HandleEnemyDeathEvent_m0F72C370F3BEF08FF7B7949F3C77E428E661B973_RuntimeMethod_var), NULL);
+				NullCheck(L_3);
+				EnemyView_remove_EnemyDeathEvent_m1341F36B1378B081E89C4ABBAD985792F41A9A5D(L_3, L_4, NULL);
+			}
+
+IL_002b_1:
+			{
+				//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:31>
+				bool L_5;
+				L_5 = Enumerator_MoveNext_m3CEC6F2A8042457C9EA9FA3876701292414AAAD4((&V_0), Enumerator_MoveNext_m3CEC6F2A8042457C9EA9FA3876701292414AAAD4_RuntimeMethod_var);
+				if (L_5)
+				{
+					goto IL_0013_1;
+				}
+			}
+			{
+				goto IL_0044;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0044:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:35>
+		return;
+	}
+}
+// Method Definition Index: 86577
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExampleGameController_Awake_m09C472633DE2C07F3B64839CFC9032D240389FAF (ExampleGameController_t9574E8609BB0E05A11F632B947262B3AB22C66E7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:39>
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		Application_set_targetFrameRate_mB90EEA60DAE55CD71C38D4B7DFDBE2B34EA6B46F(((int32_t)60), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:40>
+		Screen_set_sleepTimeout_mB375970159A73BB484A2B5E62A943330B83ABF9A((-1), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:41>
+		return;
+	}
+}
+// Method Definition Index: 86578
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExampleGameController_Start_m9C114301DD424170FED483FDCBB09413AD69B25D (ExampleGameController_t9574E8609BB0E05A11F632B947262B3AB22C66E7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_mC349C14E1B0BA1FA11265C92F4BAA173B8AACA02_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ExampleGameController_HandleEnemyDeathEvent_m0F72C370F3BEF08FF7B7949F3C77E428E661B973_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_Instantiate_TisEnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8_m9A4A4189B87073A7834B2B2EC8F9585597C3A873_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* V_0 = NULL;
+	int32_t V_1 = 0;
+	EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* V_2 = NULL;
+	EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* V_3 = NULL;
+	EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* V_4 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:45>
+		CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* L_0 = __this->____characterView;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:45>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:47>
+		CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* L_2 = __this->____characterView;
+		NullCheck(L_2);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
+		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_2, NULL);
+		int32_t L_4 = __this->____itemIndex;
+		CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* L_5 = (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B*)il2cpp_codegen_object_new(CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B_il2cpp_TypeInfo_var);
+		CharacterModel__ctor_m258CCAD552217B479E6A3DB73C455246C1E542CB(L_5, L_3, L_4, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:48>
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_6 = (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024*)il2cpp_codegen_object_new(CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024_il2cpp_TypeInfo_var);
+		CharacterViewModel__ctor_mD29579B22320E9D9B43ED36525FFFDA2FA996467(L_6, L_5, NULL);
+		V_0 = L_6;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:50>
+		CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* L_7 = __this->____characterView;
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_8 = V_0;
+		NullCheck(L_7);
+		CharacterView_BindViewModel_m328B435E1788598F2F240A6DB58E2FFDDD91D0CC_inline(L_7, L_8, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:52>
+		bool L_9 = __this->____allowEnemySpawn;
+		if (!L_9)
+		{
+			goto IL_00e8;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:54>
+		V_1 = 0;
+		goto IL_00dc;
+	}
+
+IL_0049:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:56>
+		EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* L_10 = __this->____enemyViewPrefab;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11 = __this->____enemySpawnPoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* L_12;
+		L_12 = Object_Instantiate_TisEnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8_m9A4A4189B87073A7834B2B2EC8F9585597C3A873(L_10, L_11, Object_Instantiate_TisEnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8_m9A4A4189B87073A7834B2B2EC8F9585597C3A873_RuntimeMethod_var);
+		V_2 = L_12;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:58>
+		CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* L_13 = __this->____characterView;
+		NullCheck(L_13);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_14;
+		L_14 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_13, NULL);
+		EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* L_15 = V_2;
+		NullCheck(L_15);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16;
+		L_16 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_15, NULL);
+		EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* L_17 = (EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659*)il2cpp_codegen_object_new(EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659_il2cpp_TypeInfo_var);
+		EnemyDamage__ctor_mDD7F027604E76A7246B061CA7B8D20E4E1CEDC91(L_17, (25.0f), (0.5f), (2.0f), L_14, L_16, NULL);
+		V_3 = L_17;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:59>
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_18 = __this->____namesForEnemy;
+		int32_t L_19 = V_1;
+		NullCheck(L_18);
+		String_t* L_20;
+		L_20 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_18, L_19, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		float L_21 = __this->____maxEnemyHealth;
+		CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* L_22 = __this->____characterView;
+		NullCheck(L_22);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23;
+		L_23 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_22, NULL);
+		EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* L_24 = V_3;
+		EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* L_25 = (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89*)il2cpp_codegen_object_new(EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89_il2cpp_TypeInfo_var);
+		EnemyModel__ctor_mDA8BCB26394B8AD6843B5B882CCE4E3D8F2F340A(L_25, L_20, L_21, L_23, L_24, NULL);
+		V_4 = L_25;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:60>
+		Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* L_26 = __this->____enemies;
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_27 = __this->____namesForEnemy;
+		int32_t L_28 = V_1;
+		NullCheck(L_27);
+		String_t* L_29;
+		L_29 = List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8(L_27, L_28, List_1_get_Item_m21AEC50E791371101DC22ABCF96A2E46800811F8_RuntimeMethod_var);
+		EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* L_30 = V_2;
+		NullCheck(L_26);
+		Dictionary_2_set_Item_mC349C14E1B0BA1FA11265C92F4BAA173B8AACA02(L_26, L_29, L_30, Dictionary_2_set_Item_mC349C14E1B0BA1FA11265C92F4BAA173B8AACA02_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:62>
+		EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* L_31 = V_2;
+		EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* L_32 = V_4;
+		NullCheck(L_31);
+		EnemyView_BindModel_m319FC4618CD8573933394F295F4930E814699679(L_31, L_32, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:63>
+		EnemyView_t144C6FEE3D543FA9E64AB4F168207EB2FCF238A8* L_33 = V_2;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_34 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_34, __this, (intptr_t)((void*)ExampleGameController_HandleEnemyDeathEvent_m0F72C370F3BEF08FF7B7949F3C77E428E661B973_RuntimeMethod_var), NULL);
+		NullCheck(L_33);
+		EnemyView_add_EnemyDeathEvent_m39CB2D2FB1B8390DFB32D659C0FD0B6E3CD9BF29(L_33, L_34, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:54>
+		int32_t L_35 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_35, 1));
+	}
+
+IL_00dc:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:54>
+		int32_t L_36 = V_1;
+		int32_t L_37 = __this->____enemyCount;
+		if ((((int32_t)L_36) < ((int32_t)L_37)))
+		{
+			goto IL_0049;
+		}
+	}
+
+IL_00e8:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:66>
+		return;
+	}
+}
+// Method Definition Index: 86579
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExampleGameController_HandleEnemyDeathEvent_m0F72C370F3BEF08FF7B7949F3C77E428E661B973 (ExampleGameController_t9574E8609BB0E05A11F632B947262B3AB22C66E7* __this, String_t* ___0_name, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Remove_m12E336D9093075EAEAAA1D6F5BD190BC8702C788_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Count_m2A585AB54CC6ABAAF264A6F399C7EA0F27E505B4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_ToList_TisKeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24_mBE91BEDE1247D44D758644402BEF57BAA857804F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m44DDCCF5BE076EE01A43CD06C9A0E9BA1919773E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_mA969B7323A46F0D74968AED96CEC878F0CACC066_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_m2385E018F3FC0FF1860D80E4A6FFD81BBF98C9A1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyValuePair_2_get_Key_m9823BF7D2D7CBA27D8776A5075DB3C9AC50497C0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_GetEnumerator_mA73272E8E0958372DEBEDF35B986AD4569E1FEE7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9FF34CEB8F38F703A61D6E44B2470296B30CEEBC);
+		s_Il2CppMethodInitialized = true;
+	}
+	Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	KeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:70>
+		Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* L_0 = __this->____enemies;
+		List_1_tB535C233D5241AB30DB8FE78B5BD37E0ED18D640* L_1;
+		L_1 = Enumerable_ToList_TisKeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24_mBE91BEDE1247D44D758644402BEF57BAA857804F(L_0, Enumerable_ToList_TisKeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24_mBE91BEDE1247D44D758644402BEF57BAA857804F_RuntimeMethod_var);
+		NullCheck(L_1);
+		Enumerator_t0DCD0C0FA7A4A9FF407941B2E29F8B8D91B7766F L_2;
+		L_2 = List_1_GetEnumerator_mA73272E8E0958372DEBEDF35B986AD4569E1FEE7(L_1, List_1_GetEnumerator_mA73272E8E0958372DEBEDF35B986AD4569E1FEE7_RuntimeMethod_var);
+		V_0 = L_2;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_006e:
+			{
+				Enumerator_Dispose_m44DDCCF5BE076EE01A43CD06C9A0E9BA1919773E((&V_0), Enumerator_Dispose_m44DDCCF5BE076EE01A43CD06C9A0E9BA1919773E_RuntimeMethod_var);
+				return;
+			}
+		});
+		try
+		{
+			{
+				goto IL_0063_1;
+			}
+
+IL_0013_1:
+			{
+				//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:70>
+				KeyValuePair_2_t8E328B6AA633BD7A1A0A7230092AD096DFC3BE24 L_3;
+				L_3 = Enumerator_get_Current_m2385E018F3FC0FF1860D80E4A6FFD81BBF98C9A1_inline((&V_0), Enumerator_get_Current_m2385E018F3FC0FF1860D80E4A6FFD81BBF98C9A1_RuntimeMethod_var);
+				V_1 = L_3;
+				//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:72>
+				String_t* L_4;
+				L_4 = KeyValuePair_2_get_Key_m9823BF7D2D7CBA27D8776A5075DB3C9AC50497C0_inline((&V_1), KeyValuePair_2_get_Key_m9823BF7D2D7CBA27D8776A5075DB3C9AC50497C0_RuntimeMethod_var);
+				String_t* L_5 = ___0_name;
+				bool L_6;
+				L_6 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(L_4, L_5, NULL);
+				if (!L_6)
+				{
+					goto IL_0063_1;
+				}
+			}
+			{
+				//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:74>
+				Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* L_7 = __this->____enemies;
+				String_t* L_8;
+				L_8 = KeyValuePair_2_get_Key_m9823BF7D2D7CBA27D8776A5075DB3C9AC50497C0_inline((&V_1), KeyValuePair_2_get_Key_m9823BF7D2D7CBA27D8776A5075DB3C9AC50497C0_RuntimeMethod_var);
+				NullCheck(L_7);
+				bool L_9;
+				L_9 = Dictionary_2_Remove_m12E336D9093075EAEAAA1D6F5BD190BC8702C788(L_7, L_8, Dictionary_2_Remove_m12E336D9093075EAEAAA1D6F5BD190BC8702C788_RuntimeMethod_var);
+				//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:75>
+				String_t* L_10;
+				L_10 = KeyValuePair_2_get_Key_m9823BF7D2D7CBA27D8776A5075DB3C9AC50497C0_inline((&V_1), KeyValuePair_2_get_Key_m9823BF7D2D7CBA27D8776A5075DB3C9AC50497C0_RuntimeMethod_var);
+				Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* L_11 = __this->____enemies;
+				NullCheck(L_11);
+				int32_t L_12;
+				L_12 = Dictionary_2_get_Count_m2A585AB54CC6ABAAF264A6F399C7EA0F27E505B4(L_11, Dictionary_2_get_Count_m2A585AB54CC6ABAAF264A6F399C7EA0F27E505B4_RuntimeMethod_var);
+				int32_t L_13 = L_12;
+				RuntimeObject* L_14 = Box(il2cpp_defaults.int32_class, &L_13);
+				String_t* L_15;
+				L_15 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral9FF34CEB8F38F703A61D6E44B2470296B30CEEBC, L_10, L_14, NULL);
+				il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+				Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_15, NULL);
+			}
+
+IL_0063_1:
+			{
+				//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:70>
+				bool L_16;
+				L_16 = Enumerator_MoveNext_mA969B7323A46F0D74968AED96CEC878F0CACC066((&V_0), Enumerator_MoveNext_mA969B7323A46F0D74968AED96CEC878F0CACC066_RuntimeMethod_var);
+				if (L_16)
+				{
+					goto IL_0013_1;
+				}
+			}
+			{
+				goto IL_007c;
+			}
+		}
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_007c:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:79>
+		Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* L_17 = __this->____enemies;
+		NullCheck(L_17);
+		int32_t L_18;
+		L_18 = Dictionary_2_get_Count_m2A585AB54CC6ABAAF264A6F399C7EA0F27E505B4(L_17, Dictionary_2_get_Count_m2A585AB54CC6ABAAF264A6F399C7EA0F27E505B4_RuntimeMethod_var);
+		if (L_18)
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:80>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_19;
+		L_19 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		V_2 = L_19;
+		String_t* L_20;
+		L_20 = Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C((&V_2), NULL);
+		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_20, NULL);
+	}
+
+IL_009b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:81>
+		return;
+	}
+}
+// Method Definition Index: 86580
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExampleGameController_HandlePlayerDeathEvent_m7AB003AEE5B87C88AB7FF3540700D8B4585F16A9 (ExampleGameController_t9574E8609BB0E05A11F632B947262B3AB22C66E7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:83>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_0;
+		L_0 = SceneManager_GetActiveScene_m0B320EC4302F51A71495D1CCD1A0FF9C2ED1FDC8(NULL);
+		V_0 = L_0;
+		String_t* L_1;
+		L_1 = Scene_get_name_m3C818DFA663E159274DAD823B780C7616C5E2A8C((&V_0), NULL);
+		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_1, NULL);
+		return;
+	}
+}
+// Method Definition Index: 86581
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExampleGameController__ctor_m0EAC70717FDE63CB449C6C84353D98E59B57B4E8 (ExampleGameController_t9574E8609BB0E05A11F632B947262B3AB22C66E7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_mE9A40D292C64AF71CEAFA527D830180A7401DE2C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:23>
+		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
+		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_0, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
+		__this->____namesForEnemy = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____namesForEnemy), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/ExampleGameController.cs:27>
+		Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9* L_1 = (Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9*)il2cpp_codegen_object_new(Dictionary_2_tE4EBFFEDB34C9E56EEED67EF4437C1301A305EE9_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_mE9A40D292C64AF71CEAFA527D830180A7401DE2C(L_1, Dictionary_2__ctor_mE9A40D292C64AF71CEAFA527D830180A7401DE2C_RuntimeMethod_var);
+		__this->____enemies = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____enemies), (void*)L_1);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86583
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_add_OnItemEquipped_m2074F3A0822BA81BE8E9CE87F4BF1F64891DE57F (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___OnItemEquipped;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___OnItemEquipped);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86584
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_remove_OnItemEquipped_m7F471CC42584F682336228BFF5AD76F7F897C439 (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___OnItemEquipped;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___OnItemEquipped);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86585
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel__ctor_m258CCAD552217B479E6A3DB73C455246C1E542CB (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_character, int32_t ___1_itemIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:17>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:19>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_character;
+		__this->____character = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____character), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:20>
+		int32_t L_1 = ___1_itemIndex;
+		__this->____itemIndex = L_1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:21>
+		return;
+	}
+}
+// Method Definition Index: 86586
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_EquipsTheItem_m275BA8A65570713DCD4EED936791F964D65140D0 (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_TryGetComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m505342760374F6A1C8B06DA558E592B90512F50C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UltimateCharacterLocomotion_GetAbility_TisEquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520_mB3ED882E1215F8B6A1819CAE7B9242901F576353_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* V_0 = NULL;
+	EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B4_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B3_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:25>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->____character;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = GameObject_TryGetComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m505342760374F6A1C8B06DA558E592B90512F50C(L_0, (&V_0), GameObject_TryGetComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m505342760374F6A1C8B06DA558E592B90512F50C_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:27>
+		UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* L_2 = V_0;
+		NullCheck(L_2);
+		EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* L_3;
+		L_3 = UltimateCharacterLocomotion_GetAbility_TisEquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520_mB3ED882E1215F8B6A1819CAE7B9242901F576353(L_2, UltimateCharacterLocomotion_GetAbility_TisEquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520_mB3ED882E1215F8B6A1819CAE7B9242901F576353_RuntimeMethod_var);
+		V_1 = L_3;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:28>
+		EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* L_4 = V_1;
+		if (!L_4)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:30>
+		EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* L_5 = V_1;
+		int32_t L_6 = __this->____itemIndex;
+		NullCheck(L_5);
+		EquipUnequip_StartEquipUnequip_m396CA45CCC2FA1034E9C47068102ECE841AE5A71(L_5, L_6, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:31>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = __this->___OnItemEquipped;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8 = L_7;
+		if (L_8)
+		{
+			G_B4_0 = L_8;
+			goto IL_0030;
+		}
+		G_B3_0 = L_8;
+	}
+	{
+		return;
+	}
+
+IL_0030:
+	{
+		NullCheck(G_B4_0);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B4_0, NULL);
+	}
+
+IL_0035:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:34>
+		return;
+	}
+}
+// Method Definition Index: 86587
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_Diagnostics_mDDA07FDF81E173CEE62FF0FA67FC844BF92E1DA0 (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisCharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94_mF8F2771D3184944DF4FDCE3075AFB6661031E5B5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4A2BADFDBA7F33C0F3AFDB0884645AEC517E0213);
+		s_Il2CppMethodInitialized = true;
+	}
+	CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* V_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:38>
+		bool L_0;
+		L_0 = Input_GetKeyDown_mB237DEA6244132670D38990BAB77D813FBB028D2(((int32_t)110), NULL);
+		if (!L_0)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:40>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->____character;
+		NullCheck(L_1);
+		CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* L_2;
+		L_2 = GameObject_GetComponent_TisCharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94_mF8F2771D3184944DF4FDCE3075AFB6661031E5B5(L_1, GameObject_GetComponent_TisCharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94_mF8F2771D3184944DF4FDCE3075AFB6661031E5B5_RuntimeMethod_var);
+		V_0 = L_2;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:41>
+		CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* L_3 = V_0;
+		CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* L_4 = V_0;
+		NullCheck(L_4);
+		float L_5;
+		L_5 = Health_get_HealthValue_m6A59FAD9EDB89857211968A6FEABEA3862B581C2(L_4, NULL);
+		NullCheck(L_3);
+		Health_Damage_m117E07A40719D9845F65BE5EC77ACB183E1AC07A(L_3, L_5, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:42>
+		CharacterHealth_t120CEB7B928B86817F951799BAAC01A7ACB00D94* L_6 = V_0;
+		NullCheck(L_6);
+		float L_7;
+		L_7 = Health_get_HealthValue_m6A59FAD9EDB89857211968A6FEABEA3862B581C2(L_6, NULL);
+		float L_8 = L_7;
+		RuntimeObject* L_9 = Box(il2cpp_defaults.single_class, &L_8);
+		String_t* L_10;
+		L_10 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteral4A2BADFDBA7F33C0F3AFDB0884645AEC517E0213, L_9, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_10, NULL);
+	}
+
+IL_003b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:44>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86588
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterView_BindViewModel_m328B435E1788598F2F240A6DB58E2FFDDD91D0CC (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* ___0_viewModel, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:11>
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_0 = ___0_viewModel;
+		__this->____viewModel = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____viewModel), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:12>
+		return;
+	}
+}
+// Method Definition Index: 86589
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterView_Update_m312C42CE5CD0E91C1E32B593694D8354D6278277 (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, const RuntimeMethod* method) 
+{
+	CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* G_B2_0 = NULL;
+	CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* G_B1_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:14>
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_0 = __this->____viewModel;
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000b;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		return;
+	}
+
+IL_000b:
+	{
+		NullCheck(G_B2_0);
+		CharacterViewModel_Diagnostics_m86CE8AABF8B011B5329B7FFB9B4CBBB5D63668B1(G_B2_0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 86590
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterView__ctor_mB356E9851459869C1A819F1242E2E933C9FC24CE (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86591
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_add_OnItemEquipped_mBA7122400A0780BEDF1E6C14889A77C0EE7D7C79 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___OnItemEquipped;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___OnItemEquipped);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86592
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_remove_OnItemEquipped_mB89D9DE587B7AE320C7F12DC71C484E68BA73C11 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___OnItemEquipped;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___OnItemEquipped);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86593
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel__ctor_mD29579B22320E9D9B43ED36525FFFDA2FA996467 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* ___0_model, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CharacterViewModel_HandleEquippedItem_mEE7CD7E6CFA38C5CDAC07CA11FD68B5AF56EC61F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:11>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:13>
+		CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* L_0 = ___0_model;
+		__this->____model = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____model), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:14>
+		CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* L_1 = __this->____model;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_2, __this, (intptr_t)((void*)CharacterViewModel_HandleEquippedItem_mEE7CD7E6CFA38C5CDAC07CA11FD68B5AF56EC61F_RuntimeMethod_var), NULL);
+		NullCheck(L_1);
+		CharacterModel_add_OnItemEquipped_m2074F3A0822BA81BE8E9CE87F4BF1F64891DE57F(L_1, L_2, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:15>
+		return;
+	}
+}
+// Method Definition Index: 86594
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_HandleEquippedItem_mEE7CD7E6CFA38C5CDAC07CA11FD68B5AF56EC61F (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, const RuntimeMethod* method) 
+{
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B1_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:17>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___OnItemEquipped;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000b;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		return;
+	}
+
+IL_000b:
+	{
+		NullCheck(G_B2_0);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B2_0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 86595
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_EquipsItem_mA560B1F8FBA5B7B1CB8A4DA0482AD38AB5FCF9BE (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:19>
+		CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* L_0 = __this->____model;
+		NullCheck(L_0);
+		CharacterModel_EquipsTheItem_m275BA8A65570713DCD4EED936791F964D65140D0(L_0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 86596
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_Diagnostics_m86CE8AABF8B011B5329B7FFB9B4CBBB5D63668B1 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:21>
+		CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* L_0 = __this->____model;
+		NullCheck(L_0);
+		CharacterModel_Diagnostics_mDDA07FDF81E173CEE62FF0FA67FC844BF92E1DA0(L_0, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 43894
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Distance_m2314DB9B8BD01157E013DF87BEA557375C7F9FF9_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	float V_2 = 0.0f;
+	float V_3 = 0.0f;
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		V_0 = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		V_1 = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		V_2 = ((float)il2cpp_codegen_subtract(L_9, L_11));
+		float L_12 = V_0;
+		float L_13 = V_0;
+		float L_14 = V_1;
+		float L_15 = V_1;
+		float L_16 = V_2;
+		float L_17 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_18;
+		L_18 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_12, L_13)), ((float)il2cpp_codegen_multiply(L_14, L_15)))), ((float)il2cpp_codegen_multiply(L_16, L_17))))));
+		V_3 = ((float)L_18);
+		goto IL_0040;
+	}
+
+IL_0040:
+	{
+		float L_19 = V_3;
+		return L_19;
+	}
+}
+// Method Definition Index: 86550
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* EnemyModel_get_Name_m8C16979CE0C2CA991AED2822D3B3E725E159AD94_inline (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:15>
+		String_t* L_0 = __this->____name;
+		return L_0;
+	}
+}
+// Method Definition Index: 27811
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnityVector3Vector3GameObjectEvent_t28B05EE98892B54B0776EDD956D1B827C5E70364* Health_get_OnDeathEvent_m72C47A9E7FEDF206351AF56A4DEF4D24D388A778_inline (Health_t649A0DE35B5DF024967116DC4E4956CCB2673886* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Traits/Health.cs:108>
+		UnityVector3Vector3GameObjectEvent_t28B05EE98892B54B0776EDD956D1B827C5E70364* L_0 = __this->___m_OnDeathEvent;
+		return L_0;
+	}
+}
+// Method Definition Index: 86551
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* EnemyModel_get_EnemyAI_m9C3EFA021479CE0DA6838AF2B6FCEA83ED778B2A_inline (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:16>
+		EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* L_0 = __this->____enemyAI;
+		return L_0;
+	}
+}
+// Method Definition Index: 86552
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* EnemyModel_get_EnemyDamage_m0469D1718FEB018FE71BA355EC9A6FBA6386A2FA_inline (EnemyModel_tACD6B781B7DAB83E205E41329CE76603CCE8AF89* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyModel.cs:17>
+		EnemyDamage_tDE1D18E147F320E7AA799274AF742F0C82080659* L_0 = __this->____enemyDamage;
+		return L_0;
+	}
+}
+// Method Definition Index: 86544
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EnemyAI_SetNavMeshAgent_m6447BE4A005125D0DC83B8DCB5037623D302F1DD_inline (EnemyAI_tDD7D66FAEF06934B657690F511F9288440E28D0C* __this, NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* ___0_agent, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Enemy/EnemyAI.cs:13>
+		NavMeshAgent_t5D0CCC0B3B78242F286C9BD8EDD87C3CCBD0A66F* L_0 = ___0_agent;
+		__this->____agent = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____agent), (void*)L_0);
+		return;
+	}
+}
+// Method Definition Index: 607
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 43914
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		memset((&L_9), 0, sizeof(L_9));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_9), ((float)il2cpp_codegen_multiply(L_1, L_2)), ((float)il2cpp_codegen_multiply(L_4, L_5)), ((float)il2cpp_codegen_multiply(L_7, L_8)), NULL);
+		V_0 = L_9;
+		goto IL_0021;
+	}
+
+IL_0021:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
+		return L_10;
+	}
+}
+// Method Definition Index: 43767
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_red_mA2E53E7173FDC97E68E335049AB0FAAEE43A844D_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (0.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 43765
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (1.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 86588
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CharacterView_BindViewModel_m328B435E1788598F2F240A6DB58E2FFDDD91D0CC_inline (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* ___0_viewModel, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:11>
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_0 = ___0_viewModel;
+		__this->____viewModel = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____viewModel), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:12>
+		return;
+	}
+}
+// Method Definition Index: 609
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 611
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_m50A62593A87E11ED31B47FE46E633AB3B9A7666C_gshared_inline (Action_2_t4195ED8D681728C29103F36BCD591C0F089C9132* __this, float ___0_arg1, float ___1_arg2, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, float, float, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}
+// Method Definition Index: 9295
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mB407E755F3B4C51C54D24338D00A352E5B16E7F3_gshared_inline (Enumerator_t44124D16E0B2F7308FF4069BE06369B5A83896EB* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->____currentValue;
+		return L_0;
+	}
+}
+// Method Definition Index: 9399
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 Enumerator_get_Current_m2E99DFD369025C91E4B23FA90EE17A41271106A4_gshared_inline (Enumerator_t81E3046D0BB629D86FAC325CBBF319731C3E36A4* __this, const RuntimeMethod* method) 
+{
+	{
+		KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230 L_0 = __this->____current;
+		return L_0;
+	}
+}
+// Method Definition Index: 9329
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* KeyValuePair_2_get_Key_mBD8EA7557C27E6956F2AF29DA3F7499B2F51A282_gshared_inline (KeyValuePair_2_tFC32D2507216293851350D29B64D79F950B55230* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___key;
+		return L_0;
+	}
+}
+// Method Definition Index: 43877
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		return;
+	}
+}
+// Method Definition Index: 43740
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_r;
+		__this->___r = L_0;
+		float L_1 = ___1_g;
+		__this->___g = L_1;
+		float L_2 = ___2_b;
+		__this->___b = L_2;
+		float L_3 = ___3_a;
+		__this->___a = L_3;
+		return;
+	}
+}

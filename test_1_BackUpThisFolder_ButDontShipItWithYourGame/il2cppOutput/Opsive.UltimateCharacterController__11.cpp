@@ -1,0 +1,5500 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename T1, typename T2>
+struct VirtualActionInvoker2
+{
+	typedef void (*Action)(void*, T1, T2, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, p2, invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct VirtualFuncInvoker1
+{
+	typedef R (*Func)(void*, T1, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename R, typename T1, typename T2, typename T3>
+struct VirtualFuncInvoker3
+{
+	typedef R (*Func)(void*, T1, T2, T3, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2, T3 p3)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, p2, p3, invokeData.method);
+	}
+};
+template <typename R, typename T1, typename T2, typename T3, typename T4>
+struct VirtualFuncInvoker4
+{
+	typedef R (*Func)(void*, T1, T2, T3, T4, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2, T3 p3, T4 p4)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, p2, p3, p4, invokeData.method);
+	}
+};
+template <typename R, typename T1, typename T2, typename T3, typename T4, typename T5, typename T6>
+struct VirtualFuncInvoker6
+{
+	typedef R (*Func)(void*, T1, T2, T3, T4, T5, T6, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2, T3 p3, T4 p4, T5 p5, T6 p6)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, p2, p3, p4, p5, p6, invokeData.method);
+	}
+};
+
+struct Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C;
+struct Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C;
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
+struct Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9;
+struct Action_3_t2F2C0D28921166F1575DAC8317EA589F281101DF;
+struct Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F;
+struct Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA;
+struct Dictionary_2_t46262226BD05F4029478B2BB9E4D432CC7229F63;
+struct Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588;
+struct Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9;
+struct IEqualityComparer_1_tFE667855A98BB6902B52DD03254BE42CC7CEB26E;
+struct KeyCollection_t2CEEBA9B8DFB84F8BE964306182039C84B67B0EE;
+struct List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79;
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D;
+struct UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C;
+struct ValueCollection_t202B67677FA0B7CEC24D83D2ABD143E181F85CC8;
+struct EntryU5BU5D_tC0226719654A435589E865A5DD931A8D9B917356;
+struct AbilityU5BU5D_tCE2A8EDF376D8D061B7D1168628EAA221C318ACB;
+struct ActiveInputEventU5BU5D_tBFB3E6939857A2540443B4FD0D53BE7CD056C5B9;
+struct AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31;
+struct AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct EffectU5BU5D_tE3A3D93A2206E6D0A9BF90893ECB24BF5CA461FD;
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct ItemAbilityU5BU5D_tB267F3D884F1B7023E09B4965633D6439D116700;
+struct MovementTypeU5BU5D_t5BEA382E9FC4A55BFD762024C22C2EB4F4FA7589;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8;
+struct SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88;
+struct StateU5BU5D_tEE270E79D5D3A85D68F89BC1E5C73DF7F057627C;
+struct TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+struct Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct ViewTypeU5BU5D_t7915FE1FCAA0A91BF60315E15261F5C976A222DB;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883;
+struct AnimatorMonitor_t6C7FC53121D35C74F7B60094AF46CE1B0F396831;
+struct Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA;
+struct AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20;
+struct AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01;
+struct AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C;
+struct AudioMixerGroup_tD29AC8336F7425DF007944F8195CEABF34FC3311;
+struct AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299;
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA;
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+struct CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040;
+struct CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct ILookSource_tF35560C2C13B694908DE431A4B72B2E64F96EF37;
+struct InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66;
+struct ItemEquipVerifier_tC629DC9F5C56BF7E182C5BB8311FF65FB99E7566;
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct MoveTowards_t9233D7CF3BB2D06C516F5EA17215A74A747F6201;
+struct MovementType_tABAABE3DAC156A1C8726B45BBC5EC650036529BF;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC;
+struct RecommendedMovementType_t8EE9F8980A767DD75EBAE63BCCFED4B824FE6C6E;
+struct Rigidbody_t268697F5A994213ED97393309870968BC1C7393C;
+struct ScheduledEventBase_t5ED9226D3080AC03239C8882BFE94A879D2FFDF5;
+struct StateObject_tA78A3CC7AC99F530A8AE019745B9D0BAD3072754;
+struct String_t;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct Transition_t9A0742D2359B40BE341275D544077A7132772995;
+struct Type_t;
+struct UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014;
+struct UnityAbilityBoolEvent_t44B33D93826E4951EFF41811DE8743F575D80D2C;
+struct UnityBoolEvent_t7A9ED47A3EF8C7CF6D4F725111852661D9E2F600;
+struct UnityFloatEvent_tE4EFC3748D415D5BF66A0EC620A4801DEC68D8B0;
+struct UnityItemAbilityBoolEvent_t21DA60611D5D52D46681F3B95763FD0904723EAF;
+struct UnityMovementTypeBoolEvent_t4C9071A9374FB50F14DF95DAA2E1C39F47F018C6;
+struct UnityTransformEvent_t5D3F29F7E3DBE8FD5F69D8DF30F08C12F08DA981;
+struct UnityViewTypeBoolEvent_t642529DA4F5AC4A70E11E5B996EFA28F42C23858;
+struct ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E;
+struct PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072;
+struct AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58;
+struct RaycastHitComparer_tF93D40633775F3247CC31C929E0BB98DA01EB5D0;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GameObjectExtensions_t2ABC0AECCF5D69B4434AE4E8BC92E40A738EB6AD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* MathUtility_t3C0CA5FB3C6208B6A12E6C07C4AB423A19FF3A5B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral0407A7FBC080E237103A6AFA316D15CAA5AF4752;
+IL2CPP_EXTERN_C String_t* _stringLiteral37DF5743172CAAE46AC3961AC3795481BCEABE31;
+IL2CPP_EXTERN_C String_t* _stringLiteral3AEA4B4D474B382796BE8CB3FB2721A7AC5E0B13;
+IL2CPP_EXTERN_C String_t* _stringLiteral7BE11BF11C5BD3E06E691B96CDDE5B2B5938E572;
+IL2CPP_EXTERN_C String_t* _stringLiteralA68B6DB88EDD7FEA6AF5DA4BA0C880231B0386A9;
+IL2CPP_EXTERN_C String_t* _stringLiteralA742512C8A54DBD4D3F6A1254F25864A50BED577;
+IL2CPP_EXTERN_C String_t* _stringLiteralB0CD041CA6995006AE4352B2F76617EDFD918466;
+IL2CPP_EXTERN_C String_t* _stringLiteralC0337DCE556E8A375C9337CDA50BEC27C7CC40D3;
+IL2CPP_EXTERN_C String_t* _stringLiteralD1173E3EEFFAC6D8EAC8C4682BB586955B246C3D;
+IL2CPP_EXTERN_C String_t* _stringLiteralD982C1E6B4ADBB74D596585C034A3FFFE40038DD;
+IL2CPP_EXTERN_C String_t* _stringLiteralDE36A948A7599C01818ADEADAE6F54491FC4014D;
+IL2CPP_EXTERN_C String_t* _stringLiteralE16EFE13C5C08096A869677E0912595D5D6C1C03;
+IL2CPP_EXTERN_C const RuntimeMethod* Array_Resize_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_mABB72A6B6D14F70A8F66990EC3BBBEE8345E7A9C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AudioManager_SceneUnloaded_m284F5478AB720C5A28D6D1504DF44CFF0F931663_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CameraControllerHandler_OnActivate_mE04F0A4E5C393F011F45E60E2CBD1D0FDB322E69_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CameraControllerHandler_OnAttachCharacter_mF843DF6B43F10D1280576FC1A79DAFDAE975C3E2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CameraControllerHandler_OnDeath_mB325B356D3967FE7307362AAC4689BD20F05A790_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CameraControllerHandler_OnEnableGameplayInput_m3EC796A55A7DA2A3E7ADE4E9350A936D5906E341_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CameraControllerHandler_OnRespawn_m92FD127EDEDD22EB2F4D73FD9C2750302CBEE1A6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisCameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040_m744D8381E5682998B7F7A861C5283B87A3A66742_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_m5AF3A9EE65F9B4C82E34476785DD6DA3FC0A0A5A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_ContainsKey_m1CE95352B540E658A21BDCABDCB810AA13F63413_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m37AD8C0DB40ADE5403461C1980A2FF37A4E7072B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_get_Item_m4426EBA152DAD6428E55ABA19D999EBFADB148FF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EventHandler_ExecuteEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m345CE3ED5C3425F9A72629F061221C984C2C14F3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EventHandler_ExecuteEvent_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mFD1163E98B10823411BE30468D02DA88C38E9336_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EventHandler_RegisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFCA8D139757D5DEB72D1739AADDA680985C6FA2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EventHandler_RegisterEvent_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m55DBB5A25845D0ECF6880A9C20DE74C7F89A9FCA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EventHandler_RegisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m3B0551B75918F0CB3D67FD8A45E35282AF5806A7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EventHandler_UnregisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFD3A4767BAA42B021E0E51AA325DF297D300E7A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EventHandler_UnregisterEvent_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_mBD6B9F0DBF7A48698DD851C0D51B3D22857D3123_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EventHandler_UnregisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m6B5EACCFA9777D8C73C3C47CDE4EA53BFB839D0D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObjectExtensions_GetCachedComponent_TisCharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE_mB1D1055936323514D502A06BB2386ADEA100642B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObjectExtensions_GetCachedComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m0DFC2A0C7E0730D042457775BFFDFF02A33C7640_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisAudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_m435DD8C3F8AB26D340D69B47626C0BFDB3FFF1F6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponent_TisPlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC_m29636A57C4F32A541D4672907CF88FA66C71BC47_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponents_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_mF9FEBC6AE2FAB050FE406C18E6E67399533EF143_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mE8333DD79116623F2753A281045B0D044B5CB8DA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Remove_mD8800F900C0B92C8E3B6C463653A2FE90748BC2E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mCFF55F0C5641ADDB4F6740A4E43DD7D09206B6F1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_mF670AD5E914EC6140E0BAFC167957824CBF80714_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C_RuntimeMethod_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+
+struct AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31;
+struct AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_tC0226719654A435589E865A5DD931A8D9B917356* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_t2CEEBA9B8DFB84F8BE964306182039C84B67B0EE* ____keys;
+	ValueCollection_t202B67677FA0B7CEC24D83D2ABD143E181F85CC8* ____values;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79  : public RuntimeObject
+{
+	ActiveInputEventU5BU5D_tBFB3E6939857A2540443B4FD0D53BE7CD056C5B9* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D  : public RuntimeObject
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct U3CPrivateImplementationDetailsU3E_t50FC0863811FA3EF103252F457C8D741932873C5  : public RuntimeObject
+{
+};
+struct Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA  : public RuntimeObject
+{
+};
+struct AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01  : public RuntimeObject
+{
+	float ___m_Delay;
+	AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31* ___m_AudioClips;
+};
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+struct StateObject_tA78A3CC7AC99F530A8AE019745B9D0BAD3072754  : public RuntimeObject
+{
+	StateU5BU5D_tEE270E79D5D3A85D68F89BC1E5C73DF7F057627C* ___m_States;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58  : public RuntimeObject
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* ___m_AudioSources;
+	int32_t ___m_ReserveCount;
+	int32_t ___m_Index;
+	bool ___m_AudioManagerGameObject;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB 
+{
+	int32_t ___m_Mask;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct RecommendedMovementType_t8EE9F8980A767DD75EBAE63BCCFED4B824FE6C6E  : public Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA
+{
+	Type_t* ___m_Type;
+};
+struct Scene_tA1DC762B79745EB5140F054C884855B922318356 
+{
+	int32_t ___m_Handle;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E  : public StateObject_tA78A3CC7AC99F530A8AE019745B9D0BAD3072754
+{
+	CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* ___m_CameraController;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Transform;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Character;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_CharacterTransform;
+	UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* ___m_CharacterLocomotion;
+	CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE* ___m_CharacterLayerManager;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D28520_t9C3E618BBC47624582ACAE0FB7019701808EB2A1 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D28520_t9C3E618BBC47624582ACAE0FB7019701808EB2A1__padding[28520];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D30238_t8D9E9E90FCE6AAC090F66620E0E5BAE24E00F4AC 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D30238_t8D9E9E90FCE6AAC090F66620E0E5BAE24E00F4AC__padding[30238];
+	};
+};
+#pragma pack(pop, tp)
+struct AudioRolloffMode_tA944C7222A7D47A746407C74368B413CDA1B6B7B 
+{
+	int32_t ___value__;
+};
+struct AudioVelocityUpdateMode_tF7763A78F66027066CD32B02EA361179F8C3EA06 
+{
+	int32_t ___value__;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct HumanBodyBones_tA2A904890A05ABCFFAB7E119244E97C5EA9807E6 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Direction;
+};
+struct RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Point;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Normal;
+	uint32_t ___m_FaceID;
+	float ___m_Distance;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_UV;
+	int32_t ___m_Collider;
+};
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	intptr_t ___value;
+};
+struct Transition_t9A0742D2359B40BE341275D544077A7132772995  : public ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E
+{
+	float ___m_FirstToThirdTransitionDuration;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_StartFirstPersonCameraOffset;
+	float ___m_ThirdToFirstTransitionDuration;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_EndFirstPersonCameraOffset;
+	float ___m_ThirdToThirdTransitionDuration;
+	bool ___m_IsTransitioning;
+	ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* ___m_TransitionFrom;
+	ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* ___m_TransitionTo;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_StartRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_StartPosition;
+	float ___m_TransitionDuration;
+	float ___m_CurrentTransition;
+	float ___m_StartTransition;
+	bool ___m_NotifyTransitionComplete;
+};
+struct Type_tF9A3CEBC6448A2D2658CBD09B7936D76A0539C07 
+{
+	int32_t ___value__;
+};
+struct UpdateLocation_t5535D0AE166FB93BA09AE5FB8C7ED7BD179931C1 
+{
+	int32_t ___value__;
+};
+struct LookVectorMode_tD4D1A54C807073C15F45006861FC5EED634B6034 
+{
+	int32_t ___value__;
+};
+struct ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6  : public RuntimeObject
+{
+	int32_t ___m_InputType;
+	String_t* ___m_InputName;
+	float ___m_LongPressDuration;
+	bool ___m_WaitForLongPressRelease;
+	String_t* ___m_EventName;
+};
+struct AudioMixerGroup_tD29AC8336F7425DF007944F8195CEABF34FC3311  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct AudioResource_t35B84706031E4F08C928B1640B804839F4B6500A  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct Type_t  : public MemberInfo_t
+{
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
+struct Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C  : public MulticastDelegate_t
+{
+};
+struct Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C  : public MulticastDelegate_t
+{
+};
+struct Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9  : public MulticastDelegate_t
+{
+};
+struct UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C  : public MulticastDelegate_t
+{
+};
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
+{
+};
+struct AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20  : public AudioResource_t35B84706031E4F08C928B1640B804839F4B6500A
+{
+	PCMReaderCallback_t3396D9613664F0AFF65FB91018FD0F901CC16F1E* ___m_PCMReaderCallback;
+	PCMSetPositionCallback_t8D7135A2FB40647CAEC93F5254AD59E18DEB6072* ___m_PCMSetPositionCallback;
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct AudioBehaviour_t2DC0BEF7B020C952F3D2DA5AAAC88501C7EEB941  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* ___m_GameObjectAudioSourcesMap;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+};
+struct AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299  : public AudioBehaviour_t2DC0BEF7B020C952F3D2DA5AAAC88501C7EEB941
+{
+};
+struct CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	String_t* ___m_ZoomInputName;
+	bool ___m_ContinuousZoom;
+	String_t* ___m_TogglePerspectiveInputName;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* ___m_CameraController;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Character;
+	PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* ___m_PlayerInput;
+	bool ___m_AllowGameplayInput;
+	List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* ___m_ActiveInputList;
+};
+struct CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___m_EnemyLayers;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___m_InvisibleLayers;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___m_SolidObjectLayers;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___m_CharacterLayer;
+};
+struct StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	StateU5BU5D_tEE270E79D5D3A85D68F89BC1E5C73DF7F057627C* ___m_States;
+};
+struct CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040  : public StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9
+{
+	bool ___m_InitCharacterOnAwake;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Character;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Anchor;
+	bool ___m_AutoAnchor;
+	int32_t ___m_AutoAnchorBone;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_AnchorOffset;
+	String_t* ___m_ViewTypeFullName;
+	String_t* ___m_FirstPersonViewTypeFullName;
+	String_t* ___m_ThirdPersonViewTypeFullName;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_ViewTypeData;
+	bool ___m_CanChangePerspectives;
+	bool ___m_CanZoom;
+	String_t* ___m_ZoomState;
+	bool ___m_StateAppendItemIdentifierName;
+	UnityViewTypeBoolEvent_t642529DA4F5AC4A70E11E5B996EFA28F42C23858* ___m_OnChangeViewTypesEvent;
+	UnityBoolEvent_t7A9ED47A3EF8C7CF6D4F725111852661D9E2F600* ___m_OnChangePerspectivesEvent;
+	UnityBoolEvent_t7A9ED47A3EF8C7CF6D4F725111852661D9E2F600* ___m_OnZoomEvent;
+	int32_t ___m_KinematicObjectIndex;
+	ViewTypeU5BU5D_t7915FE1FCAA0A91BF60315E15261F5C976A222DB* ___m_ViewTypes;
+	ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* ___m_ViewType;
+	Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* ___m_ViewTypeNameMap;
+	ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* ___m_FirstPersonViewType;
+	ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* ___m_ThirdPersonViewType;
+	Transition_t9A0742D2359B40BE341275D544077A7132772995* ___m_Transitioner;
+	bool ___m_ZoomInput;
+	bool ___m_Zoom;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Transform;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_CharacterTransform;
+	UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* ___m_CharacterLocomotion;
+	InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66* ___m_CharacterInventory;
+};
+struct CharacterLocomotion_t6FCD9F784CF82DD7D577575195F9774EFFDD723C  : public StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9
+{
+	bool ___m_UseRootMotionPosition;
+	float ___m_RootMotionSpeedMultiplier;
+	float ___m_RootMotionAirForceMultiplier;
+	bool ___m_UseRootMotionRotation;
+	float ___m_RootMotionRotationMultiplier;
+	float ___m_MotorRotationSpeed;
+	float ___m_Mass;
+	float ___m_SkinWidth;
+	float ___m_SlopeLimit;
+	float ___m_MaxStepHeight;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MotorAcceleration;
+	float ___m_MotorDamping;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MotorAirborneAcceleration;
+	float ___m_MotorAirborneDamping;
+	float ___m_MotorBackwardsMultiplier;
+	float ___m_PreviousAccelerationInfluence;
+	bool ___m_AdjustMotorForceOnSlope;
+	float ___m_MotorSlopeForceUp;
+	float ___m_MotorSlopeForceDown;
+	float ___m_ExternalForceDamping;
+	float ___m_ExternalForceAirDamping;
+	bool ___m_StickToGround;
+	float ___m_Stickiness;
+	float ___m_TimeScale;
+	bool ___m_UseGravity;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_GravityDirection;
+	float ___m_GravityMagnitude;
+	bool ___m_DetectHorizontalCollisions;
+	bool ___m_DetectVerticalCollisions;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___m_ColliderLayerMask;
+	int32_t ___m_MaxCollisionCount;
+	int32_t ___m_MaxSoftForceFrames;
+	int32_t ___m_RotationCollisionCheckCount;
+	int32_t ___m_MaxOverlapIterations;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___m_WallGlideCurve;
+	float ___m_WallBounceModifier;
+	bool ___m_StickToMovingPlatform;
+	float ___m_MovingPlatformSeperationVelocity;
+	float ___m_MinHorizontalMovingPlatformStickSpeed;
+	float ___m_MovingPlatformForceDamping;
+	TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* ___m_SmoothedBones;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Transform;
+	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___m_Rigidbody;
+	AnimatorMonitor_t6C7FC53121D35C74F7B60094AF46CE1B0F396831* ___m_AnimatorMonitor;
+	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___m_Colliders;
+	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___m_IgnoredColliders;
+	int32_t ___m_ColliderCount;
+	int32_t ___m_IgnoredColliderCount;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___m_ColliderGameObjects;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___m_IgnoredColliderGameObjects;
+	CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE* ___m_CharacterLayerManager;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_GroundRaycastHit;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_GroundRaycastOrigin;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_GroundHitTransform;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_HorizontalRaycastHit;
+	RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8* ___m_RaycastHits;
+	RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8* ___m_CombinedRaycastHits;
+	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___m_OverlapColliderHit;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_BlankRaycastHit;
+	Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 ___m_SlopeRay;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_RaycastHit;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Up;
+	float ___m_Height;
+	float ___m_Radius;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MotorThrottle;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_MotorRotation;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_PrevMotorRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MoveDirection;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_Torque;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PrevPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Velocity;
+	bool ___m_CheckRotationCollision;
+	bool ___m_AllowUseGravity;
+	bool ___m_ForceUseGravity;
+	bool ___m_AllowRootMotionPosition;
+	bool ___m_AllowRootMotionRotation;
+	bool ___m_ForceRootMotionPosition;
+	bool ___m_ForceRootMotionRotation;
+	bool ___m_AllowHorizontalCollisionDetection;
+	bool ___m_ForceHorizontalCollisionDetection;
+	bool ___m_AllowVerticalCollisionDetection;
+	bool ___m_ForceVerticalCollisionDetection;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_AnimatorDeltaPosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_AnimatorDeltaRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_LocalRootMotionForce;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_LocalRootMotionRotation;
+	float ___m_SlopeFactor;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_ExternalForce;
+	float ___m_GravityAmount;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_SoftForceFrames;
+	RaycastHitComparer_tF93D40633775F3247CC31C929E0BB98DA01EB5D0* ___m_RaycastHitComparer;
+	Dictionary_2_t46262226BD05F4029478B2BB9E4D432CC7229F63* ___m_ColliderIndexMap;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_ColliderLayers;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_IgnoredColliderLayers;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_InputVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_DeltaRotation;
+	bool ___m_Grounded;
+	bool ___m_CollisionLayerEnabled;
+	bool ___m_AlignToGravity;
+	bool ___m_SmoothGravityYawDelta;
+	bool ___m_ManualMove;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Platform;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PlatformRelativePosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_PlatformRotationOffset;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_PlatformTorque;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PlatformMovement;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PlatformVelocity;
+	bool ___m_GroundedMovingPlatform;
+	bool ___m_PlatformOverride;
+};
+struct PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC  : public StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9
+{
+	String_t* ___m_HorizontalLookInputName;
+	String_t* ___m_VerticalLookInputName;
+	int32_t ___m_LookVectorMode;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_LookSensitivity;
+	float ___m_LookSensitivityMultiplier;
+	int32_t ___m_SmoothLookSteps;
+	float ___m_SmoothLookWeight;
+	float ___m_SmoothExponent;
+	float ___m_LookAccelerationThreshold;
+	float ___m_ControllerConnectedCheckRate;
+	String_t* ___m_ConnectedControllerState;
+	UnityBoolEvent_t7A9ED47A3EF8C7CF6D4F725111852661D9E2F600* ___m_EnableGamplayInputEvent;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___m_SmoothLookBuffer;
+	int32_t ___m_SmoothLookBufferIndex;
+	int32_t ___m_SmoothLookBufferCount;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_RawLookVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_CurrentLookVector;
+	float ___m_TimeScale;
+	bool ___m_ControllerConnected;
+	Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* ___m_ButtonDownTime;
+	Dictionary_2_tFF5BAE20C79FF62D8212212465EDB4D26909FFE9* ___m_ButtonUpTime;
+	ScheduledEventBase_t5ED9226D3080AC03239C8882BFE94A879D2FFDF5* ___m_ControllerCheckEvent;
+	bool ___m_AllowInput;
+	bool ___m_Death;
+};
+struct UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014  : public CharacterLocomotion_t6FCD9F784CF82DD7D577575195F9774EFFDD723C
+{
+	int32_t ___m_UpdateLocation;
+	String_t* ___m_FirstPersonStateName;
+	String_t* ___m_ThirdPersonStateName;
+	String_t* ___m_MovingStateName;
+	String_t* ___m_AirborneStateName;
+	String_t* ___m_MovementTypeFullName;
+	String_t* ___m_FirstPersonMovementTypeFullName;
+	String_t* ___m_ThirdPersonMovementTypeFullName;
+	float ___m_YawMultiplier;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_MovementTypeData;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_AbilityData;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_ItemAbilityData;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_EffectData;
+	UnityMovementTypeBoolEvent_t4C9071A9374FB50F14DF95DAA2E1C39F47F018C6* ___m_OnMovementTypeActiveEvent;
+	UnityAbilityBoolEvent_t44B33D93826E4951EFF41811DE8743F575D80D2C* ___m_OnAbilityActiveEvent;
+	UnityItemAbilityBoolEvent_t21DA60611D5D52D46681F3B95763FD0904723EAF* ___m_OnItemAbilityActiveEvent;
+	UnityBoolEvent_t7A9ED47A3EF8C7CF6D4F725111852661D9E2F600* ___m_OnGroundedEvent;
+	UnityFloatEvent_tE4EFC3748D415D5BF66A0EC620A4801DEC68D8B0* ___m_OnLandEvent;
+	UnityFloatEvent_tE4EFC3748D415D5BF66A0EC620A4801DEC68D8B0* ___m_OnChangeTimeScaleEvent;
+	UnityTransformEvent_t5D3F29F7E3DBE8FD5F69D8DF30F08C12F08DA981* ___m_OnChangeMovingPlatformsEvent;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___m_Animator;
+	int32_t ___m_KinematicObjectIndex;
+	float ___m_MaxHeight;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MaxHeightPosition;
+	float ___m_YawAngle;
+	float ___m_PrevPlatformYawOffset;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_RawInputVector;
+	bool ___m_Moving;
+	bool ___m_MovingParameter;
+	RuntimeObject* ___m_LookSource;
+	MovementTypeU5BU5D_t5BEA382E9FC4A55BFD762024C22C2EB4F4FA7589* ___m_MovementTypes;
+	AbilityU5BU5D_tCE2A8EDF376D8D061B7D1168628EAA221C318ACB* ___m_Abilities;
+	AbilityU5BU5D_tCE2A8EDF376D8D061B7D1168628EAA221C318ACB* ___m_ActiveAbilities;
+	int32_t ___m_ActiveAbilityCount;
+	bool ___m_DirtyAbilityParameter;
+	MoveTowards_t9233D7CF3BB2D06C516F5EA17215A74A747F6201* ___m_MoveTowardsAbility;
+	ItemEquipVerifier_tC629DC9F5C56BF7E182C5BB8311FF65FB99E7566* ___m_ItemEquipVerifierAbility;
+	ItemAbilityU5BU5D_tB267F3D884F1B7023E09B4965633D6439D116700* ___m_ItemAbilities;
+	ItemAbilityU5BU5D_tB267F3D884F1B7023E09B4965633D6439D116700* ___m_ActiveItemAbilities;
+	int32_t ___m_ActiveItemAbilityCount;
+	bool ___m_DirtyItemAbilityParameter;
+	EffectU5BU5D_tE3A3D93A2206E6D0A9BF90893ECB24BF5CA461FD* ___m_Effects;
+	EffectU5BU5D_tE3A3D93A2206E6D0A9BF90893ECB24BF5CA461FD* ___m_ActiveEffects;
+	int32_t ___m_ActiveEffectCount;
+	Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* ___m_MovementTypeNameMap;
+	MovementType_tABAABE3DAC156A1C8726B45BBC5EC650036529BF* ___m_MovementType;
+	bool ___m_FirstPersonPerspective;
+	bool ___m_Alive;
+	bool ___m_Aiming;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_AbilityMotor;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_ItemSlotStateIndex;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_ItemSlotSubstateIndex;
+};
+struct List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79_StaticFields
+{
+	ActiveInputEventU5BU5D_tBFB3E6939857A2540443B4FD0D53BE7CD056C5B9* ___s_emptyArray;
+};
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_StaticFields
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___s_emptyArray;
+};
+struct U3CPrivateImplementationDetailsU3E_t50FC0863811FA3EF103252F457C8D741932873C5_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D30238_t8D9E9E90FCE6AAC090F66620E0E5BAE24E00F4AC ___7D9F7DE291069246D0948A766F124FB184AEAC0B8AAA778ECD265BF97AD6F6C5;
+	__StaticArrayInitTypeSizeU3D28520_t9C3E618BBC47624582ACAE0FB7019701808EB2A1 ___D465774478D047164169DA57D2DC37FAC1C8ADA7E1178E11F586BFF4E1FE244D;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields
+{
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___identityQuaternion;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Type_t_StaticFields
+{
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder;
+	Il2CppChar ___Delimiter;
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes;
+	RuntimeObject* ___Missing;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
+};
+struct AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields
+{
+	AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* ___s_Instance;
+	bool ___s_Initialized;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31  : public RuntimeArray
+{
+	ALIGN_FIELD (8) AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* m_Items[1];
+
+	inline AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2  : public RuntimeArray
+{
+	ALIGN_FIELD (8) AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* m_Items[1];
+
+	inline AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918  : public RuntimeArray
+{
+	ALIGN_FIELD (8) RuntimeObject* m_Items[1];
+
+	inline RuntimeObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline RuntimeObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_RegisterEvent_TisRuntimeObject_m33055CD21C7EEC359AF66B5B415A69C8516FA341_gshared (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* ___2_action, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_3__ctor_m81B65879D3C75FAAF50474B8BF50EE76886298EA_gshared (Action_3_t2F2C0D28921166F1575DAC8317EA589F281101DF* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_UnregisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisRuntimeObject_m23C3798CE22C08F07250B696FF0B032F5A313CA9_gshared (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_3_t2F2C0D28921166F1575DAC8317EA589F281101DF* ___2_action, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501_gshared (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_UnregisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFD3A4767BAA42B021E0E51AA325DF297D300E7A_gshared (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___2_action, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_RegisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisRuntimeObject_mE8AC81E646DD53FEDAD0C3A644FD3091A4557B5D_gshared (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_3_t2F2C0D28921166F1575DAC8317EA589F281101DF* ___2_action, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_RegisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFCA8D139757D5DEB72D1739AADDA680985C6FA2_gshared (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___2_action, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool List_1_Remove_m4DFA48F4CEB9169601E75FC28517C5C06EFA5AD7_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_ExecuteEvent_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mFD1163E98B10823411BE30468D02DA88C38E9336_gshared (RuntimeObject* ___0_obj, String_t* ___1_eventName, float ___2_arg1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_UnregisterEvent_TisRuntimeObject_m5ED75A0BED71399966CFE091D34C61784E691030_gshared (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* ___2_action, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_ExecuteEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m345CE3ED5C3425F9A72629F061221C984C2C14F3_gshared (RuntimeObject* ___0_obj, String_t* ___1_eventName, bool ___2_arg1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameObjectExtensions_GetCachedComponent_TisRuntimeObject_mD6C6B4CB64B574551A99CB2E49455E881CB06AB0_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameObject_AddComponent_TisRuntimeObject_m69B93700FACCF372F5753371C6E8FB780800B824_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnityAction_1__ctor_m3D196ADE59DE13B9FDC5D827B1A6D00CBEF1F6DF_gshared (UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_ContainsKey_m703047C213F7AB55C9DC346596287773A1F670CD_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, RuntimeObject* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mD15380A4ED7CDEE99EA45881577D26BA9CE1B849_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, RuntimeObject** ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Dictionary_2_get_Item_m4AAAECBE902A211BF2126E6AFA280AEF73A3E0D6_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* GameObject_GetComponents_TisRuntimeObject_m1654344F5C897CA86F9AB51530972086BDB05948_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Resize_TisRuntimeObject_mE8D92C287251BAF8256D85E5829F749359EC334E_gshared (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+inline CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* Component_GetComponent_TisCameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040_m744D8381E5682998B7F7A861C5283B87A3A66742 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+inline void Action_1__ctor_m3FA37AFA5AAB09F49F9C00A7D5B2A5F3D83CBB01 (Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline void EventHandler_RegisterEvent_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m55DBB5A25845D0ECF6880A9C20DE74C7F89A9FCA (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C* ___2_action, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, String_t*, Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C*, const RuntimeMethod*))EventHandler_RegisterEvent_TisRuntimeObject_m33055CD21C7EEC359AF66B5B415A69C8516FA341_gshared)(___0_obj, ___1_eventName, ___2_action, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A (Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+inline void Action_3__ctor_m2392EF3DC3B73A3DB48507217BEBE42C2D3F8331 (Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_3__ctor_m81B65879D3C75FAAF50474B8BF50EE76886298EA_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline void EventHandler_UnregisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m6B5EACCFA9777D8C73C3C47CDE4EA53BFB839D0D (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9* ___2_action, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, String_t*, Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9*, const RuntimeMethod*))EventHandler_UnregisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisRuntimeObject_m23C3798CE22C08F07250B696FF0B032F5A313CA9_gshared)(___0_obj, ___1_eventName, ___2_action, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_UnregisterEvent_m9628BBA0529D2F488D6319F1C676DA7EA2C982A1 (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___2_action, const RuntimeMethod* method) ;
+inline void Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501 (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501_gshared)(__this, ___0_object, ___1_method, method);
+}
+inline void EventHandler_UnregisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFD3A4767BAA42B021E0E51AA325DF297D300E7A (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___2_action, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, String_t*, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*, const RuntimeMethod*))EventHandler_UnregisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFD3A4767BAA42B021E0E51AA325DF297D300E7A_gshared)(___0_obj, ___1_eventName, ___2_action, method);
+}
+inline void EventHandler_RegisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m3B0551B75918F0CB3D67FD8A45E35282AF5806A7 (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9* ___2_action, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, String_t*, Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9*, const RuntimeMethod*))EventHandler_RegisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisRuntimeObject_mE8AC81E646DD53FEDAD0C3A644FD3091A4557B5D_gshared)(___0_obj, ___1_eventName, ___2_action, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_RegisterEvent_m899D82C82A82EE99BA4F5EC12361F31CECE9679D (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___2_action, const RuntimeMethod* method) ;
+inline void EventHandler_RegisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFCA8D139757D5DEB72D1739AADDA680985C6FA2 (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* ___2_action, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, String_t*, Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*, const RuntimeMethod*))EventHandler_RegisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFCA8D139757D5DEB72D1739AADDA680985C6FA2_gshared)(___0_obj, ___1_eventName, ___2_action, method);
+}
+inline PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* GameObject_GetComponent_TisPlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC_m29636A57C4F32A541D4672907CF88FA66C71BC47 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameObject_get_activeInHierarchy_m49250F4F168DCC5388D5BE4F6A5681386907B109 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CameraController_get_KinematicObjectIndex_mFAF3D0AD36C07DC0EA8AAB69CAE41651B9B26998_inline (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KinematicObjectManager_SetCameraLookVector_m84CB1480BEEEA64DB7A767D6791BF8B50046599C (int32_t ___0_cameraIndex, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_lookVector, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlayerInput_GetButton_m0199A7FC0FBC22CDBE29A3009FC9B5E18E1616F3 (PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlayerInput_GetButtonDown_mBCF03DF11358B0B2925B4CA20AB1A7810C7996F6 (PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool CameraController_get_ZoomInput_mF3416F886D43DD9DB612EF087FCDF5B629D9FCF7_inline (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraController_TryZoom_m6FD06640FE94568C2988017257AF5DEE379851DD (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, bool ___0_zoom, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool CameraController_get_CanChangePerspectives_m7B307D3E1D4D86DE80DDB54F3988B20084413AA9_inline (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraController_TogglePerspective_m496BBFFF8101474D6A017D1FD904B1E9B93243D0 (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) ;
+inline ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* __this, int32_t ___0_index, const RuntimeMethod* method)
+{
+	return ((  ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* (*) (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79*, int32_t, const RuntimeMethod*))List_1_get_Item_m33561245D64798C2AB07584C0EC4F240E4839A38_gshared)(__this, ___0_index, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveInputEvent_HasButtonEvent_m1A83F690390F48F72B223607D7E588FDEBA57EE0 (ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* __this, PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* ___0_playerInput, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ActiveInputEvent_get_EventName_mFB07AAC9AC1D4935F9F4B3BB92D26361FA13C9D6_inline (ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveInputEvent_HasAxisEvent_m0A650FA8A1A608F057E6DAD7A012F55F2E46F61F (ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* __this, PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* ___0_playerInput, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ActiveInputEvent_GetAxisValue_mF5130B7A5333AAA31BB19C7D1082FFFC958C8EC4 (ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* __this, PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* ___0_playerInput, const RuntimeMethod* method) ;
+inline int32_t List_1_get_Count_mF670AD5E914EC6140E0BAFC167957824CBF80714_inline (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+inline void List_1__ctor_mCFF55F0C5641ADDB4F6740A4E43DD7D09206B6F1 (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+inline void List_1_Add_mE8333DD79116623F2753A281045B0D044B5CB8DA_inline (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* __this, ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79*, ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___0_item, method);
+}
+inline bool List_1_Remove_mD8800F900C0B92C8E3B6C463653A2FE90748BC2E (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* __this, ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* ___0_item, const RuntimeMethod* method)
+{
+	return ((  bool (*) (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79*, ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6*, const RuntimeMethod*))List_1_Remove_m4DFA48F4CEB9169601E75FC28517C5C06EFA5AD7_gshared)(__this, ___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler_ExecuteEvent_mE410513E8A17123F639C8B0F912819B1F917F21C (RuntimeObject* ___0_obj, String_t* ___1_eventName, const RuntimeMethod* method) ;
+inline void EventHandler_ExecuteEvent_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mFD1163E98B10823411BE30468D02DA88C38E9336 (RuntimeObject* ___0_obj, String_t* ___1_eventName, float ___2_arg1, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, String_t*, float, const RuntimeMethod*))EventHandler_ExecuteEvent_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mFD1163E98B10823411BE30468D02DA88C38E9336_gshared)(___0_obj, ___1_eventName, ___2_arg1, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Behaviour_get_enabled_mAAC9F15E9EBF552217A5AE2681589CC0BFA300C1 (Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_OnAttachCharacter_mF843DF6B43F10D1280576FC1A79DAFDAE975C3E2 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_character, const RuntimeMethod* method) ;
+inline void EventHandler_UnregisterEvent_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_mBD6B9F0DBF7A48698DD851C0D51B3D22857D3123 (RuntimeObject* ___0_obj, String_t* ___1_eventName, Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C* ___2_action, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, String_t*, Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C*, const RuntimeMethod*))EventHandler_UnregisterEvent_TisRuntimeObject_m5ED75A0BED71399966CFE091D34C61784E691030_gshared)(___0_obj, ___1_eventName, ___2_action, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B (const RuntimeMethod* method) ;
+inline void EventHandler_ExecuteEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m345CE3ED5C3425F9A72629F061221C984C2C14F3 (RuntimeObject* ___0_obj, String_t* ___1_eventName, bool ___2_arg1, const RuntimeMethod* method)
+{
+	((  void (*) (RuntimeObject*, String_t*, bool, const RuntimeMethod*))EventHandler_ExecuteEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m345CE3ED5C3425F9A72629F061221C984C2C14F3_gshared)(___0_obj, ___1_eventName, ___2_arg1, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transition_StopTransition_m9A9F21FCF6087F5377FC2883B1CFEA639CB3C7C3 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, bool ___0_success, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15 (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_b, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* CameraController_get_Anchor_mC040F49D38DEEFC37B5A51A981B6F748D3A4FC33_inline (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 MathUtility_TransformPoint_m94027805D5918181B3EA34D75A4CA6E08D90D9BF (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_worldPosition, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_rotation, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___2_localPosition, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline (float ___0_from, float ___1_to, float ___2_t, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType__ctor_mA822E0B533074F9F1E4A4B233228C655CED20CE3 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+inline UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* GameObjectExtensions_GetCachedComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m0DFC2A0C7E0730D042457775BFFDFF02A33C7640 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, const RuntimeMethod* method)
+{
+	return ((  UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObjectExtensions_GetCachedComponent_TisRuntimeObject_mD6C6B4CB64B574551A99CB2E49455E881CB06AB0_gshared)(___0_gameObject, method);
+}
+inline CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE* GameObjectExtensions_GetCachedComponent_TisCharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE_mB1D1055936323514D502A06BB2386ADEA100642B (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, const RuntimeMethod* method)
+{
+	return ((  CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObjectExtensions_GetCachedComponent_TisRuntimeObject_mD6C6B4CB64B574551A99CB2E49455E881CB06AB0_gshared)(___0_gameObject, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 CameraController_get_AnchorOffset_mDFBBC3372FF48E4B4CB8A70BBAF5D07E40B00507_inline (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41_inline (float ___0_d, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_a, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateObject__ctor_mB776C5FD115356EF9E09146D62C31AABEA956550 (StateObject_tA78A3CC7AC99F530A8AE019745B9D0BAD3072754* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2 (Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioClipSet_PlayAudioClip_m9E4BAD5B9595103E520BB4419971E3888F1B371D (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_reservedIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioClipSet_PlayAudioClip_m6A80E65387CA893202256788E665091A281998AA (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_reservedIndex, bool ___2_loop, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioClipSet_GetAudioClip_m59BCB25BF43465982BC9018E4AEA496BC0E12CC1 (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_Play_m16994E75C82EB1EECE2075179CCB855226CB85CA (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_pitch, bool ___3_loop, float ___4_delay, int32_t ___5_reservedIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_PlayAtPosition_m42BA205BA8DD407816D1D7DFB858E8C962CA4080 (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Random_Range_m6763D9767F033357F88B6637F048F4ACA4123B68 (int32_t ___0_minInclusive, int32_t ___1_maxExclusive, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_Stop_mF71EEC119FFC1D5B6C2A03A51E004D40896853A4 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_Stop_mED29110DE2C294509AECA7CC10F0A7883EFBD14C (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_reservedIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+inline AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* GameObject_AddComponent_TisAudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_m435DD8C3F8AB26D340D69B47626C0BFDB3FFF1F6 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_AddComponent_TisRuntimeObject_m69B93700FACCF372F5753371C6E8FB780800B824_gshared)(__this, method);
+}
+inline void UnityAction_1__ctor_m3D196ADE59DE13B9FDC5D827B1A6D00CBEF1F6DF (UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C*, RuntimeObject*, intptr_t, const RuntimeMethod*))UnityAction_1__ctor_m3D196ADE59DE13B9FDC5D827B1A6D00CBEF1F6DF_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneManager_remove_sceneUnloaded_m2CACDB3F47DED2C92E6AA1912906F7E2C61424EB (UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7 (const RuntimeMethod* method) ;
+inline bool Dictionary_2_ContainsKey_m1CE95352B540E658A21BDCABDCB810AA13F63413 (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_key, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))Dictionary_2_ContainsKey_m703047C213F7AB55C9DC346596287773A1F670CD_gshared)(__this, ___0_key, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourcesIndex__ctor_m458E12AB589A58C90C0A5CF4654F36F273D377CD (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, bool ___1_audioManagerGameObject, float ___2_volume, const RuntimeMethod* method) ;
+inline void Dictionary_2_Add_m5AF3A9EE65F9B4C82E34476785DD6DA3FC0A0A5A (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_key, AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* ___1_value, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58*, const RuntimeMethod*))Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SetReserveCountInternal_m195D9EED8F081717C26680B36A238BE61E1A185B (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_count, const RuntimeMethod* method) ;
+inline bool Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6 (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_key, AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58** ___1_value, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58**, const RuntimeMethod*))Dictionary_2_TryGetValue_mD15380A4ED7CDEE99EA45881577D26BA9CE1B849_gshared)(__this, ___0_key, ___1_value, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioSourcesIndex_set_ReserveCount_mF83C46E109B43E7198AB059B4850EF44D72DDFD8_inline (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+inline AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* Dictionary_2_get_Item_m4426EBA152DAD6428E55ABA19D999EBFADB148FF (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_key, const RuntimeMethod* method)
+{
+	return ((  AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* (*) (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))Dictionary_2_get_Item_m4AAAECBE902A211BF2126E6AFA280AEF73A3E0D6_gshared)(__this, ___0_key, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioSourcesIndex_GetAvailableAudioSource_m78DEE24E1C7B942F67DC2A92FBE8BD7A980E0E83 (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, int32_t ___0_reservedIndex, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* AudioSourcesIndex_get_AudioSources_m043C618768AEB2F83072009E3D1A62B26F75D596_inline (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioSourcesIndex_GetAvailableAudioSource_m861A140ABF8DD66C072A47EC4FE676D35192209E (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, int32_t ___0_reservedIndex, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___1_copyFromAudioSource, bool ___2_forceCopyProperties, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_PlayDelayed_m6A4992F1A010DC12906C6002B22F19082967770E (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_delay, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_maxDistance_m4BF310D54761500A77A6C4841A0BBDBD09225813 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_StopInternal_m24BAA623364EC5BEE870A7540B0BFAAD94A3BE15 (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_reservedIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourcesIndex_Stop_m84E0C632427FFCBF7F970D3E182260B825A73FA5 (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, int32_t ___0_reservedIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneManager_add_sceneUnloaded_mC3BAE77FFFA0DBA3F6EE3303CA78400A3932F029 (UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C* ___0_value, const RuntimeMethod* method) ;
+inline void Dictionary_2__ctor_m37AD8C0DB40ADE5403461C1980A2FF37A4E7072B (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F*, const RuntimeMethod*))Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared)(__this, method);
+}
+inline AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* GameObject_GetComponents_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_mF9FEBC6AE2FAB050FE406C18E6E67399533EF143 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponents_TisRuntimeObject_m1654344F5C897CA86F9AB51530972086BDB05948_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioSourcesIndex_AddAudioSource_m384A9244F605D46FA0D1B2EBDE8F9D8E5DE944A7 (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, float ___0_volume, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_playOnAwake_m7EACC6ECEF12D7BA86A4E5A53603F1C8F9E11949 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourcesIndex_CopyAudioProperties_m1A7F6D05B501E52B283DD628B035AD562830FE1B (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___0_originalAudioSource, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___1_newAudioSource, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_isPlaying_mC203303F2F7146B2C056CB47B9391463FDF408FC (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_parent_m9BD5E563B539DD5BEC342736B03F97B38A243234 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_value, const RuntimeMethod* method) ;
+inline AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_AddComponent_TisRuntimeObject_m69B93700FACCF372F5753371C6E8FB780800B824_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+inline void Array_Resize_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_mABB72A6B6D14F70A8F66990EC3BBBEE8345E7A9C (AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2** ___0_array, int32_t ___1_newSize, const RuntimeMethod* method)
+{
+	((  void (*) (AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2**, int32_t, const RuntimeMethod*))Array_Resize_TisRuntimeObject_mE8D92C287251BAF8256D85E5829F749359EC334E_gshared)(___0_array, ___1_newSize, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_bypassEffects_m0172FACE00674F743A70870EB138B3223D42A35E (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_bypassEffects_m56E81C34448803D4B63105071D96AC644CFFEA9A (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_bypassListenerEffects_m47CE7EC60DB5D13E4D818CFA6D5E1B9D6134EF02 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_bypassListenerEffects_m321403F18B6174D2E91D080DBF5090C29BC11899 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_bypassReverbZones_mA640A5F9FF8E52777CF13950D966839729D1B3DF (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_bypassReverbZones_m900FD2BA30F36243B5A5B872B0D019CBAB6AC410 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioSource_get_dopplerLevel_m7BF6F31D1E8927E059BC87933AD9B81D63AF97BE (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_dopplerLevel_mB9AC5164E5AF16ACECA3B8E29F5C8573C37E40D6 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_ignoreListenerPause_m544337985D4025632846D4AB4EC1ADD0CF0B4B01 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_ignoreListenerPause_m1BC14FA0984DEDF62E1CDBAB323950100A0BF2B4 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_ignoreListenerVolume_mC58B59373161017F770D42A36C536511805AE87C (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_ignoreListenerVolume_mAB973FFB2B666C4C6DE3BF34C930C28CC315731D (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_loop_m2D83BF58E1BD1BEE4CC80413C12E761D3310FC2C (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioSource_get_maxDistance_m8C31CB391B999C8D344EFF0AFB8E20488F7A5F7E (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioSource_get_minDistance_m459BE399BBBEA04CBBCF50CFB15A09CB3D7431F0 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_minDistance_m6CBE3A60C03C0F179192FBDD62095B2E9D717690 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_mute_mE23745FC15F1105556CB7590CA651628FC562DBD (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_mute_m6407E0AEE7F088AC69BD8C1D270C2B2049769B09 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioMixerGroup_tD29AC8336F7425DF007944F8195CEABF34FC3311* AudioSource_get_outputAudioMixerGroup_mE141F3A6337D84F9BD43196A28CC85D092695CAB (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_outputAudioMixerGroup_m10D0A0EAE270424CD2F3BB960CFAA158D9FC24CF (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, AudioMixerGroup_tD29AC8336F7425DF007944F8195CEABF34FC3311* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioSource_get_panStereo_mEB4CE5FF235A46C8B7CE62529A9DDA75A15C2505 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_panStereo_mE3BA673B5F93F731114E8901355A63F07C8A54DF (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_playOnAwake_mB07DE7C6BE0F5E6229FA160DA65BE8B8978BF9D1 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioSource_get_pitch_mB1B0B8A52400B5C798BF1E644FE1C2FFA20A9863 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AudioSource_get_priority_mD4B6D16F6BCB1D5ACA3F2CC096EDA8861DA66881 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_priority_mD1AB7ED858D8A1233642F5DBA81AEFBE35DD4B40 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioSource_get_reverbZoneMix_mA1BE21696195BADD380311B236AA46314911B859 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_reverbZoneMix_m0AD755F3841952B06F87767F97CA93E2C9545D1E (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AudioSource_get_rolloffMode_m1D5F4CCF83174583ACF0C365051E58978ED02CFD (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_rolloffMode_m441D9552D8648D6040E66EE2C2650A79DC5E6FB4 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioSource_get_spatialBlend_m06E7948B2813AA3EAE031BD4D1DE61A29416B1CE (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_spatialize_m5CA89537077D4BB8DBAABFD8EB36D0B89BA8DACB (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_spatialize_mDFA357EDCB0C59EF11F53C845F7ACBF6BF7F7B3C (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AudioSource_get_spatializePostEffects_m02D6863671C49B81DFACDA623C74188B1FD950A4 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_spatializePostEffects_m7CC219B7790E27667D49F4A36C8F62FFF399DA54 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioSource_get_spread_mC21DF6C651AD67BEB5D721F0EA0B2F3B080F4C77 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_spread_mDFBC1BF11837C26EF9763A8DEEFC56AF95F6E83F (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AudioSource_get_velocityUpdateMode_mEFF48403F8A591A14927408F806E0603391E153B (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSource_set_velocityUpdateMode_m379F5704F12211BFB9AF3E3DE6647A6B057C7426 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioSource_get_volume_m9CCF33BC636562EA282FDE07463B547D70134EE3 (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) ;
+inline void List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4 (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, RuntimeObject*, const RuntimeMethod*))List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4_gshared)(__this, ___0_item, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33137
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CameraControllerHandler_get_ZoomInputName_mEA3A4BE830D92EA58B8166F281AF74DD151DC3E6 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:29>
+		String_t* L_0 = __this->___m_ZoomInputName;
+		return L_0;
+	}
+}
+// Method Definition Index: 33138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_set_ZoomInputName_m8613EB679B954299B4E3F49F6CB82D0E2B9B4B87 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:29>
+		String_t* L_0 = ___0_value;
+		__this->___m_ZoomInputName = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ZoomInputName), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 33139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CameraControllerHandler_get_ContinuousZoom_m4052768A55F79763A992D55FEE14550F80EC2450 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:30>
+		bool L_0 = __this->___m_ContinuousZoom;
+		return L_0;
+	}
+}
+// Method Definition Index: 33140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_set_ContinuousZoom_m3EE3F8330B6787A90CA2E1E93DEA03E3C1A552C4 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:30>
+		bool L_0 = ___0_value;
+		__this->___m_ContinuousZoom = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:30>
+		return;
+	}
+}
+// Method Definition Index: 33141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CameraControllerHandler_get_TogglePerspectiveInputName_m4B2521C3272FAD6E3A2CDDDE2F7F9DC9A907F232 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:32>
+		String_t* L_0 = __this->___m_TogglePerspectiveInputName;
+		return L_0;
+	}
+}
+// Method Definition Index: 33142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_set_TogglePerspectiveInputName_m2FB82CAD959C0C7F98FDE26725DC62F48B42F928 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, String_t* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:32>
+		String_t* L_0 = ___0_value;
+		__this->___m_TogglePerspectiveInputName = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TogglePerspectiveInputName), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:32>
+		return;
+	}
+}
+// Method Definition Index: 33143
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_Awake_mF0BB88BEC2310D3A59C41F1FB74F2B1D846C7EAA (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraControllerHandler_OnAttachCharacter_mF843DF6B43F10D1280576FC1A79DAFDAE975C3E2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisCameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040_m744D8381E5682998B7F7A861C5283B87A3A66742_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_RegisterEvent_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m55DBB5A25845D0ECF6880A9C20DE74C7F89A9FCA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0407A7FBC080E237103A6AFA316D15CAA5AF4752);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:47>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
+		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		__this->___m_GameObject = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GameObject), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:48>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_1;
+		L_1 = Component_GetComponent_TisCameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040_m744D8381E5682998B7F7A861C5283B87A3A66742(__this, Component_GetComponent_TisCameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040_m744D8381E5682998B7F7A861C5283B87A3A66742_RuntimeMethod_var);
+		__this->___m_CameraController = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CameraController), (void*)L_1);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:50>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2;
+		L_2 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C* L_3 = (Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C*)il2cpp_codegen_object_new(Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C_il2cpp_TypeInfo_var);
+		Action_1__ctor_m3FA37AFA5AAB09F49F9C00A7D5B2A5F3D83CBB01(L_3, __this, (intptr_t)((void*)CameraControllerHandler_OnAttachCharacter_mF843DF6B43F10D1280576FC1A79DAFDAE975C3E2_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		EventHandler_RegisterEvent_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m55DBB5A25845D0ECF6880A9C20DE74C7F89A9FCA(L_2, _stringLiteral0407A7FBC080E237103A6AFA316D15CAA5AF4752, L_3, EventHandler_RegisterEvent_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m55DBB5A25845D0ECF6880A9C20DE74C7F89A9FCA_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:53>
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:54>
+		return;
+	}
+}
+// Method Definition Index: 33144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_OnAttachCharacter_mF843DF6B43F10D1280576FC1A79DAFDAE975C3E2 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_character, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraControllerHandler_OnActivate_mE04F0A4E5C393F011F45E60E2CBD1D0FDB322E69_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraControllerHandler_OnDeath_mB325B356D3967FE7307362AAC4689BD20F05A790_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraControllerHandler_OnEnableGameplayInput_m3EC796A55A7DA2A3E7ADE4E9350A936D5906E341_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraControllerHandler_OnRespawn_m92FD127EDEDD22EB2F4D73FD9C2750302CBEE1A6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_RegisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFCA8D139757D5DEB72D1739AADDA680985C6FA2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_RegisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m3B0551B75918F0CB3D67FD8A45E35282AF5806A7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_UnregisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFD3A4767BAA42B021E0E51AA325DF297D300E7A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_UnregisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m6B5EACCFA9777D8C73C3C47CDE4EA53BFB839D0D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisPlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC_m29636A57C4F32A541D4672907CF88FA66C71BC47_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA68B6DB88EDD7FEA6AF5DA4BA0C880231B0386A9);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB0CD041CA6995006AE4352B2F76617EDFD918466);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC0337DCE556E8A375C9337CDA50BEC27C7CC40D3);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE36A948A7599C01818ADEADAE6F54491FC4014D);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:62>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_character;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, L_1, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:64>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___m_Character;
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_008b;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:65>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___m_Character;
+		Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9* L_5 = (Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9*)il2cpp_codegen_object_new(Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9_il2cpp_TypeInfo_var);
+		Action_3__ctor_m2392EF3DC3B73A3DB48507217BEBE42C2D3F8331(L_5, __this, (intptr_t)((void*)CameraControllerHandler_OnDeath_mB325B356D3967FE7307362AAC4689BD20F05A790_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		EventHandler_UnregisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m6B5EACCFA9777D8C73C3C47CDE4EA53BFB839D0D(L_4, _stringLiteralC0337DCE556E8A375C9337CDA50BEC27C7CC40D3, L_5, EventHandler_UnregisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m6B5EACCFA9777D8C73C3C47CDE4EA53BFB839D0D_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:66>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6 = __this->___m_Character;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_7, __this, (intptr_t)((void*)CameraControllerHandler_OnRespawn_m92FD127EDEDD22EB2F4D73FD9C2750302CBEE1A6_RuntimeMethod_var), NULL);
+		EventHandler_UnregisterEvent_m9628BBA0529D2F488D6319F1C676DA7EA2C982A1(L_6, _stringLiteralDE36A948A7599C01818ADEADAE6F54491FC4014D, L_7, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:67>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_8 = __this->___m_Character;
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_9 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_9, __this, (intptr_t)((void*)CameraControllerHandler_OnEnableGameplayInput_m3EC796A55A7DA2A3E7ADE4E9350A936D5906E341_RuntimeMethod_var), NULL);
+		EventHandler_UnregisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFD3A4767BAA42B021E0E51AA325DF297D300E7A(L_8, _stringLiteralB0CD041CA6995006AE4352B2F76617EDFD918466, L_9, EventHandler_UnregisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFD3A4767BAA42B021E0E51AA325DF297D300E7A_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:68>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10 = __this->___m_Character;
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_11 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_11, __this, (intptr_t)((void*)CameraControllerHandler_OnActivate_mE04F0A4E5C393F011F45E60E2CBD1D0FDB322E69_RuntimeMethod_var), NULL);
+		EventHandler_UnregisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFD3A4767BAA42B021E0E51AA325DF297D300E7A(L_10, _stringLiteralA68B6DB88EDD7FEA6AF5DA4BA0C880231B0386A9, L_11, EventHandler_UnregisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFD3A4767BAA42B021E0E51AA325DF297D300E7A_RuntimeMethod_var);
+	}
+
+IL_008b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:71>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_12 = ___0_character;
+		__this->___m_Character = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Character), (void*)L_12);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:73>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13 = ___0_character;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_14;
+		L_14 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_14)
+		{
+			goto IL_0116;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:74>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_15 = ___0_character;
+		Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9* L_16 = (Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9*)il2cpp_codegen_object_new(Action_3_t78EBBC664DF812C83CF1960CCFB49C95E7BCB4A9_il2cpp_TypeInfo_var);
+		Action_3__ctor_m2392EF3DC3B73A3DB48507217BEBE42C2D3F8331(L_16, __this, (intptr_t)((void*)CameraControllerHandler_OnDeath_mB325B356D3967FE7307362AAC4689BD20F05A790_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		EventHandler_RegisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m3B0551B75918F0CB3D67FD8A45E35282AF5806A7(L_15, _stringLiteralC0337DCE556E8A375C9337CDA50BEC27C7CC40D3, L_16, EventHandler_RegisterEvent_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisVector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_m3B0551B75918F0CB3D67FD8A45E35282AF5806A7_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:75>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = ___0_character;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_18 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_18, __this, (intptr_t)((void*)CameraControllerHandler_OnRespawn_m92FD127EDEDD22EB2F4D73FD9C2750302CBEE1A6_RuntimeMethod_var), NULL);
+		EventHandler_RegisterEvent_m899D82C82A82EE99BA4F5EC12361F31CECE9679D(L_17, _stringLiteralDE36A948A7599C01818ADEADAE6F54491FC4014D, L_18, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:76>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_19 = ___0_character;
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_20 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_20, __this, (intptr_t)((void*)CameraControllerHandler_OnEnableGameplayInput_m3EC796A55A7DA2A3E7ADE4E9350A936D5906E341_RuntimeMethod_var), NULL);
+		EventHandler_RegisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFCA8D139757D5DEB72D1739AADDA680985C6FA2(L_19, _stringLiteralB0CD041CA6995006AE4352B2F76617EDFD918466, L_20, EventHandler_RegisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFCA8D139757D5DEB72D1739AADDA680985C6FA2_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:77>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_21 = ___0_character;
+		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_22 = (Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C*)il2cpp_codegen_object_new(Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C_il2cpp_TypeInfo_var);
+		Action_1__ctor_mA8C3AC97D1F076EA5D1D0C10CEE6BD3E94711501(L_22, __this, (intptr_t)((void*)CameraControllerHandler_OnActivate_mE04F0A4E5C393F011F45E60E2CBD1D0FDB322E69_RuntimeMethod_var), NULL);
+		EventHandler_RegisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFCA8D139757D5DEB72D1739AADDA680985C6FA2(L_21, _stringLiteralA68B6DB88EDD7FEA6AF5DA4BA0C880231B0386A9, L_22, EventHandler_RegisterEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mCFCA8D139757D5DEB72D1739AADDA680985C6FA2_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:78>
+		__this->___m_AllowGameplayInput = (bool)1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:79>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_23 = ___0_character;
+		NullCheck(L_23);
+		PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* L_24;
+		L_24 = GameObject_GetComponent_TisPlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC_m29636A57C4F32A541D4672907CF88FA66C71BC47(L_23, GameObject_GetComponent_TisPlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC_m29636A57C4F32A541D4672907CF88FA66C71BC47_RuntimeMethod_var);
+		__this->___m_PlayerInput = L_24;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_PlayerInput), (void*)L_24);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:80>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_25 = ___0_character;
+		NullCheck(L_25);
+		bool L_26;
+		L_26 = GameObject_get_activeInHierarchy_m49250F4F168DCC5388D5BE4F6A5681386907B109(L_25, NULL);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, L_26, NULL);
+	}
+
+IL_0116:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:82>
+		return;
+	}
+}
+// Method Definition Index: 33145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_OnDisable_m68ABCE6D018F35656F184F7D4B570B11BC6BBA51 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:89>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_0 = __this->___m_CameraController;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = CameraController_get_KinematicObjectIndex_mFAF3D0AD36C07DC0EA8AAB69CAE41651B9B26998_inline(L_0, NULL);
+		if ((!(((uint32_t)L_1) == ((uint32_t)(-1)))))
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:90>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:93>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_2 = __this->___m_CameraController;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = CameraController_get_KinematicObjectIndex_mFAF3D0AD36C07DC0EA8AAB69CAE41651B9B26998_inline(L_2, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4;
+		L_4 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		KinematicObjectManager_SetCameraLookVector_m84CB1480BEEEA64DB7A767D6791BF8B50046599C(L_3, L_4, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:94>
+		return;
+	}
+}
+// Method Definition Index: 33146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_Update_m8D52A155B68055D5007C36B77BBC9E3154C463D7 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_mF670AD5E914EC6140E0BAFC167957824CBF80714_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	int32_t V_1 = 0;
+	int32_t G_B5_0 = 0;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:102>
+		bool L_0 = __this->___m_ContinuousZoom;
+		if (!L_0)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:103>
+		PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* L_1 = __this->___m_PlayerInput;
+		String_t* L_2 = __this->___m_ZoomInputName;
+		NullCheck(L_1);
+		bool L_3;
+		L_3 = PlayerInput_GetButton_m0199A7FC0FBC22CDBE29A3009FC9B5E18E1616F3(L_1, L_2, NULL);
+		V_0 = L_3;
+		goto IL_004b;
+	}
+
+IL_001c:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:105>
+		PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* L_4 = __this->___m_PlayerInput;
+		String_t* L_5 = __this->___m_ZoomInputName;
+		NullCheck(L_4);
+		bool L_6;
+		L_6 = PlayerInput_GetButtonDown_mBCF03DF11358B0B2925B4CA20AB1A7810C7996F6(L_4, L_5, NULL);
+		if (L_6)
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_7 = __this->___m_CameraController;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = CameraController_get_ZoomInput_mF3416F886D43DD9DB612EF087FCDF5B629D9FCF7_inline(L_7, NULL);
+		G_B5_0 = ((int32_t)(L_8));
+		goto IL_004a;
+	}
+
+IL_003c:
+	{
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_9 = __this->___m_CameraController;
+		NullCheck(L_9);
+		bool L_10;
+		L_10 = CameraController_get_ZoomInput_mF3416F886D43DD9DB612EF087FCDF5B629D9FCF7_inline(L_9, NULL);
+		G_B5_0 = ((((int32_t)L_10) == ((int32_t)0))? 1 : 0);
+	}
+
+IL_004a:
+	{
+		V_0 = (bool)G_B5_0;
+	}
+
+IL_004b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:108>
+		bool L_11 = V_0;
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_12 = __this->___m_CameraController;
+		NullCheck(L_12);
+		bool L_13;
+		L_13 = CameraController_get_ZoomInput_mF3416F886D43DD9DB612EF087FCDF5B629D9FCF7_inline(L_12, NULL);
+		if ((((int32_t)L_11) == ((int32_t)L_13)))
+		{
+			goto IL_0065;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:109>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_14 = __this->___m_CameraController;
+		bool L_15 = V_0;
+		NullCheck(L_14);
+		CameraController_TryZoom_m6FD06640FE94568C2988017257AF5DEE379851DD(L_14, L_15, NULL);
+	}
+
+IL_0065:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:113>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_16 = __this->___m_CameraController;
+		NullCheck(L_16);
+		bool L_17;
+		L_17 = CameraController_get_CanChangePerspectives_m7B307D3E1D4D86DE80DDB54F3988B20084413AA9_inline(L_16, NULL);
+		if (!L_17)
+		{
+			goto IL_0090;
+		}
+	}
+	{
+		PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* L_18 = __this->___m_PlayerInput;
+		String_t* L_19 = __this->___m_TogglePerspectiveInputName;
+		NullCheck(L_18);
+		bool L_20;
+		L_20 = PlayerInput_GetButtonDown_mBCF03DF11358B0B2925B4CA20AB1A7810C7996F6(L_18, L_19, NULL);
+		if (!L_20)
+		{
+			goto IL_0090;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:114>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_21 = __this->___m_CameraController;
+		NullCheck(L_21);
+		CameraController_TogglePerspective_m496BBFFF8101474D6A017D1FD904B1E9B93243D0(L_21, NULL);
+	}
+
+IL_0090:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:119>
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_22 = __this->___m_ActiveInputList;
+		if (!L_22)
+		{
+			goto IL_012d;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:120>
+		V_1 = 0;
+		goto IL_011c;
+	}
+
+IL_009f:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:122>
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_23 = __this->___m_ActiveInputList;
+		int32_t L_24 = V_1;
+		NullCheck(L_23);
+		ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* L_25;
+		L_25 = List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C(L_23, L_24, List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C_RuntimeMethod_var);
+		PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* L_26 = __this->___m_PlayerInput;
+		NullCheck(L_25);
+		bool L_27;
+		L_27 = ActiveInputEvent_HasButtonEvent_m1A83F690390F48F72B223607D7E588FDEBA57EE0(L_25, L_26, NULL);
+		if (!L_27)
+		{
+			goto IL_00d1;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:123>
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_28 = __this->___m_ActiveInputList;
+		int32_t L_29 = V_1;
+		NullCheck(L_28);
+		ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* L_30;
+		L_30 = List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C(L_28, L_29, List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C_RuntimeMethod_var);
+		NullCheck(L_30);
+		String_t* L_31;
+		L_31 = ActiveInputEvent_get_EventName_mFB07AAC9AC1D4935F9F4B3BB92D26361FA13C9D6_inline(L_30, NULL);
+		VirtualActionInvoker1< String_t* >::Invoke(6, __this, L_31);
+		goto IL_0118;
+	}
+
+IL_00d1:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:124>
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_32 = __this->___m_ActiveInputList;
+		int32_t L_33 = V_1;
+		NullCheck(L_32);
+		ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* L_34;
+		L_34 = List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C(L_32, L_33, List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C_RuntimeMethod_var);
+		PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* L_35 = __this->___m_PlayerInput;
+		NullCheck(L_34);
+		bool L_36;
+		L_36 = ActiveInputEvent_HasAxisEvent_m0A650FA8A1A608F057E6DAD7A012F55F2E46F61F(L_34, L_35, NULL);
+		if (!L_36)
+		{
+			goto IL_0118;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:125>
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_37 = __this->___m_ActiveInputList;
+		int32_t L_38 = V_1;
+		NullCheck(L_37);
+		ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* L_39;
+		L_39 = List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C(L_37, L_38, List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C_RuntimeMethod_var);
+		NullCheck(L_39);
+		String_t* L_40;
+		L_40 = ActiveInputEvent_get_EventName_mFB07AAC9AC1D4935F9F4B3BB92D26361FA13C9D6_inline(L_39, NULL);
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_41 = __this->___m_ActiveInputList;
+		int32_t L_42 = V_1;
+		NullCheck(L_41);
+		ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* L_43;
+		L_43 = List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C(L_41, L_42, List_1_get_Item_m02D11AC1F33AA323CAC91924D6C76363A9BFBF6C_RuntimeMethod_var);
+		PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* L_44 = __this->___m_PlayerInput;
+		NullCheck(L_43);
+		float L_45;
+		L_45 = ActiveInputEvent_GetAxisValue_mF5130B7A5333AAA31BB19C7D1082FFFC958C8EC4(L_43, L_44, NULL);
+		VirtualActionInvoker2< String_t*, float >::Invoke(7, __this, L_40, L_45);
+	}
+
+IL_0118:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:120>
+		int32_t L_46 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_46, 1));
+	}
+
+IL_011c:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:120>
+		int32_t L_47 = V_1;
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_48 = __this->___m_ActiveInputList;
+		NullCheck(L_48);
+		int32_t L_49;
+		L_49 = List_1_get_Count_mF670AD5E914EC6140E0BAFC167957824CBF80714_inline(L_48, List_1_get_Count_mF670AD5E914EC6140E0BAFC167957824CBF80714_RuntimeMethod_var);
+		if ((((int32_t)L_47) < ((int32_t)L_49)))
+		{
+			goto IL_009f;
+		}
+	}
+
+IL_012d:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:129>
+		return;
+	}
+}
+// Method Definition Index: 33147
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_FixedUpdate_m971FB2352F2DC781EC366110A888E12E6E2B1C68 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:136>
+		PlayerInput_t2C4E5CCE27C365EF44C819F4E500B454937BB9AC* L_0 = __this->___m_PlayerInput;
+		NullCheck(L_0);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
+		L_1 = VirtualFuncInvoker1< Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7, bool >::Invoke(16, L_0, (bool)1);
+		V_0 = L_1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:137>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_2 = __this->___m_CameraController;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = CameraController_get_KinematicObjectIndex_mFAF3D0AD36C07DC0EA8AAB69CAE41651B9B26998_inline(L_2, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = V_0;
+		KinematicObjectManager_SetCameraLookVector_m84CB1480BEEEA64DB7A767D6791BF8B50046599C(L_3, L_4, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:138>
+		return;
+	}
+}
+// Method Definition Index: 33148
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_RegisterInputEvent_mF638F5FCAA75D051AFB8E6F4273A5688A019F471 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* ___0_inputEvent, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mE8333DD79116623F2753A281045B0D044B5CB8DA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mCFF55F0C5641ADDB4F6740A4E43DD7D09206B6F1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:146>
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_0 = __this->___m_ActiveInputList;
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:147>
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_1 = (List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79*)il2cpp_codegen_object_new(List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79_il2cpp_TypeInfo_var);
+		List_1__ctor_mCFF55F0C5641ADDB4F6740A4E43DD7D09206B6F1(L_1, List_1__ctor_mCFF55F0C5641ADDB4F6740A4E43DD7D09206B6F1_RuntimeMethod_var);
+		__this->___m_ActiveInputList = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ActiveInputList), (void*)L_1);
+	}
+
+IL_0013:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:149>
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_2 = __this->___m_ActiveInputList;
+		ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* L_3 = ___0_inputEvent;
+		NullCheck(L_2);
+		List_1_Add_mE8333DD79116623F2753A281045B0D044B5CB8DA_inline(L_2, L_3, List_1_Add_mE8333DD79116623F2753A281045B0D044B5CB8DA_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:150>
+		return;
+	}
+}
+// Method Definition Index: 33149
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_UnregisterAbilityInputEvent_m89EF27A2CE1355AAB347EE7A1B2F238D47F61CF9 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* ___0_inputEvent, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Remove_mD8800F900C0B92C8E3B6C463653A2FE90748BC2E_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:158>
+		List_1_tA64A71F582ACF0DA42DFA7B0DB653A48C1625C79* L_0 = __this->___m_ActiveInputList;
+		ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* L_1 = ___0_inputEvent;
+		NullCheck(L_0);
+		bool L_2;
+		L_2 = List_1_Remove_mD8800F900C0B92C8E3B6C463653A2FE90748BC2E(L_0, L_1, List_1_Remove_mD8800F900C0B92C8E3B6C463653A2FE90748BC2E_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:159>
+		return;
+	}
+}
+// Method Definition Index: 33150
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_ExecuteInputEvent_mAAEB6CC6C3C22AD808C85B7EE577C4A6767F4151 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, String_t* ___0_eventName, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:167>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_GameObject;
+		String_t* L_1 = ___0_eventName;
+		il2cpp_codegen_runtime_class_init_inline(EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		EventHandler_ExecuteEvent_mE410513E8A17123F639C8B0F912819B1F917F21C(L_0, L_1, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:168>
+		return;
+	}
+}
+// Method Definition Index: 33151
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_ExecuteInputEvent_m7A529A794A9AAE519F03ACAE718E4AD9954D5A5B (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, String_t* ___0_eventName, float ___1_axisValue, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_ExecuteEvent_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mFD1163E98B10823411BE30468D02DA88C38E9336_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:177>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_GameObject;
+		String_t* L_1 = ___0_eventName;
+		float L_2 = ___1_axisValue;
+		il2cpp_codegen_runtime_class_init_inline(EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		EventHandler_ExecuteEvent_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mFD1163E98B10823411BE30468D02DA88C38E9336(L_0, L_1, L_2, EventHandler_ExecuteEvent_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mFD1163E98B10823411BE30468D02DA88C38E9336_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:178>
+		return;
+	}
+}
+// Method Definition Index: 33152
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_OnDeath_mB325B356D3967FE7307362AAC4689BD20F05A790 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_force, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___2_attacker, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:188>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_0 = __this->___m_CameraController;
+		NullCheck(L_0);
+		CameraController_TryZoom_m6FD06640FE94568C2988017257AF5DEE379851DD(L_0, (bool)0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:189>
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:190>
+		return;
+	}
+}
+// Method Definition Index: 33153
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_OnRespawn_m92FD127EDEDD22EB2F4D73FD9C2750302CBEE1A6 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:197>
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(__this, (bool)1, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:198>
+		return;
+	}
+}
+// Method Definition Index: 33154
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_OnEnableGameplayInput_m3EC796A55A7DA2A3E7ADE4E9350A936D5906E341 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, bool ___0_enable, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* G_B3_0 = NULL;
+	CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* G_B1_0 = NULL;
+	CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* G_B2_0 = NULL;
+	int32_t G_B4_0 = 0;
+	CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* G_B4_1 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:206>
+		bool L_0 = ___0_enable;
+		__this->___m_AllowGameplayInput = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:207>
+		bool L_1 = __this->___m_AllowGameplayInput;
+		if (!L_1)
+		{
+			G_B3_0 = __this;
+			goto IL_002b;
+		}
+		G_B1_0 = __this;
+	}
+	{
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___m_Character;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			G_B3_0 = G_B1_0;
+			goto IL_002b;
+		}
+		G_B2_0 = G_B1_0;
+	}
+	{
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___m_Character;
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = GameObject_get_activeInHierarchy_m49250F4F168DCC5388D5BE4F6A5681386907B109(L_4, NULL);
+		G_B4_0 = ((int32_t)(L_5));
+		G_B4_1 = G_B2_0;
+		goto IL_002c;
+	}
+
+IL_002b:
+	{
+		G_B4_0 = 0;
+		G_B4_1 = G_B3_0;
+	}
+
+IL_002c:
+	{
+		NullCheck(G_B4_1);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(G_B4_1, (bool)G_B4_0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:209>
+		bool L_6;
+		L_6 = Behaviour_get_enabled_mAAC9F15E9EBF552217A5AE2681589CC0BFA300C1(__this, NULL);
+		if (L_6)
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:210>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_7 = __this->___m_CameraController;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = CameraController_get_KinematicObjectIndex_mFAF3D0AD36C07DC0EA8AAB69CAE41651B9B26998_inline(L_7, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9;
+		L_9 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		KinematicObjectManager_SetCameraLookVector_m84CB1480BEEEA64DB7A767D6791BF8B50046599C(L_8, L_9, NULL);
+	}
+
+IL_004e:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:212>
+		return;
+	}
+}
+// Method Definition Index: 33155
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_OnActivate_mE04F0A4E5C393F011F45E60E2CBD1D0FDB322E69 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, bool ___0_activate, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* G_B2_0 = NULL;
+	CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* G_B1_0 = NULL;
+	int32_t G_B3_0 = 0;
+	CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* G_B3_1 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:220>
+		bool L_0 = __this->___m_AllowGameplayInput;
+		if (!L_0)
+		{
+			G_B2_0 = __this;
+			goto IL_0017;
+		}
+		G_B1_0 = __this;
+	}
+	{
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___m_Character;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		G_B3_0 = ((int32_t)(L_2));
+		G_B3_1 = G_B1_0;
+		goto IL_0018;
+	}
+
+IL_0017:
+	{
+		G_B3_0 = 0;
+		G_B3_1 = G_B2_0;
+	}
+
+IL_0018:
+	{
+		bool L_3 = ___0_activate;
+		NullCheck(G_B3_1);
+		Behaviour_set_enabled_mF1DCFE60EB09E0529FE9476CA804A3AA2D72B16A(G_B3_1, (bool)((int32_t)(G_B3_0&(int32_t)L_3)), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:221>
+		return;
+	}
+}
+// Method Definition Index: 33156
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler_OnDestroy_m4ED05C442A5038D838B7A299BB301D0D4AAAF4BD (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CameraControllerHandler_OnAttachCharacter_mF843DF6B43F10D1280576FC1A79DAFDAE975C3E2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_UnregisterEvent_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_mBD6B9F0DBF7A48698DD851C0D51B3D22857D3123_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0407A7FBC080E237103A6AFA316D15CAA5AF4752);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:228>
+		CameraControllerHandler_OnAttachCharacter_mF843DF6B43F10D1280576FC1A79DAFDAE975C3E2(__this, (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:230>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
+		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C* L_1 = (Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C*)il2cpp_codegen_object_new(Action_1_tFF0F3D982F6CEB68CBA322555CBBEE6AE1D2519C_il2cpp_TypeInfo_var);
+		Action_1__ctor_m3FA37AFA5AAB09F49F9C00A7D5B2A5F3D83CBB01(L_1, __this, (intptr_t)((void*)CameraControllerHandler_OnAttachCharacter_mF843DF6B43F10D1280576FC1A79DAFDAE975C3E2_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		EventHandler_UnregisterEvent_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_mBD6B9F0DBF7A48698DD851C0D51B3D22857D3123(L_0, _stringLiteral0407A7FBC080E237103A6AFA316D15CAA5AF4752, L_1, EventHandler_UnregisterEvent_TisGameObject_t76FEDD663AB33C991A9C9A23129337651094216F_mBD6B9F0DBF7A48698DD851C0D51B3D22857D3123_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:231>
+		return;
+	}
+}
+// Method Definition Index: 33157
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CameraControllerHandler__ctor_m5610A6577C31940736F7A532B8B9D44840405D29 (CameraControllerHandler_t2AF899224FB906BC6BA6EAA12E1A8333F731359B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3AEA4B4D474B382796BE8CB3FB2721A7AC5E0B13);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE16EFE13C5C08096A869677E0912595D5D6C1C03);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:21>
+		__this->___m_ZoomInputName = _stringLiteralE16EFE13C5C08096A869677E0912595D5D6C1C03;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ZoomInputName), (void*)_stringLiteralE16EFE13C5C08096A869677E0912595D5D6C1C03);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:23>
+		__this->___m_ContinuousZoom = (bool)1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraControllerHandler.cs:26>
+		__this->___m_TogglePerspectiveInputName = _stringLiteral3AEA4B4D474B382796BE8CB3FB2721A7AC5E0B13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TogglePerspectiveInputName), (void*)_stringLiteral3AEA4B4D474B382796BE8CB3FB2721A7AC5E0B13);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33158
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Transition_get_FirstToThirdTransitionDuration_m87C2F613A7B0AF171FA6F726A35B04BDF90D3761 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:29>
+		float L_0 = __this->___m_FirstToThirdTransitionDuration;
+		return L_0;
+	}
+}
+// Method Definition Index: 33159
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transition_set_FirstToThirdTransitionDuration_mE8ECC379C524644338D3CFF7CD34EE257B700EA6 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:29>
+		float L_0 = ___0_value;
+		__this->___m_FirstToThirdTransitionDuration = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 33160
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transition_get_StartFirstPersonCameraOffset_mFE12E908DD2AB2D98BE4E22CABBB1E2355DE43CE (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:30>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_StartFirstPersonCameraOffset;
+		return L_0;
+	}
+}
+// Method Definition Index: 33161
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transition_set_StartFirstPersonCameraOffset_m29784044893EC6F5AB14809F1C43475151867292 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:30>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
+		__this->___m_StartFirstPersonCameraOffset = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:30>
+		return;
+	}
+}
+// Method Definition Index: 33162
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Transition_get_ThirdToFirstTransitionDuration_mE33E7E1E223AD25130BBF850347FF3D4C487B401 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:31>
+		float L_0 = __this->___m_ThirdToFirstTransitionDuration;
+		return L_0;
+	}
+}
+// Method Definition Index: 33163
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transition_set_ThirdToFirstTransitionDuration_m1F23586159FA10596947AC004953EDFDDCF68435 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:31>
+		float L_0 = ___0_value;
+		__this->___m_ThirdToFirstTransitionDuration = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:31>
+		return;
+	}
+}
+// Method Definition Index: 33164
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transition_get_EndFirstPersonCameraOffset_mA7349B7380D181ABD60EF2378E12B80CDA35604C (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:32>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_EndFirstPersonCameraOffset;
+		return L_0;
+	}
+}
+// Method Definition Index: 33165
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transition_set_EndFirstPersonCameraOffset_mC68882C906E2B6B046F2F788362A0CDB3D0AC89B (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:32>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
+		__this->___m_EndFirstPersonCameraOffset = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:32>
+		return;
+	}
+}
+// Method Definition Index: 33166
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Transition_get_ThirdToThirdTransitionDuration_m121A5B0065222A624B65695267D464C23C953CD8 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:33>
+		float L_0 = __this->___m_ThirdToThirdTransitionDuration;
+		return L_0;
+	}
+}
+// Method Definition Index: 33167
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transition_set_ThirdToThirdTransitionDuration_m3C519881C225F717963929C455EE02C7FEC54AAE (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:33>
+		float L_0 = ___0_value;
+		__this->___m_ThirdToThirdTransitionDuration = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:33>
+		return;
+	}
+}
+// Method Definition Index: 33168
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Transition_get_Pitch_m79C248B4720F89BB6DD746EDAE9045BEF8577F7A (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:45>
+		return (0.0f);
+	}
+}
+// Method Definition Index: 33169
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Transition_get_Yaw_m4FAC788348516FC59EE48FEA09F96CB3E2D38CA8 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:46>
+		return (0.0f);
+	}
+}
+// Method Definition Index: 33170
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Transition_get_CharacterRotation_m0FFA9B24832C470A8B98598F43641BCA2910395B (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:47>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0;
+		L_0 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 33171
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Transition_get_LookDirectionDistance_mB70ACCDAEFFC1EEF6125CF9B2900A53D64764360 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:48>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_0 = __this->___m_TransitionTo;
+		NullCheck(L_0);
+		float L_1;
+		L_1 = VirtualFuncInvoker0< float >::Invoke(13, L_0);
+		return L_1;
+	}
+}
+// Method Definition Index: 33172
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Transition_get_FirstPersonPerspective_m20CD636EC2518D5642571926C0E8DD9045B31DC3 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:49>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 33173
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Transition_get_IsTransitioning_m64FCA3A0C0B5B6E085C54861903621E85657218A (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:51>
+		bool L_0 = __this->___m_IsTransitioning;
+		return L_0;
+	}
+}
+// Method Definition Index: 33174
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Transition_StartTransition_mE4A3B3D255C37E951C481ED1063A48E13A18A382 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* ___0_fromViewType, ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* ___1_toViewType, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_ExecuteEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m345CE3ED5C3425F9A72629F061221C984C2C14F3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA742512C8A54DBD4D3F6A1254F25864A50BED577);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	bool V_1 = false;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:62>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_0 = ___0_fromViewType;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(9, L_0);
+		V_0 = L_1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:63>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_2 = ___1_toViewType;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = VirtualFuncInvoker0< bool >::Invoke(9, L_2);
+		V_1 = L_3;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:64>
+		bool L_4 = V_0;
+		if (!L_4)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		bool L_5 = V_1;
+		if (L_5)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:65>
+		float L_6 = __this->___m_FirstToThirdTransitionDuration;
+		if ((!(((float)L_6) == ((float)(0.0f)))))
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:66>
+		return (bool)0;
+	}
+
+IL_0023:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:68>
+		float L_7 = __this->___m_FirstToThirdTransitionDuration;
+		__this->___m_TransitionDuration = L_7;
+		goto IL_007b;
+	}
+
+IL_0031:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:69>
+		bool L_8 = V_0;
+		bool L_9 = V_1;
+		if (!((int32_t)(((((int32_t)L_8) == ((int32_t)0))? 1 : 0)&(int32_t)L_9)))
+		{
+			goto IL_0056;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:70>
+		float L_10 = __this->___m_ThirdToFirstTransitionDuration;
+		if ((!(((float)L_10) == ((float)(0.0f)))))
+		{
+			goto IL_0048;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:71>
+		return (bool)0;
+	}
+
+IL_0048:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:73>
+		float L_11 = __this->___m_ThirdToFirstTransitionDuration;
+		__this->___m_TransitionDuration = L_11;
+		goto IL_007b;
+	}
+
+IL_0056:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:74>
+		bool L_12 = V_0;
+		if (L_12)
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		bool L_13 = V_1;
+		if (L_13)
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:75>
+		float L_14 = __this->___m_ThirdToThirdTransitionDuration;
+		if ((!(((float)L_14) == ((float)(0.0f)))))
+		{
+			goto IL_006b;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:76>
+		return (bool)0;
+	}
+
+IL_006b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:78>
+		float L_15 = __this->___m_ThirdToThirdTransitionDuration;
+		__this->___m_TransitionDuration = L_15;
+		goto IL_007b;
+	}
+
+IL_0079:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:81>
+		return (bool)0;
+	}
+
+IL_007b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:85>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_16 = ___0_fromViewType;
+		__this->___m_TransitionFrom = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TransitionFrom), (void*)L_16);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:86>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_17 = ___1_toViewType;
+		__this->___m_TransitionTo = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_TransitionTo), (void*)L_17);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:87>
+		bool L_18 = V_0;
+		if (!L_18)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		bool L_19 = __this->___m_IsTransitioning;
+		if (L_19)
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:88>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_20 = ((ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E*)__this)->___m_Transform;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = __this->___m_StartFirstPersonCameraOffset;
+		NullCheck(L_20);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Transform_TransformPoint_m05BFF013DB830D7BFE44A007703694AE1062EE44(L_20, L_21, NULL);
+		__this->___m_StartPosition = L_22;
+		goto IL_00be;
+	}
+
+IL_00ad:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:90>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23 = ((ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E*)__this)->___m_Transform;
+		NullCheck(L_23);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_23, NULL);
+		__this->___m_StartPosition = L_24;
+	}
+
+IL_00be:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:92>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_25 = ((ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E*)__this)->___m_Transform;
+		NullCheck(L_25);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_26;
+		L_26 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_25, NULL);
+		__this->___m_StartRotation = L_26;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:93>
+		__this->___m_CurrentTransition = (0.0f);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:94>
+		float L_27;
+		L_27 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		__this->___m_StartTransition = L_27;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:97>
+		bool L_28 = V_0;
+		if (!L_28)
+		{
+			goto IL_0103;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:98>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_29 = ((ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E*)__this)->___m_Character;
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_30 = __this->___m_TransitionTo;
+		NullCheck(L_30);
+		bool L_31;
+		L_31 = VirtualFuncInvoker0< bool >::Invoke(9, L_30);
+		il2cpp_codegen_runtime_class_init_inline(EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		EventHandler_ExecuteEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m345CE3ED5C3425F9A72629F061221C984C2C14F3(L_29, _stringLiteralA742512C8A54DBD4D3F6A1254F25864A50BED577, L_31, EventHandler_ExecuteEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m345CE3ED5C3425F9A72629F061221C984C2C14F3_RuntimeMethod_var);
+	}
+
+IL_0103:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:100>
+		__this->___m_IsTransitioning = (bool)1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:102>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 33175
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Transition_Rotate_m17975A6DE63E1EE7293C1617F532ABD7969054B3 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, float ___0_horizontalMovement, float ___1_verticalMovement, bool ___2_immediatePosition, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:115>
+		bool L_0 = __this->___m_NotifyTransitionComplete;
+		if (!L_0)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:116>
+		Transition_StopTransition_m9A9F21FCF6087F5377FC2883B1CFEA639CB3C7C3(__this, (bool)1, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:117>
+		__this->___m_NotifyTransitionComplete = (bool)0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:118>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_1 = __this->___m_TransitionTo;
+		float L_2 = ___0_horizontalMovement;
+		float L_3 = ___1_verticalMovement;
+		NullCheck(L_1);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_4;
+		L_4 = VirtualFuncInvoker3< Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974, float, float, bool >::Invoke(27, L_1, L_2, L_3, (bool)1);
+		return L_4;
+	}
+
+IL_0025:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:122>
+		float L_5;
+		L_5 = Time_get_time_m3A271BB1B20041144AC5B7863B71AB1F0150374B(NULL);
+		float L_6 = __this->___m_StartTransition;
+		float L_7 = __this->___m_TransitionDuration;
+		UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* L_8 = ((ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E*)__this)->___m_CharacterLocomotion;
+		NullCheck(L_8);
+		float L_9;
+		L_9 = VirtualFuncInvoker0< float >::Invoke(11, L_8);
+		float L_10;
+		L_10 = Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline((0.0f), (1.0f), ((float)(((float)il2cpp_codegen_subtract(L_5, L_6))/((float)(L_7/L_9)))), NULL);
+		__this->___m_CurrentTransition = L_10;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:125>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_11 = __this->___m_StartRotation;
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_12 = __this->___m_TransitionTo;
+		float L_13 = ___0_horizontalMovement;
+		float L_14 = ___1_verticalMovement;
+		NullCheck(L_12);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_15;
+		L_15 = VirtualFuncInvoker3< Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974, float, float, bool >::Invoke(27, L_12, L_13, L_14, (bool)1);
+		float L_16 = __this->___m_CurrentTransition;
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_17;
+		L_17 = Quaternion_Slerp_m0A9969F500E7716EA4F6BC4E7D5464372D8E9E15(L_11, L_15, L_16, NULL);
+		return L_17;
+	}
+}
+// Method Definition Index: 33176
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transition_Move_m834DCD93A2E1826BF66966C8CF4FFEA64136AFE1 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, bool ___0_immediatePosition, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MathUtility_t3C0CA5FB3C6208B6A12E6C07C4AB423A19FF3A5B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	float V_1 = 0.0f;
+	float G_B7_0 = 0.0f;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:136>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_0 = __this->___m_TransitionTo;
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = VirtualFuncInvoker1< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, bool >::Invoke(28, L_0, (bool)1);
+		V_0 = L_1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:137>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_2 = __this->___m_TransitionTo;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = VirtualFuncInvoker0< bool >::Invoke(9, L_2);
+		if (!L_3)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:138>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_5 = ((ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E*)__this)->___m_CameraController;
+		NullCheck(L_5);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = CameraController_get_Anchor_mC040F49D38DEEFC37B5A51A981B6F748D3A4FC33_inline(L_5, NULL);
+		NullCheck(L_6);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_7;
+		L_7 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_6, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = __this->___m_EndFirstPersonCameraOffset;
+		il2cpp_codegen_runtime_class_init_inline(MathUtility_t3C0CA5FB3C6208B6A12E6C07C4AB423A19FF3A5B_il2cpp_TypeInfo_var);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = MathUtility_TransformPoint_m94027805D5918181B3EA34D75A4CA6E08D90D9BF(L_4, L_7, L_8, NULL);
+		V_0 = L_9;
+	}
+
+IL_0037:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:143>
+		float L_10 = __this->___m_CurrentTransition;
+		if ((!(((float)L_10) == ((float)(1.0f)))))
+		{
+			goto IL_004d;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:144>
+		__this->___m_NotifyTransitionComplete = (bool)1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:145>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = V_0;
+		return L_11;
+	}
+
+IL_004d:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:148>
+		bool L_12 = ___0_immediatePosition;
+		if (L_12)
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		float L_13 = __this->___m_CurrentTransition;
+		G_B7_0 = L_13;
+		goto IL_005d;
+	}
+
+IL_0058:
+	{
+		G_B7_0 = (1.0f);
+	}
+
+IL_005d:
+	{
+		V_1 = G_B7_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:149>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_14 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_StartPosition);
+		float L_15 = L_14->___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16 = V_0;
+		float L_17 = L_16.___x;
+		float L_18 = V_1;
+		float L_19;
+		L_19 = Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline(L_15, L_17, L_18, NULL);
+		(&V_0)->___x = L_19;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:150>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_20 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_StartPosition);
+		float L_21 = L_20->___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_0;
+		float L_23 = L_22.___y;
+		float L_24 = V_1;
+		float L_25;
+		L_25 = Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline(L_21, L_23, L_24, NULL);
+		(&V_0)->___y = L_25;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:151>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_26 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_StartPosition);
+		float L_27 = L_26->___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28 = V_0;
+		float L_29 = L_28.___z;
+		float L_30 = V_1;
+		float L_31;
+		L_31 = Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline(L_27, L_29, L_30, NULL);
+		(&V_0)->___z = L_31;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:152>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = V_0;
+		return L_32;
+	}
+}
+// Method Definition Index: 33177
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transition_LookDirection_mE8DC819D3F84F1B7117F91171198F3501EFF14D9 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lookPosition, bool ___1_characterLookDirection, int32_t ___2_layerMask, bool ___3_useRecoil, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:167>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_0 = __this->___m_TransitionTo;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(9, L_0);
+		if (!L_1)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:168>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_2 = __this->___m_TransitionFrom;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_lookPosition;
+		bool L_4 = ___1_characterLookDirection;
+		int32_t L_5 = ___2_layerMask;
+		bool L_6 = ___3_useRecoil;
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = VirtualFuncInvoker4< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, bool, int32_t, bool >::Invoke(31, L_2, L_3, L_4, L_5, L_6);
+		return L_7;
+	}
+
+IL_001e:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:170>
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_8 = __this->___m_TransitionTo;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___0_lookPosition;
+		bool L_10 = ___1_characterLookDirection;
+		int32_t L_11 = ___2_layerMask;
+		bool L_12 = ___3_useRecoil;
+		NullCheck(L_8);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = VirtualFuncInvoker4< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, bool, int32_t, bool >::Invoke(31, L_8, L_9, L_10, L_11, L_12);
+		return L_13;
+	}
+}
+// Method Definition Index: 33178
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transition_StopTransition_m9A9F21FCF6087F5377FC2883B1CFEA639CB3C7C3 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, bool ___0_success, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_ExecuteEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m345CE3ED5C3425F9A72629F061221C984C2C14F3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA742512C8A54DBD4D3F6A1254F25864A50BED577);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:180>
+		bool L_0 = __this->___m_IsTransitioning;
+		if (L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:181>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:184>
+		__this->___m_IsTransitioning = (bool)0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:186>
+		bool L_1 = ___0_success;
+		if (!L_1)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_2 = __this->___m_TransitionTo;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = VirtualFuncInvoker0< bool >::Invoke(9, L_2);
+		if (!L_3)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:187>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = ((ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E*)__this)->___m_Character;
+		ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* L_5 = __this->___m_TransitionTo;
+		NullCheck(L_5);
+		bool L_6;
+		L_6 = VirtualFuncInvoker0< bool >::Invoke(9, L_5);
+		il2cpp_codegen_runtime_class_init_inline(EventHandler_tB9488A71BB55852B82A330E82B1151091AF7FD50_il2cpp_TypeInfo_var);
+		EventHandler_ExecuteEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m345CE3ED5C3425F9A72629F061221C984C2C14F3(L_4, _stringLiteralA742512C8A54DBD4D3F6A1254F25864A50BED577, L_6, EventHandler_ExecuteEvent_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m345CE3ED5C3425F9A72629F061221C984C2C14F3_RuntimeMethod_var);
+	}
+
+IL_003b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:189>
+		return;
+	}
+}
+// Method Definition Index: 33179
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transition__ctor_m43F3FA6D39FDEDAE4DF033EB451CCF0F488E4518 (Transition_t9A0742D2359B40BE341275D544077A7132772995* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:19>
+		__this->___m_FirstToThirdTransitionDuration = (0.100000001f);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:21>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_0), (0.0f), (0.0f), (-0.400000006f), NULL);
+		__this->___m_StartFirstPersonCameraOffset = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:23>
+		__this->___m_ThirdToFirstTransitionDuration = (0.100000001f);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:25>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_1), (0.0f), (0.0f), (-0.400000006f), NULL);
+		__this->___m_EndFirstPersonCameraOffset = L_1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/Transition.cs:27>
+		__this->___m_ThirdToThirdTransitionDuration = (0.100000001f);
+		ViewType__ctor_mA822E0B533074F9F1E4A4B233228C655CED20CE3(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33185
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ViewType_get_RotatePriority_m630BCB3CA472A43D860FD22D5E930E9F513BB63A (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:35>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 33186
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ViewType_get_GameObject_m05AC7EB6C3E9ABA318B93B061A783D99C28D6D28 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:36>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_GameObject;
+		return L_0;
+	}
+}
+// Method Definition Index: 33187
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ViewType_get_Transform_m0B95E34434F6CB0B1B93BBC4E0F9FFB323F48AB2 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:37>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_Transform;
+		return L_0;
+	}
+}
+// Method Definition Index: 33188
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ViewType_get_CameraGameObject_mFC7648482A40C724D2EF44E7523F034909592087 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:38>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_GameObject;
+		return L_0;
+	}
+}
+// Method Definition Index: 33189
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ViewType_get_CameraTransform_mB8F3A029743A08FD033DCFB2E2381B1FC40C48A5 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:39>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_Transform;
+		return L_0;
+	}
+}
+// Method Definition Index: 33190
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_Initialize_mF99B3DFF7A9769801E9B53CE001AC8C4B27C17D0 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* ___0_cameraController, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:47>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_0 = ___0_cameraController;
+		NullCheck(L_0);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
+		L_1 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_0, NULL);
+		VirtualActionInvoker1< GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* >::Invoke(6, __this, L_1);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:49>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_2 = ___0_cameraController;
+		__this->___m_CameraController = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CameraController), (void*)L_2);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:50>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_3 = ___0_cameraController;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_3, NULL);
+		__this->___m_Transform = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Transform), (void*)L_4);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:51>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_5 = ___0_cameraController;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
+		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_5, NULL);
+		__this->___m_GameObject = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GameObject), (void*)L_6);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:52>
+		return;
+	}
+}
+// Method Definition Index: 33191
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_Awake_m83C7C011F4BD391BE903E7C21B0EA51857D42DD0 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:57>
+		return;
+	}
+}
+// Method Definition Index: 33192
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_AttachCharacter_mBA567B165383520E36919C9D9FD9E6C23670BA67 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_character, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObjectExtensions_GetCachedComponent_TisCharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE_mB1D1055936323514D502A06BB2386ADEA100642B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObjectExtensions_GetCachedComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m0DFC2A0C7E0730D042457775BFFDFF02A33C7640_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObjectExtensions_t2ABC0AECCF5D69B4434AE4E8BC92E40A738EB6AD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:65>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_character;
+		__this->___m_Character = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Character), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:66>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___m_Character;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:67>
+		__this->___m_CharacterTransform = (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CharacterTransform), (void*)(Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1*)NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:68>
+		__this->___m_CharacterLocomotion = (UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CharacterLocomotion), (void*)(UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014*)NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:69>
+		__this->___m_CharacterLayerManager = (CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CharacterLayerManager), (void*)(CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE*)NULL);
+		return;
+	}
+
+IL_002b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:71>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = ___0_character;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_3, NULL);
+		__this->___m_CharacterTransform = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CharacterTransform), (void*)L_4);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:72>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = ___0_character;
+		il2cpp_codegen_runtime_class_init_inline(GameObjectExtensions_t2ABC0AECCF5D69B4434AE4E8BC92E40A738EB6AD_il2cpp_TypeInfo_var);
+		UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* L_6;
+		L_6 = GameObjectExtensions_GetCachedComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m0DFC2A0C7E0730D042457775BFFDFF02A33C7640(L_5, GameObjectExtensions_GetCachedComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m0DFC2A0C7E0730D042457775BFFDFF02A33C7640_RuntimeMethod_var);
+		__this->___m_CharacterLocomotion = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CharacterLocomotion), (void*)L_6);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:73>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = ___0_character;
+		CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE* L_8;
+		L_8 = GameObjectExtensions_GetCachedComponent_TisCharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE_mB1D1055936323514D502A06BB2386ADEA100642B(L_7, GameObjectExtensions_GetCachedComponent_TisCharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE_mB1D1055936323514D502A06BB2386ADEA100642B_RuntimeMethod_var);
+		__this->___m_CharacterLayerManager = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_CharacterLayerManager), (void*)L_8);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:75>
+		return;
+	}
+}
+// Method Definition Index: 33193
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_Reset_mD10BF89A32E890B3BAD7307D4ADBD97366EA5F9B (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_characterRotation, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:81>
+		return;
+	}
+}
+// Method Definition Index: 33194
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_SetCrosshairs_mE32DE08C0E224E0BC240EAA46DA740F1A67BAE3D (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_crosshairs, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:87>
+		return;
+	}
+}
+// Method Definition Index: 33195
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ViewType_GetCrosshairsDeltaRotation_mFBE9E79DE0AB032AD51848B1F85B7388493CDF60 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:93>
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0;
+		L_0 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 33196
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_ChangeViewType_m4CD1C4D7A2E4689B4E1A259B830BAC8D288B6695 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, bool ___0_activate, float ___1_pitch, float ___2_yaw, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___3_characterRotation, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:102>
+		return;
+	}
+}
+// Method Definition Index: 33197
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_UpdateFieldOfView_mC98F2123FA48C43EC3DDE49AFB087580A5A0DC5C (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, bool ___0_immediateUpdate, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:108>
+		return;
+	}
+}
+// Method Definition Index: 33200
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ViewType_LookPosition_m2C07F9EAA25237E35E20B720812519DB5A4F0300 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:129>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_Transform;
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 33201
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ViewType_LookDirection_m738A5572574EA126288242ED2BFF396D13CAAD37 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, bool ___0_characterLookDirection, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:136>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_Transform;
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_0, NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 33203
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_AddPositionalForce_m30D81EE978AD725E5F28921FC64CF29E2BCF3063 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_force, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:152>
+		return;
+	}
+}
+// Method Definition Index: 33204
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_AddRotationalForce_mA294BB79B80FA3AC147D9DDB7CE2A9BB9606CF2A (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_force, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:158>
+		return;
+	}
+}
+// Method Definition Index: 33205
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_AddSecondaryPositionalForce_mA93E376C676ADA55CCE81A1F2F4275EFC454136C (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_force, float ___1_restAccumulation, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:165>
+		return;
+	}
+}
+// Method Definition Index: 33206
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_AddSecondaryRotationalForce_mB6165604B62ACEA7D9A6654726FFDC755A413CDD (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_force, float ___1_restAccumulation, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:172>
+		return;
+	}
+}
+// Method Definition Index: 33207
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ViewType_GetAnchorPosition_m2508738CBBBB61979C9B869D94EEB32EC196D9A3 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:180>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_0 = __this->___m_CameraController;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = CameraController_get_Anchor_mC040F49D38DEEFC37B5A51A981B6F748D3A4FC33_inline(L_0, NULL);
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_1, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:181>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_3 = __this->___m_CameraController;
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = CameraController_get_AnchorOffset_mDFBBC3372FF48E4B4CB8A70BBAF5D07E40B00507_inline(L_3, NULL);
+		float L_5 = L_4.___x;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6 = __this->___m_Transform;
+		NullCheck(L_6);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4(L_6, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41_inline(L_5, L_7, NULL);
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_9 = __this->___m_CameraController;
+		NullCheck(L_9);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = CameraController_get_AnchorOffset_mDFBBC3372FF48E4B4CB8A70BBAF5D07E40B00507_inline(L_9, NULL);
+		float L_11 = L_10.___y;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_12 = __this->___m_CharacterTransform;
+		NullCheck(L_12);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Transform_get_up_mE47A9D9D96422224DD0539AA5524DA5440145BB2(L_12, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41_inline(L_11, L_13, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_8, L_14, NULL);
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_16 = __this->___m_CameraController;
+		NullCheck(L_16);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = CameraController_get_AnchorOffset_mDFBBC3372FF48E4B4CB8A70BBAF5D07E40B00507_inline(L_16, NULL);
+		float L_18 = L_17.___z;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19 = __this->___m_Transform;
+		NullCheck(L_19);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
+		L_20 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_19, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
+		L_21 = Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41_inline(L_18, L_20, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
+		L_22 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_15, L_21, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		L_23 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_2, L_22, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:182>
+		return L_23;
+	}
+}
+// Method Definition Index: 33208
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ViewType_GetAnchorTransformPoint_mD6263AAB8CFDE3BD4F6ED47209B2B1E5986A8ACE (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_localPosition, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MathUtility_t3C0CA5FB3C6208B6A12E6C07C4AB423A19FF3A5B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:192>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_0 = __this->___m_CameraController;
+		NullCheck(L_0);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
+		L_1 = CameraController_get_Anchor_mC040F49D38DEEFC37B5A51A981B6F748D3A4FC33_inline(L_0, NULL);
+		NullCheck(L_1);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		L_2 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_1, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:193>
+		CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* L_3 = __this->___m_CameraController;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = CameraController_get_Anchor_mC040F49D38DEEFC37B5A51A981B6F748D3A4FC33_inline(L_3, NULL);
+		NullCheck(L_4);
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_5;
+		L_5 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_4, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_localPosition;
+		il2cpp_codegen_runtime_class_init_inline(MathUtility_t3C0CA5FB3C6208B6A12E6C07C4AB423A19FF3A5B_il2cpp_TypeInfo_var);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = MathUtility_TransformPoint_m94027805D5918181B3EA34D75A4CA6E08D90D9BF(L_2, L_5, L_6, NULL);
+		return L_7;
+	}
+}
+// Method Definition Index: 33209
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ViewType_CanZoom_mB8C06BED1558AF77B85296E4BE7287D8F16B42A1 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:200>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 33210
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType_OnDestroy_m600F76AC4EC23C9EED9015AA1C6B39676906E768 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:205>
+		return;
+	}
+}
+// Method Definition Index: 33211
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ViewType__ctor_mA822E0B533074F9F1E4A4B233228C655CED20CE3 (ViewType_tBF9D36DE0DF453E84698840F13DC4BE6B96E5B5E* __this, const RuntimeMethod* method) 
+{
+	{
+		StateObject__ctor_mB776C5FD115356EF9E09146D62C31AABEA956550(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33212
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* RecommendedMovementType_get_Type_m2761CA2834F8BBDF9A066098F4985790392B3092 (RecommendedMovementType_t8EE9F8980A767DD75EBAE63BCCFED4B824FE6C6E* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:215>
+		Type_t* L_0 = __this->___m_Type;
+		return L_0;
+	}
+}
+// Method Definition Index: 33213
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RecommendedMovementType__ctor_m28522BDD7CE1D641B6F2521DF6028181B4246449 (RecommendedMovementType_t8EE9F8980A767DD75EBAE63BCCFED4B824FE6C6E* __this, Type_t* ___0_type, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:216>
+		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:216>
+		Type_t* L_0 = ___0_type;
+		__this->___m_Type = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Type), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/ViewTypes/ViewType.cs:216>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33214
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AudioClipSet_get_Delay_m6E6CD944AAB041BFED6D62E35376959BB842126A (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:22>
+		float L_0 = __this->___m_Delay;
+		return L_0;
+	}
+}
+// Method Definition Index: 33215
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipSet_set_Delay_m778B2BC45E995C559AFCEBBCA081CC9A4F6A7323 (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:22>
+		float L_0 = ___0_value;
+		__this->___m_Delay = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:22>
+		return;
+	}
+}
+// Method Definition Index: 33216
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31* AudioClipSet_get_AudioClips_mDAA9ECE02406BFD6D80149AFD58992E03615E4F2 (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:23>
+		AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31* L_0 = __this->___m_AudioClips;
+		return L_0;
+	}
+}
+// Method Definition Index: 33217
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipSet_set_AudioClips_m4BC4FA62186FE783BAEF803316409AC125496156 (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31* ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:23>
+		AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31* L_0 = ___0_value;
+		__this->___m_AudioClips = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_AudioClips), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:23>
+		return;
+	}
+}
+// Method Definition Index: 33218
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioClipSet_PlayAudioClip_m954E8484207DFF10A6AB09A24DD488E515293D34 (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:32>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_gameObject;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1;
+		L_1 = AudioClipSet_PlayAudioClip_m9E4BAD5B9595103E520BB4419971E3888F1B371D(__this, L_0, (-1), NULL);
+		return L_1;
+	}
+}
+// Method Definition Index: 33219
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioClipSet_PlayAudioClip_m41037F3B2C7786868F0FBEB297152DFF0E588473 (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, bool ___1_loop, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:43>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_gameObject;
+		bool L_1 = ___1_loop;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_2;
+		L_2 = AudioClipSet_PlayAudioClip_m6A80E65387CA893202256788E665091A281998AA(__this, L_0, (-1), L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 33220
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioClipSet_PlayAudioClip_m9E4BAD5B9595103E520BB4419971E3888F1B371D (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_reservedIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:54>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_gameObject;
+		int32_t L_1 = ___1_reservedIndex;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_2;
+		L_2 = AudioClipSet_PlayAudioClip_m6A80E65387CA893202256788E665091A281998AA(__this, L_0, L_1, (bool)0, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 33221
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioClipSet_PlayAudioClip_m6A80E65387CA893202256788E665091A281998AA (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_reservedIndex, bool ___2_loop, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* V_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:65>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0;
+		L_0 = AudioClipSet_GetAudioClip_m59BCB25BF43465982BC9018E4AEA496BC0E12CC1(__this, NULL);
+		V_0 = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:66>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_1 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:67>
+		return (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*)NULL;
+	}
+
+IL_0012:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:70>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_4 = V_0;
+		bool L_5 = ___2_loop;
+		float L_6 = __this->___m_Delay;
+		int32_t L_7 = ___1_reservedIndex;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_8;
+		L_8 = AudioManager_Play_m16994E75C82EB1EECE2075179CCB855226CB85CA(L_3, L_4, (1.0f), L_5, L_6, L_7, NULL);
+		return L_8;
+	}
+}
+// Method Definition Index: 33222
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioClipSet_PlayAtPosition_mAC84715CD3E6D054B039DF77B8AC1AFF7745C47D (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_position, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* V_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:80>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0;
+		L_0 = AudioClipSet_GetAudioClip_m59BCB25BF43465982BC9018E4AEA496BC0E12CC1(__this, NULL);
+		V_0 = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:81>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_1 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_2;
+		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:82>
+		return (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*)NULL;
+	}
+
+IL_0012:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:85>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_3 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_position;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5;
+		L_5 = AudioManager_PlayAtPosition_m42BA205BA8DD407816D1D7DFB858E8C962CA4080(L_3, L_4, NULL);
+		return L_5;
+	}
+}
+// Method Definition Index: 33223
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* AudioClipSet_GetAudioClip_m59BCB25BF43465982BC9018E4AEA496BC0E12CC1 (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:94>
+		AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31* L_0 = __this->___m_AudioClips;
+		if (!L_0)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31* L_1 = __this->___m_AudioClips;
+		NullCheck(L_1);
+		if ((((RuntimeArray*)L_1)->max_length))
+		{
+			goto IL_0013;
+		}
+	}
+
+IL_0011:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:95>
+		return (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*)NULL;
+	}
+
+IL_0013:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:98>
+		AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31* L_2 = __this->___m_AudioClips;
+		AudioClipU5BU5D_t916722468F7EDCFA833318C35CD7D41097D75D31* L_3 = __this->___m_AudioClips;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = Random_Range_m6763D9767F033357F88B6637F048F4ACA4123B68(0, ((int32_t)(((RuntimeArray*)L_3)->max_length)), NULL);
+		NullCheck(L_2);
+		int32_t L_5 = L_4;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_6 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		return L_6;
+	}
+}
+// Method Definition Index: 33224
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipSet_Stop_mE7A5B459ADA502FB295532694DF2DE06D8DDBEF2 (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:107>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_gameObject;
+		AudioManager_Stop_mF71EEC119FFC1D5B6C2A03A51E004D40896853A4(L_0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:108>
+		return;
+	}
+}
+// Method Definition Index: 33225
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipSet_Stop_m3D97F7DF00CB6A47B46234BBA5B2C29160CFAB59 (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_reservedIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:117>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_gameObject;
+		int32_t L_1 = ___1_reservedIndex;
+		AudioManager_Stop_mED29110DE2C294509AECA7CC10F0A7883EFBD14C(L_0, L_1, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioClipSet.cs:118>
+		return;
+	}
+}
+// Method Definition Index: 33226
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioClipSet__ctor_m5171DF1A7B23F3CAFC81DB0EEA407FE665CACFFD (AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33227
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_AddComponent_TisAudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_m435DD8C3F8AB26D340D69B47626C0BFDB3FFF1F6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD982C1E6B4ADBB74D596585C034A3FFFE40038DD);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:23>
+		bool L_0 = ((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Initialized;
+		if (L_0)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:24>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_1, _stringLiteralD982C1E6B4ADBB74D596585C034A3FFFE40038DD, NULL);
+		NullCheck(L_1);
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_2;
+		L_2 = GameObject_AddComponent_TisAudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_m435DD8C3F8AB26D340D69B47626C0BFDB3FFF1F6(L_1, GameObject_AddComponent_TisAudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_m435DD8C3F8AB26D340D69B47626C0BFDB3FFF1F6_RuntimeMethod_var);
+		((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Instance = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Instance), (void*)L_2);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:25>
+		((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Initialized = (bool)1;
+	}
+
+IL_0021:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:27>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_3 = ((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Instance;
+		return L_3;
+	}
+}
+// Method Definition Index: 33228
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_OnEnable_m5B56524894DC3BB51AFDEA48CF013998417FA78C (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_SceneUnloaded_m284F5478AB720C5A28D6D1504DF44CFF0F931663_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:230>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0 = ((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Instance;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:231>
+		((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Instance = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Instance), (void*)__this);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:232>
+		((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Initialized = (bool)1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:233>
+		UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C* L_2 = (UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C*)il2cpp_codegen_object_new(UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_m3D196ADE59DE13B9FDC5D827B1A6D00CBEF1F6DF(L_2, __this, (intptr_t)((void*)AudioManager_SceneUnloaded_m284F5478AB720C5A28D6D1504DF44CFF0F931663_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		SceneManager_remove_sceneUnloaded_m2CACDB3F47DED2C92E6AA1912906F7E2C61424EB(L_2, NULL);
+	}
+
+IL_002a:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:235>
+		return;
+	}
+}
+// Method Definition Index: 33229
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_Start_m66AD0B581F7AFAC32934BD0A7D6A7014A8BED310 (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:242>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0;
+		L_0 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		__this->___m_GameObject = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GameObject), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:244>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___m_GameObject;
+		VirtualActionInvoker2< GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, float >::Invoke(4, __this, L_1, (1.0f));
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:245>
+		return;
+	}
+}
+// Method Definition Index: 33230
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_Register_m969C9E54426945CC60D91C0E72715E61F85C4C3E (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:253>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		NullCheck(L_0);
+		VirtualActionInvoker2< GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, float >::Invoke(4, L_0, L_1, (1.0f));
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:254>
+		return;
+	}
+}
+// Method Definition Index: 33231
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_Register_m2D1AEC4405C850F957A7B76C987784FEFB631A9C (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, float ___1_volume, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:263>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		float L_2 = ___1_volume;
+		NullCheck(L_0);
+		VirtualActionInvoker2< GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, float >::Invoke(4, L_0, L_1, L_2);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:264>
+		return;
+	}
+}
+// Method Definition Index: 33232
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_RegisterInternal_m981BF2E04E9AAF670FC4558D041BE0435C200DA7 (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, float ___1_volume, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Add_m5AF3A9EE65F9B4C82E34476785DD6DA3FC0A0A5A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsKey_m1CE95352B540E658A21BDCABDCB810AA13F63413_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* V_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:274>
+		Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* L_0 = __this->___m_GameObjectAudioSourcesMap;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		NullCheck(L_0);
+		bool L_2;
+		L_2 = Dictionary_2_ContainsKey_m1CE95352B540E658A21BDCABDCB810AA13F63413(L_0, L_1, Dictionary_2_ContainsKey_m1CE95352B540E658A21BDCABDCB810AA13F63413_RuntimeMethod_var);
+		if (!L_2)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:275>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:278>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = ___0_gameObject;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = ___0_gameObject;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___m_GameObject;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, L_5, NULL);
+		float L_7 = ___1_volume;
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_8 = (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58*)il2cpp_codegen_object_new(AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58_il2cpp_TypeInfo_var);
+		AudioSourcesIndex__ctor_m458E12AB589A58C90C0A5CF4654F36F273D377CD(L_8, L_3, L_6, L_7, NULL);
+		V_0 = L_8;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:279>
+		Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* L_9 = __this->___m_GameObjectAudioSourcesMap;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10 = ___0_gameObject;
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_11 = V_0;
+		NullCheck(L_9);
+		Dictionary_2_Add_m5AF3A9EE65F9B4C82E34476785DD6DA3FC0A0A5A(L_9, L_10, L_11, Dictionary_2_Add_m5AF3A9EE65F9B4C82E34476785DD6DA3FC0A0A5A_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:280>
+		return;
+	}
+}
+// Method Definition Index: 33233
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SetReserveCount_m255F1EDB9C71451F200BBA624593D0D6564550D5 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_count, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:289>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		int32_t L_2 = ___1_count;
+		NullCheck(L_0);
+		AudioManager_SetReserveCountInternal_m195D9EED8F081717C26680B36A238BE61E1A185B(L_0, L_1, L_2, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:290>
+		return;
+	}
+}
+// Method Definition Index: 33234
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SetReserveCountInternal_m195D9EED8F081717C26680B36A238BE61E1A185B (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_count, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral37DF5743172CAAE46AC3961AC3795481BCEABE31);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7BE11BF11C5BD3E06E691B96CDDE5B2B5938E572);
+		s_Il2CppMethodInitialized = true;
+	}
+	AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* V_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:300>
+		Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* L_0 = __this->___m_GameObjectAudioSourcesMap;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		NullCheck(L_0);
+		bool L_2;
+		L_2 = Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6(L_0, L_1, (&V_0), Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6_RuntimeMethod_var);
+		if (L_2)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:301>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = ___0_gameObject;
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_3, NULL);
+		String_t* L_5;
+		L_5 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral37DF5743172CAAE46AC3961AC3795481BCEABE31, L_4, _stringLiteral7BE11BF11C5BD3E06E691B96CDDE5B2B5938E572, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_5, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:302>
+		return;
+	}
+
+IL_002b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:305>
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_6 = V_0;
+		int32_t L_7 = ___1_count;
+		NullCheck(L_6);
+		AudioSourcesIndex_set_ReserveCount_mF83C46E109B43E7198AB059B4850EF44D72DDFD8_inline(L_6, L_7, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:306>
+		return;
+	}
+}
+// Method Definition Index: 33235
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_Play_m22A34FB5A875CE2163E38EFCD89A460EBACAC60B (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:316>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_3;
+		L_3 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, (1.0f), (bool)0, (0.0f), (-1));
+		return L_3;
+	}
+}
+// Method Definition Index: 33236
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_Play_mC0924A608D451F7F2F3AFE29CA837FB02A0925CB (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, bool ___2_loop, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:328>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		bool L_3 = ___2_loop;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4;
+		L_4 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, (1.0f), L_3, (0.0f), (-1));
+		return L_4;
+	}
+}
+// Method Definition Index: 33237
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_PlayDelayed_mF3A77140016728A7AF373E95F8F25C15EF92535B (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_delay, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:341>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		float L_3 = ___2_delay;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4;
+		L_4 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, (1.0f), (bool)0, L_3, (-1));
+		return L_4;
+	}
+}
+// Method Definition Index: 33238
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_PlayDelayed_m7C5607623A97B5352EDAE95CA121473A3F1AD60F (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_delay, bool ___3_loop, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:355>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		bool L_3 = ___3_loop;
+		float L_4 = ___2_delay;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5;
+		L_5 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, (1.0f), L_3, L_4, (-1));
+		return L_5;
+	}
+}
+// Method Definition Index: 33239
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_PlayDelayed_mF65F31343B7A34A15C060B0C9F2AB1053665FA43 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_delay, int32_t ___3_reservedIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:369>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		float L_3 = ___2_delay;
+		int32_t L_4 = ___3_reservedIndex;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5;
+		L_5 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, (1.0f), (bool)0, L_3, L_4);
+		return L_5;
+	}
+}
+// Method Definition Index: 33240
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_Play_m7FA7B816E3A17C06DFAB441537E1F647342935AC (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_pitch, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:381>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		float L_3 = ___2_pitch;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4;
+		L_4 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, L_3, (bool)0, (0.0f), (-1));
+		return L_4;
+	}
+}
+// Method Definition Index: 33241
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_Play_m834C61E9FDF79BD4B22E4B400B07A484EAF59D44 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_pitch, bool ___3_loop, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:394>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		float L_3 = ___2_pitch;
+		bool L_4 = ___3_loop;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5;
+		L_5 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, L_3, L_4, (0.0f), (-1));
+		return L_5;
+	}
+}
+// Method Definition Index: 33242
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_Play_mCF187D6437596D1A4BF742B14540E665E7A447BB (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_pitch, float ___3_delay, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:407>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		float L_3 = ___2_pitch;
+		float L_4 = ___3_delay;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5;
+		L_5 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, L_3, (bool)0, L_4, (-1));
+		return L_5;
+	}
+}
+// Method Definition Index: 33243
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_Play_m0AF68D9549395E4BDCF236933949F02BE25D036E (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_pitch, float ___3_delay, int32_t ___4_reservedIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:421>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		float L_3 = ___2_pitch;
+		float L_4 = ___3_delay;
+		int32_t L_5 = ___4_reservedIndex;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_6;
+		L_6 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, L_3, (bool)0, L_4, L_5);
+		return L_6;
+	}
+}
+// Method Definition Index: 33244
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_Play_m16994E75C82EB1EECE2075179CCB855226CB85CA (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_pitch, bool ___3_loop, float ___4_delay, int32_t ___5_reservedIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:436>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		float L_3 = ___2_pitch;
+		bool L_4 = ___3_loop;
+		float L_5 = ___4_delay;
+		int32_t L_6 = ___5_reservedIndex;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_7;
+		L_7 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, L_3, L_4, L_5, L_6);
+		return L_7;
+	}
+}
+// Method Definition Index: 33245
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_Play_m4F35BA9C106B352541B18DBC074F68C8E6BDDF83 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_pitch, int32_t ___3_reservedIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:449>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_2 = ___1_clip;
+		float L_3 = ___2_pitch;
+		int32_t L_4 = ___3_reservedIndex;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5;
+		L_5 = VirtualFuncInvoker6< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, float, bool, float, int32_t >::Invoke(5, L_0, L_1, L_2, L_3, (bool)0, (0.0f), L_4);
+		return L_5;
+	}
+}
+// Method Definition Index: 33246
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_PlayInternal_mED483AFCA4064BF13CDB541FCE97802E6E7C7BA1 (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___1_clip, float ___2_pitch, bool ___3_loop, float ___4_delay, int32_t ___5_reservedIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Item_m4426EBA152DAD6428E55ABA19D999EBFADB148FF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* V_0 = NULL;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* V_1 = NULL;
+	AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* V_2 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:464>
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_0 = ___1_clip;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000b;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:465>
+		return (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*)NULL;
+	}
+
+IL_000b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:469>
+		V_1 = (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*)NULL;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:470>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = ___0_gameObject;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_0052;
+		}
+	}
+	{
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = ___0_gameObject;
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = GameObject_get_activeInHierarchy_m49250F4F168DCC5388D5BE4F6A5681386907B109(L_4, NULL);
+		if (!L_5)
+		{
+			goto IL_0052;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:471>
+		Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* L_6 = __this->___m_GameObjectAudioSourcesMap;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = ___0_gameObject;
+		NullCheck(L_6);
+		bool L_8;
+		L_8 = Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6(L_6, L_7, (&V_0), Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6_RuntimeMethod_var);
+		if (L_8)
+		{
+			goto IL_0047;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:472>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_9 = ___0_gameObject;
+		VirtualActionInvoker2< GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, float >::Invoke(4, __this, L_9, (1.0f));
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:473>
+		Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* L_10 = __this->___m_GameObjectAudioSourcesMap;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_11 = ___0_gameObject;
+		NullCheck(L_10);
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_12;
+		L_12 = Dictionary_2_get_Item_m4426EBA152DAD6428E55ABA19D999EBFADB148FF(L_10, L_11, Dictionary_2_get_Item_m4426EBA152DAD6428E55ABA19D999EBFADB148FF_RuntimeMethod_var);
+		V_0 = L_12;
+	}
+
+IL_0047:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:475>
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_13 = V_0;
+		int32_t L_14 = ___5_reservedIndex;
+		NullCheck(L_13);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_15;
+		L_15 = AudioSourcesIndex_GetAvailableAudioSource_m78DEE24E1C7B942F67DC2A92FBE8BD7A980E0E83(L_13, L_14, NULL);
+		V_1 = L_15;
+		goto IL_0086;
+	}
+
+IL_0052:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:478>
+		Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* L_16 = __this->___m_GameObjectAudioSourcesMap;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_17 = __this->___m_GameObject;
+		NullCheck(L_16);
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_18;
+		L_18 = Dictionary_2_get_Item_m4426EBA152DAD6428E55ABA19D999EBFADB148FF(L_16, L_17, Dictionary_2_get_Item_m4426EBA152DAD6428E55ABA19D999EBFADB148FF_RuntimeMethod_var);
+		V_2 = L_18;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:479>
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_19 = V_2;
+		int32_t L_20 = ___5_reservedIndex;
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_21 = V_2;
+		NullCheck(L_21);
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_22;
+		L_22 = AudioSourcesIndex_get_AudioSources_m043C618768AEB2F83072009E3D1A62B26F75D596_inline(L_21, NULL);
+		NullCheck(L_22);
+		int32_t L_23 = 0;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_24 = (L_22)->GetAt(static_cast<il2cpp_array_size_t>(L_23));
+		NullCheck(L_19);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_25;
+		L_25 = AudioSourcesIndex_GetAvailableAudioSource_m861A140ABF8DD66C072A47EC4FE676D35192209E(L_19, L_20, L_24, (bool)1, NULL);
+		V_1 = L_25;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:481>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_26 = V_1;
+		NullCheck(L_26);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_27;
+		L_27 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_26, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28;
+		L_28 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		NullCheck(L_27);
+		Transform_set_localPosition_mDE1C997F7D79C0885210B7732B4BA50EE7D73134(L_27, L_28, NULL);
+	}
+
+IL_0086:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:485>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_29 = V_1;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_30 = ___1_clip;
+		NullCheck(L_29);
+		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_29, L_30, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:486>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_31 = V_1;
+		float L_32 = ___2_pitch;
+		NullCheck(L_31);
+		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_31, L_32, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:487>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_33 = V_1;
+		bool L_34 = ___3_loop;
+		NullCheck(L_33);
+		AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56(L_33, L_34, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:488>
+		float L_35 = ___4_delay;
+		if ((!(((float)L_35) == ((float)(0.0f)))))
+		{
+			goto IL_00ad;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:489>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_36 = V_1;
+		NullCheck(L_36);
+		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_36, NULL);
+		goto IL_00b5;
+	}
+
+IL_00ad:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:491>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_37 = V_1;
+		float L_38 = ___4_delay;
+		NullCheck(L_37);
+		AudioSource_PlayDelayed_m6A4992F1A010DC12906C6002B22F19082967770E(L_37, L_38, NULL);
+	}
+
+IL_00b5:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:493>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_39 = V_1;
+		return L_39;
+	}
+}
+// Method Definition Index: 33247
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_PlayAtPosition_m42BA205BA8DD407816D1D7DFB858E8C962CA4080 (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:504>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_1 = ___0_clip;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_position;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_3;
+		L_3 = VirtualFuncInvoker4< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, float, float >::Invoke(6, L_0, L_1, L_2, (1.0f), (1.0f));
+		return L_3;
+	}
+}
+// Method Definition Index: 33248
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_PlayAtPosition_mE03ADB97326565347312E490B5432054DACA72C0 (AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, float ___2_volume, float ___3_pitch, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:517>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_1 = ___0_clip;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_position;
+		float L_3 = ___2_volume;
+		float L_4 = ___3_pitch;
+		NullCheck(L_0);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5;
+		L_5 = VirtualFuncInvoker4< AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20*, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, float, float >::Invoke(6, L_0, L_1, L_2, L_3, L_4);
+		return L_5;
+	}
+}
+// Method Definition Index: 33249
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioManager_PlayAtPositionInternal_mBEECCA420E03160E1918105C53EF09BB152709A3 (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* ___0_clip, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_position, float ___2_volume, float ___3_pitch, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Item_m4426EBA152DAD6428E55ABA19D999EBFADB148FF_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* V_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:530>
+		Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* L_0 = __this->___m_GameObjectAudioSourcesMap;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___m_GameObject;
+		NullCheck(L_0);
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_2;
+		L_2 = Dictionary_2_get_Item_m4426EBA152DAD6428E55ABA19D999EBFADB148FF(L_0, L_1, Dictionary_2_get_Item_m4426EBA152DAD6428E55ABA19D999EBFADB148FF_RuntimeMethod_var);
+		V_0 = L_2;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:531>
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_3 = V_0;
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_4 = V_0;
+		NullCheck(L_4);
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_5;
+		L_5 = AudioSourcesIndex_get_AudioSources_m043C618768AEB2F83072009E3D1A62B26F75D596_inline(L_4, NULL);
+		NullCheck(L_5);
+		int32_t L_6 = 0;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_7 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		NullCheck(L_3);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_8;
+		L_8 = AudioSourcesIndex_GetAvailableAudioSource_m861A140ABF8DD66C072A47EC4FE676D35192209E(L_3, (-1), L_7, (bool)1, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:532>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = L_8;
+		NullCheck(L_9);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(L_9, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11 = ___1_position;
+		NullCheck(L_10);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_10, L_11, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:535>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_12 = L_9;
+		NullCheck(L_12);
+		AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56(L_12, (bool)0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:536>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_13 = L_12;
+		AudioClip_t5D272C4EB4F2D3ED49F1C346DEA373CF6D585F20* L_14 = ___0_clip;
+		NullCheck(L_13);
+		AudioSource_set_clip_mFF441895E274286C88D9C75ED5CA1B1B39528D70(L_13, L_14, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:537>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_15 = L_13;
+		float L_16 = ___2_volume;
+		NullCheck(L_15);
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_15, L_16, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:538>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_17 = L_15;
+		float L_18 = ___3_pitch;
+		NullCheck(L_17);
+		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_17, L_18, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:539>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_19 = L_17;
+		NullCheck(L_19);
+		AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001(L_19, (1.0f), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:540>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_20 = L_19;
+		NullCheck(L_20);
+		AudioSource_set_maxDistance_m4BF310D54761500A77A6C4841A0BBDBD09225813(L_20, (500.0f), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:541>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_21 = L_20;
+		NullCheck(L_21);
+		AudioSource_Play_m95DF07111C61D0E0F00257A00384D31531D590C3(L_21, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:543>
+		return L_21;
+	}
+}
+// Method Definition Index: 33250
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_Stop_mF71EEC119FFC1D5B6C2A03A51E004D40896853A4 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:552>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		NullCheck(L_0);
+		AudioManager_StopInternal_m24BAA623364EC5BEE870A7540B0BFAAD94A3BE15(L_0, L_1, (-1), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:553>
+		return;
+	}
+}
+// Method Definition Index: 33251
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_Stop_mED29110DE2C294509AECA7CC10F0A7883EFBD14C (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_reservedIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:562>
+		AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* L_0;
+		L_0 = AudioManager_get_Instance_mEBE6A27E312B11F28723A5E22940DA29AD9AB0C7(NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		int32_t L_2 = ___1_reservedIndex;
+		NullCheck(L_0);
+		AudioManager_StopInternal_m24BAA623364EC5BEE870A7540B0BFAAD94A3BE15(L_0, L_1, L_2, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:563>
+		return;
+	}
+}
+// Method Definition Index: 33252
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_StopInternal_m24BAA623364EC5BEE870A7540B0BFAAD94A3BE15 (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, int32_t ___1_reservedIndex, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* V_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:573>
+		Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* L_0 = __this->___m_GameObjectAudioSourcesMap;
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = ___0_gameObject;
+		NullCheck(L_0);
+		bool L_2;
+		L_2 = Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6(L_0, L_1, (&V_0), Dictionary_2_TryGetValue_mFBCF51DE90821521F745EEEC93C51CEA3C876FB6_RuntimeMethod_var);
+		if (L_2)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:574>
+		return;
+	}
+
+IL_0011:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:577>
+		AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* L_3 = V_0;
+		int32_t L_4 = ___1_reservedIndex;
+		NullCheck(L_3);
+		AudioSourcesIndex_Stop_m84E0C632427FFCBF7F970D3E182260B825A73FA5(L_3, L_4, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:578>
+		return;
+	}
+}
+// Method Definition Index: 33253
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_SceneUnloaded_m284F5478AB720C5A28D6D1504DF44CFF0F931663 (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, Scene_tA1DC762B79745EB5140F054C884855B922318356 ___0_scene, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_SceneUnloaded_m284F5478AB720C5A28D6D1504DF44CFF0F931663_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:586>
+		((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Initialized = (bool)0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:587>
+		((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Instance = (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Instance), (void*)(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C*)NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:588>
+		UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C* L_0 = (UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C*)il2cpp_codegen_object_new(UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_m3D196ADE59DE13B9FDC5D827B1A6D00CBEF1F6DF(L_0, __this, (intptr_t)((void*)AudioManager_SceneUnloaded_m284F5478AB720C5A28D6D1504DF44CFF0F931663_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		SceneManager_remove_sceneUnloaded_m2CACDB3F47DED2C92E6AA1912906F7E2C61424EB(L_0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:589>
+		return;
+	}
+}
+// Method Definition Index: 33254
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_OnDisable_m1115493EE2718B7BD3B617F62FA40477D9402291 (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_SceneUnloaded_m284F5478AB720C5A28D6D1504DF44CFF0F931663_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:596>
+		UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C* L_0 = (UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C*)il2cpp_codegen_object_new(UnityAction_1_t9AA21AF4EE824B324F3F3897F91A2D460437F62C_il2cpp_TypeInfo_var);
+		UnityAction_1__ctor_m3D196ADE59DE13B9FDC5D827B1A6D00CBEF1F6DF(L_0, __this, (intptr_t)((void*)AudioManager_SceneUnloaded_m284F5478AB720C5A28D6D1504DF44CFF0F931663_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		SceneManager_add_sceneUnloaded_mC3BAE77FFFA0DBA3F6EE3303CA78400A3932F029(L_0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:597>
+		return;
+	}
+}
+// Method Definition Index: 33255
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager_DomainReset_m616453EFA4CD157E34344D84E11C2A1B3A201BE0 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:606>
+		((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Initialized = (bool)0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:607>
+		((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Instance = (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&((AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_StaticFields*)il2cpp_codegen_static_fields_for(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C_il2cpp_TypeInfo_var))->___s_Instance), (void*)(AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C*)NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:608>
+		return;
+	}
+}
+// Method Definition Index: 33256
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioManager__ctor_m610BE545AA26F812B5CDF594770C8E11C8125076 (AudioManager_t6A6BA891499807F0E54BE290BF469C11D258B59C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m37AD8C0DB40ADE5403461C1980A2FF37A4E7072B_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:221>
+		Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F* L_0 = (Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F*)il2cpp_codegen_object_new(Dictionary_2_t04DCF45981BF2120F1449E0A5EF8100E70219C9F_il2cpp_TypeInfo_var);
+		Dictionary_2__ctor_m37AD8C0DB40ADE5403461C1980A2FF37A4E7072B(L_0, Dictionary_2__ctor_m37AD8C0DB40ADE5403461C1980A2FF37A4E7072B_RuntimeMethod_var);
+		__this->___m_GameObjectAudioSourcesMap = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GameObjectAudioSourcesMap), (void*)L_0);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 33257
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* AudioSourcesIndex_get_AudioSources_m043C618768AEB2F83072009E3D1A62B26F75D596 (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:44>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_0 = __this->___m_AudioSources;
+		return L_0;
+	}
+}
+// Method Definition Index: 33258
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourcesIndex_set_ReserveCount_mF83C46E109B43E7198AB059B4850EF44D72DDFD8 (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:45>
+		int32_t L_0 = ___0_value;
+		__this->___m_ReserveCount = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:45>
+		return;
+	}
+}
+// Method Definition Index: 33259
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourcesIndex__ctor_m458E12AB589A58C90C0A5CF4654F36F273D377CD (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_gameObject, bool ___1_audioManagerGameObject, float ___2_volume, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponents_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_mF9FEBC6AE2FAB050FE406C18E6E67399533EF143_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:53>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:55>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_gameObject;
+		__this->___m_GameObject = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GameObject), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:56>
+		bool L_1 = ___1_audioManagerGameObject;
+		__this->___m_AudioManagerGameObject = L_1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:57>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___m_GameObject;
+		NullCheck(L_2);
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_3;
+		L_3 = GameObject_GetComponents_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_mF9FEBC6AE2FAB050FE406C18E6E67399533EF143(L_2, GameObject_GetComponents_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_mF9FEBC6AE2FAB050FE406C18E6E67399533EF143_RuntimeMethod_var);
+		__this->___m_AudioSources = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_AudioSources), (void*)L_3);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:60>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_4 = __this->___m_AudioSources;
+		NullCheck(L_4);
+		if ((((RuntimeArray*)L_4)->max_length))
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:61>
+		float L_5 = ___2_volume;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_6;
+		L_6 = AudioSourcesIndex_AddAudioSource_m384A9244F605D46FA0D1B2EBDE8F9D8E5DE944A7(__this, L_5, NULL);
+		return;
+	}
+
+IL_0037:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:63>
+		V_0 = 0;
+		goto IL_004d;
+	}
+
+IL_003b:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:64>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_7 = __this->___m_AudioSources;
+		int32_t L_8 = V_0;
+		NullCheck(L_7);
+		int32_t L_9 = L_8;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		NullCheck(L_10);
+		AudioSource_set_playOnAwake_m7EACC6ECEF12D7BA86A4E5A53603F1C8F9E11949(L_10, (bool)0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:63>
+		int32_t L_11 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_11, 1));
+	}
+
+IL_004d:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:63>
+		int32_t L_12 = V_0;
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_13 = __this->___m_AudioSources;
+		NullCheck(L_13);
+		if ((((int32_t)L_12) < ((int32_t)((int32_t)(((RuntimeArray*)L_13)->max_length)))))
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:67>
+		return;
+	}
+}
+// Method Definition Index: 33260
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioSourcesIndex_GetAvailableAudioSource_m78DEE24E1C7B942F67DC2A92FBE8BD7A980E0E83 (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, int32_t ___0_reservedIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:76>
+		int32_t L_0 = ___0_reservedIndex;
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_1 = __this->___m_AudioSources;
+		int32_t L_2 = __this->___m_Index;
+		NullCheck(L_1);
+		int32_t L_3 = L_2;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5;
+		L_5 = AudioSourcesIndex_GetAvailableAudioSource_m861A140ABF8DD66C072A47EC4FE676D35192209E(__this, L_0, L_4, (bool)0, NULL);
+		return L_5;
+	}
+}
+// Method Definition Index: 33261
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioSourcesIndex_GetAvailableAudioSource_m861A140ABF8DD66C072A47EC4FE676D35192209E (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, int32_t ___0_reservedIndex, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___1_copyFromAudioSource, bool ___2_forceCopyProperties, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* V_0 = NULL;
+	int32_t V_1 = 0;
+	bool V_2 = false;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* G_B24_0 = NULL;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* G_B23_0 = NULL;
+	int32_t G_B25_0 = 0;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* G_B25_1 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:89>
+		V_0 = (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*)NULL;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:90>
+		int32_t L_0 = ___0_reservedIndex;
+		if ((((int32_t)L_0) == ((int32_t)(-1))))
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		goto IL_0014;
+	}
+
+IL_0008:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:92>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1;
+		L_1 = AudioSourcesIndex_AddAudioSource_m384A9244F605D46FA0D1B2EBDE8F9D8E5DE944A7(__this, (1.0f), NULL);
+	}
+
+IL_0014:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:91>
+		int32_t L_2 = ___0_reservedIndex;
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_3 = __this->___m_AudioSources;
+		NullCheck(L_3);
+		if ((((int32_t)L_2) >= ((int32_t)((int32_t)(((RuntimeArray*)L_3)->max_length)))))
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:94>
+		bool L_4 = ___2_forceCopyProperties;
+		if (!L_4)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:95>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_5 = ___1_copyFromAudioSource;
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_6 = __this->___m_AudioSources;
+		int32_t L_7 = ___0_reservedIndex;
+		NullCheck(L_6);
+		int32_t L_8 = L_7;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		AudioSourcesIndex_CopyAudioProperties_m1A7F6D05B501E52B283DD628B035AD562830FE1B(__this, L_5, L_9, NULL);
+	}
+
+IL_0031:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:97>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_10 = __this->___m_AudioSources;
+		int32_t L_11 = ___0_reservedIndex;
+		NullCheck(L_10);
+		int32_t L_12 = L_11;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_13 = (L_10)->GetAt(static_cast<il2cpp_array_size_t>(L_12));
+		return L_13;
+	}
+
+IL_003a:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:98>
+		int32_t L_14 = __this->___m_Index;
+		int32_t L_15 = __this->___m_ReserveCount;
+		if ((((int32_t)L_14) >= ((int32_t)L_15)))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:100>
+		int32_t L_16 = __this->___m_ReserveCount;
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_17 = __this->___m_AudioSources;
+		NullCheck(L_17);
+		__this->___m_Index = ((int32_t)(L_16%((int32_t)(((RuntimeArray*)L_17)->max_length))));
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:101>
+		int32_t L_18 = __this->___m_Index;
+		int32_t L_19 = __this->___m_ReserveCount;
+		if ((((int32_t)L_18) >= ((int32_t)L_19)))
+		{
+			goto IL_009f;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:103>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_20;
+		L_20 = AudioSourcesIndex_AddAudioSource_m384A9244F605D46FA0D1B2EBDE8F9D8E5DE944A7(__this, (1.0f), NULL);
+		V_0 = L_20;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:104>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_21 = ___1_copyFromAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_22 = V_0;
+		AudioSourcesIndex_CopyAudioProperties_m1A7F6D05B501E52B283DD628B035AD562830FE1B(__this, L_21, L_22, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:105>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_23 = __this->___m_AudioSources;
+		NullCheck(L_23);
+		__this->___m_Index = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_23)->max_length)), 1));
+		goto IL_009f;
+	}
+
+IL_0091:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:108>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_24 = __this->___m_AudioSources;
+		int32_t L_25 = __this->___m_Index;
+		NullCheck(L_24);
+		int32_t L_26 = L_25;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_27 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_26));
+		V_0 = L_27;
+	}
+
+IL_009f:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:111>
+		V_1 = 0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:112>
+		bool L_28 = ___2_forceCopyProperties;
+		V_2 = L_28;
+		goto IL_0131;
+	}
+
+IL_00a8:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:114>
+		int32_t L_29 = V_1;
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_30 = __this->___m_AudioSources;
+		NullCheck(L_30);
+		if ((((int32_t)L_29) >= ((int32_t)((int32_t)(((RuntimeArray*)L_30)->max_length)))))
+		{
+			goto IL_0123;
+		}
+	}
+	{
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_31 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_32;
+		L_32 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_31, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_32)
+		{
+			goto IL_0123;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:115>
+		int32_t L_33 = __this->___m_Index;
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_34 = __this->___m_AudioSources;
+		NullCheck(L_34);
+		__this->___m_Index = ((int32_t)(((int32_t)il2cpp_codegen_add(L_33, 1))%((int32_t)(((RuntimeArray*)L_34)->max_length))));
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:118>
+		int32_t L_35 = __this->___m_Index;
+		int32_t L_36 = __this->___m_ReserveCount;
+		if ((((int32_t)L_35) >= ((int32_t)L_36)))
+		{
+			goto IL_010f;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:119>
+		int32_t L_37 = __this->___m_ReserveCount;
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_38 = __this->___m_AudioSources;
+		NullCheck(L_38);
+		__this->___m_Index = ((int32_t)(L_37%((int32_t)(((RuntimeArray*)L_38)->max_length))));
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:122>
+		int32_t L_39 = __this->___m_Index;
+		int32_t L_40 = __this->___m_ReserveCount;
+		if ((((int32_t)L_39) >= ((int32_t)L_40)))
+		{
+			goto IL_010f;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:123>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_41 = __this->___m_AudioSources;
+		NullCheck(L_41);
+		V_1 = ((int32_t)(((RuntimeArray*)L_41)->max_length));
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:124>
+		goto IL_0131;
+	}
+
+IL_010f:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:127>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_42 = __this->___m_AudioSources;
+		int32_t L_43 = __this->___m_Index;
+		NullCheck(L_42);
+		int32_t L_44 = L_43;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_45 = (L_42)->GetAt(static_cast<il2cpp_array_size_t>(L_44));
+		V_0 = L_45;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:128>
+		int32_t L_46 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_46, 1));
+		goto IL_0131;
+	}
+
+IL_0123:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:130>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_47;
+		L_47 = AudioSourcesIndex_AddAudioSource_m384A9244F605D46FA0D1B2EBDE8F9D8E5DE944A7(__this, (1.0f), NULL);
+		V_0 = L_47;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:131>
+		V_2 = (bool)1;
+	}
+
+IL_0131:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:113>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_48 = V_0;
+		NullCheck(L_48);
+		bool L_49;
+		L_49 = AudioSource_get_isPlaying_mC203303F2F7146B2C056CB47B9391463FDF408FC(L_48, NULL);
+		if (L_49)
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:134>
+		bool L_50 = V_2;
+		if (!L_50)
+		{
+			goto IL_0147;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:135>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_51 = ___1_copyFromAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_52 = V_0;
+		AudioSourcesIndex_CopyAudioProperties_m1A7F6D05B501E52B283DD628B035AD562830FE1B(__this, L_51, L_52, NULL);
+	}
+
+IL_0147:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:137>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_53 = V_0;
+		bool L_54 = __this->___m_AudioManagerGameObject;
+		if (L_54)
+		{
+			G_B24_0 = L_53;
+			goto IL_0153;
+		}
+		G_B23_0 = L_53;
+	}
+	{
+		G_B25_0 = 1;
+		G_B25_1 = G_B23_0;
+		goto IL_0154;
+	}
+
+IL_0153:
+	{
+		G_B25_0 = 0;
+		G_B25_1 = G_B24_0;
+	}
+
+IL_0154:
+	{
+		NullCheck(G_B25_1);
+		AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001(G_B25_1, ((float)G_B25_0), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:138>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_55 = V_0;
+		return L_55;
+	}
+}
+// Method Definition Index: 33262
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* AudioSourcesIndex_AddAudioSource_m384A9244F605D46FA0D1B2EBDE8F9D8E5DE944A7 (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, float ___0_volume, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Resize_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_mABB72A6B6D14F70A8F66990EC3BBBEE8345E7A9C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD1173E3EEFFAC6D8EAC8C4682BB586955B246C3D);
+		s_Il2CppMethodInitialized = true;
+	}
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* V_1 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:149>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_GameObject;
+		V_0 = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:151>
+		bool L_1 = __this->___m_AudioManagerGameObject;
+		if (!L_1)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:152>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)il2cpp_codegen_object_new(GameObject_t76FEDD663AB33C991A9C9A23129337651094216F_il2cpp_TypeInfo_var);
+		GameObject__ctor_m37D512B05D292F954792225E6C6EEE95293A9B88(L_2, _stringLiteralD1173E3EEFFAC6D8EAC8C4682BB586955B246C3D, NULL);
+		V_0 = L_2;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:153>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = V_0;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_3, NULL);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___m_GameObject;
+		NullCheck(L_5);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_5, NULL);
+		NullCheck(L_4);
+		Transform_set_parent_m9BD5E563B539DD5BEC342736B03F97B38A243234(L_4, L_6, NULL);
+	}
+
+IL_0030:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:155>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7 = V_0;
+		NullCheck(L_7);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_8;
+		L_8 = GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14(L_7, GameObject_AddComponent_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_m0E8EFDB9B3D8DF1ADE10C56D3168A9C1BA19BF14_RuntimeMethod_var);
+		V_1 = L_8;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:156>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = V_1;
+		NullCheck(L_9);
+		AudioSource_set_playOnAwake_m7EACC6ECEF12D7BA86A4E5A53603F1C8F9E11949(L_9, (bool)0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:157>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_10 = V_1;
+		float L_11 = ___0_volume;
+		NullCheck(L_10);
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_10, L_11, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:158>
+		bool L_12 = __this->___m_AudioManagerGameObject;
+		if (L_12)
+		{
+			goto IL_0063;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:159>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_13 = V_1;
+		NullCheck(L_13);
+		AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001(L_13, (1.0f), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:160>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_14 = V_1;
+		NullCheck(L_14);
+		AudioSource_set_maxDistance_m4BF310D54761500A77A6C4841A0BBDBD09225813(L_14, (20.0f), NULL);
+	}
+
+IL_0063:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:163>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_15 = V_1;
+		NullCheck(L_15);
+		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_15, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:166>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2** L_16 = (AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2**)(&__this->___m_AudioSources);
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_17 = __this->___m_AudioSources;
+		NullCheck(L_17);
+		Array_Resize_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_mABB72A6B6D14F70A8F66990EC3BBBEE8345E7A9C(L_16, ((int32_t)il2cpp_codegen_add(((int32_t)(((RuntimeArray*)L_17)->max_length)), 1)), Array_Resize_TisAudioSource_t871AC2272F896738252F04EE949AEF5B241D3299_mABB72A6B6D14F70A8F66990EC3BBBEE8345E7A9C_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:167>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_18 = __this->___m_AudioSources;
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_19 = __this->___m_AudioSources;
+		NullCheck(L_19);
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_20 = V_1;
+		NullCheck(L_18);
+		(L_18)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_19)->max_length)), 1))), (AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299*)L_20);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:170>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_21 = V_1;
+		return L_21;
+	}
+}
+// Method Definition Index: 33263
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourcesIndex_CopyAudioProperties_m1A7F6D05B501E52B283DD628B035AD562830FE1B (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___0_originalAudioSource, AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___1_newAudioSource, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:180>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_0 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_1 = ___0_originalAudioSource;
+		NullCheck(L_1);
+		bool L_2;
+		L_2 = AudioSource_get_bypassEffects_m0172FACE00674F743A70870EB138B3223D42A35E(L_1, NULL);
+		NullCheck(L_0);
+		AudioSource_set_bypassEffects_m56E81C34448803D4B63105071D96AC644CFFEA9A(L_0, L_2, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:181>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_3 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4 = ___0_originalAudioSource;
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = AudioSource_get_bypassListenerEffects_m47CE7EC60DB5D13E4D818CFA6D5E1B9D6134EF02(L_4, NULL);
+		NullCheck(L_3);
+		AudioSource_set_bypassListenerEffects_m321403F18B6174D2E91D080DBF5090C29BC11899(L_3, L_5, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:182>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_6 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_7 = ___0_originalAudioSource;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = AudioSource_get_bypassReverbZones_mA640A5F9FF8E52777CF13950D966839729D1B3DF(L_7, NULL);
+		NullCheck(L_6);
+		AudioSource_set_bypassReverbZones_m900FD2BA30F36243B5A5B872B0D019CBAB6AC410(L_6, L_8, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:183>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_9 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_10 = ___0_originalAudioSource;
+		NullCheck(L_10);
+		float L_11;
+		L_11 = AudioSource_get_dopplerLevel_m7BF6F31D1E8927E059BC87933AD9B81D63AF97BE(L_10, NULL);
+		NullCheck(L_9);
+		AudioSource_set_dopplerLevel_mB9AC5164E5AF16ACECA3B8E29F5C8573C37E40D6(L_9, L_11, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:184>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_12 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_13 = ___0_originalAudioSource;
+		NullCheck(L_13);
+		bool L_14;
+		L_14 = AudioSource_get_ignoreListenerPause_m544337985D4025632846D4AB4EC1ADD0CF0B4B01(L_13, NULL);
+		NullCheck(L_12);
+		AudioSource_set_ignoreListenerPause_m1BC14FA0984DEDF62E1CDBAB323950100A0BF2B4(L_12, L_14, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:185>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_15 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_16 = ___0_originalAudioSource;
+		NullCheck(L_16);
+		bool L_17;
+		L_17 = AudioSource_get_ignoreListenerVolume_mC58B59373161017F770D42A36C536511805AE87C(L_16, NULL);
+		NullCheck(L_15);
+		AudioSource_set_ignoreListenerVolume_mAB973FFB2B666C4C6DE3BF34C930C28CC315731D(L_15, L_17, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:186>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_18 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_19 = ___0_originalAudioSource;
+		NullCheck(L_19);
+		bool L_20;
+		L_20 = AudioSource_get_loop_m2D83BF58E1BD1BEE4CC80413C12E761D3310FC2C(L_19, NULL);
+		NullCheck(L_18);
+		AudioSource_set_loop_m834A590939D8456008C0F897FD80B0ECFFB7FE56(L_18, L_20, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:187>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_21 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_22 = ___0_originalAudioSource;
+		NullCheck(L_22);
+		float L_23;
+		L_23 = AudioSource_get_maxDistance_m8C31CB391B999C8D344EFF0AFB8E20488F7A5F7E(L_22, NULL);
+		NullCheck(L_21);
+		AudioSource_set_maxDistance_m4BF310D54761500A77A6C4841A0BBDBD09225813(L_21, L_23, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:188>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_24 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_25 = ___0_originalAudioSource;
+		NullCheck(L_25);
+		float L_26;
+		L_26 = AudioSource_get_minDistance_m459BE399BBBEA04CBBCF50CFB15A09CB3D7431F0(L_25, NULL);
+		NullCheck(L_24);
+		AudioSource_set_minDistance_m6CBE3A60C03C0F179192FBDD62095B2E9D717690(L_24, L_26, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:189>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_27 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_28 = ___0_originalAudioSource;
+		NullCheck(L_28);
+		bool L_29;
+		L_29 = AudioSource_get_mute_mE23745FC15F1105556CB7590CA651628FC562DBD(L_28, NULL);
+		NullCheck(L_27);
+		AudioSource_set_mute_m6407E0AEE7F088AC69BD8C1D270C2B2049769B09(L_27, L_29, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:190>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_30 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_31 = ___0_originalAudioSource;
+		NullCheck(L_31);
+		AudioMixerGroup_tD29AC8336F7425DF007944F8195CEABF34FC3311* L_32;
+		L_32 = AudioSource_get_outputAudioMixerGroup_mE141F3A6337D84F9BD43196A28CC85D092695CAB(L_31, NULL);
+		NullCheck(L_30);
+		AudioSource_set_outputAudioMixerGroup_m10D0A0EAE270424CD2F3BB960CFAA158D9FC24CF(L_30, L_32, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:191>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_33 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_34 = ___0_originalAudioSource;
+		NullCheck(L_34);
+		float L_35;
+		L_35 = AudioSource_get_panStereo_mEB4CE5FF235A46C8B7CE62529A9DDA75A15C2505(L_34, NULL);
+		NullCheck(L_33);
+		AudioSource_set_panStereo_mE3BA673B5F93F731114E8901355A63F07C8A54DF(L_33, L_35, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:192>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_36 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_37 = ___0_originalAudioSource;
+		NullCheck(L_37);
+		bool L_38;
+		L_38 = AudioSource_get_playOnAwake_mB07DE7C6BE0F5E6229FA160DA65BE8B8978BF9D1(L_37, NULL);
+		NullCheck(L_36);
+		AudioSource_set_playOnAwake_m7EACC6ECEF12D7BA86A4E5A53603F1C8F9E11949(L_36, L_38, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:193>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_39 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_40 = ___0_originalAudioSource;
+		NullCheck(L_40);
+		float L_41;
+		L_41 = AudioSource_get_pitch_mB1B0B8A52400B5C798BF1E644FE1C2FFA20A9863(L_40, NULL);
+		NullCheck(L_39);
+		AudioSource_set_pitch_mD14631FC99BF38AAFB356D9C45546BC16CF9E811(L_39, L_41, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:194>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_42 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_43 = ___0_originalAudioSource;
+		NullCheck(L_43);
+		int32_t L_44;
+		L_44 = AudioSource_get_priority_mD4B6D16F6BCB1D5ACA3F2CC096EDA8861DA66881(L_43, NULL);
+		NullCheck(L_42);
+		AudioSource_set_priority_mD1AB7ED858D8A1233642F5DBA81AEFBE35DD4B40(L_42, L_44, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:195>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_45 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_46 = ___0_originalAudioSource;
+		NullCheck(L_46);
+		float L_47;
+		L_47 = AudioSource_get_reverbZoneMix_mA1BE21696195BADD380311B236AA46314911B859(L_46, NULL);
+		NullCheck(L_45);
+		AudioSource_set_reverbZoneMix_m0AD755F3841952B06F87767F97CA93E2C9545D1E(L_45, L_47, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:196>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_48 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_49 = ___0_originalAudioSource;
+		NullCheck(L_49);
+		int32_t L_50;
+		L_50 = AudioSource_get_rolloffMode_m1D5F4CCF83174583ACF0C365051E58978ED02CFD(L_49, NULL);
+		NullCheck(L_48);
+		AudioSource_set_rolloffMode_m441D9552D8648D6040E66EE2C2650A79DC5E6FB4(L_48, L_50, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:197>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_51 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_52 = ___0_originalAudioSource;
+		NullCheck(L_52);
+		float L_53;
+		L_53 = AudioSource_get_spatialBlend_m06E7948B2813AA3EAE031BD4D1DE61A29416B1CE(L_52, NULL);
+		NullCheck(L_51);
+		AudioSource_set_spatialBlend_mCEE7A3E87A8C146E048B2CA3413FDC7BDB7BE001(L_51, L_53, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:198>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_54 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_55 = ___0_originalAudioSource;
+		NullCheck(L_55);
+		bool L_56;
+		L_56 = AudioSource_get_spatialize_m5CA89537077D4BB8DBAABFD8EB36D0B89BA8DACB(L_55, NULL);
+		NullCheck(L_54);
+		AudioSource_set_spatialize_mDFA357EDCB0C59EF11F53C845F7ACBF6BF7F7B3C(L_54, L_56, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:199>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_57 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_58 = ___0_originalAudioSource;
+		NullCheck(L_58);
+		bool L_59;
+		L_59 = AudioSource_get_spatializePostEffects_m02D6863671C49B81DFACDA623C74188B1FD950A4(L_58, NULL);
+		NullCheck(L_57);
+		AudioSource_set_spatializePostEffects_m7CC219B7790E27667D49F4A36C8F62FFF399DA54(L_57, L_59, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:200>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_60 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_61 = ___0_originalAudioSource;
+		NullCheck(L_61);
+		float L_62;
+		L_62 = AudioSource_get_spread_mC21DF6C651AD67BEB5D721F0EA0B2F3B080F4C77(L_61, NULL);
+		NullCheck(L_60);
+		AudioSource_set_spread_mDFBC1BF11837C26EF9763A8DEEFC56AF95F6E83F(L_60, L_62, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:201>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_63 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_64 = ___0_originalAudioSource;
+		NullCheck(L_64);
+		int32_t L_65;
+		L_65 = AudioSource_get_velocityUpdateMode_mEFF48403F8A591A14927408F806E0603391E153B(L_64, NULL);
+		NullCheck(L_63);
+		AudioSource_set_velocityUpdateMode_m379F5704F12211BFB9AF3E3DE6647A6B057C7426(L_63, L_65, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:202>
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_66 = ___1_newAudioSource;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_67 = ___0_originalAudioSource;
+		NullCheck(L_67);
+		float L_68;
+		L_68 = AudioSource_get_volume_m9CCF33BC636562EA282FDE07463B547D70134EE3(L_67, NULL);
+		NullCheck(L_66);
+		AudioSource_set_volume_mD902BBDBBDE0E3C148609BF3C05096148E90F2C0(L_66, L_68, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:203>
+		return;
+	}
+}
+// Method Definition Index: 33264
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AudioSourcesIndex_Stop_m84E0C632427FFCBF7F970D3E182260B825A73FA5 (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, int32_t ___0_reservedIndex, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:211>
+		int32_t L_0 = ___0_reservedIndex;
+		if ((!(((uint32_t)L_0) == ((uint32_t)(-1)))))
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:212>
+		V_0 = 0;
+		goto IL_0019;
+	}
+
+IL_0008:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:213>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_1 = __this->___m_AudioSources;
+		int32_t L_2 = V_0;
+		NullCheck(L_1);
+		int32_t L_3 = L_2;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		NullCheck(L_4);
+		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_4, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:212>
+		int32_t L_5 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_5, 1));
+	}
+
+IL_0019:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:212>
+		int32_t L_6 = V_0;
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_7 = __this->___m_AudioSources;
+		NullCheck(L_7);
+		if ((((int32_t)L_6) < ((int32_t)((int32_t)(((RuntimeArray*)L_7)->max_length)))))
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		return;
+	}
+
+IL_0025:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:216>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_8 = __this->___m_AudioSources;
+		int32_t L_9 = ___0_reservedIndex;
+		NullCheck(L_8);
+		int32_t L_10 = L_9;
+		AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		NullCheck(L_11);
+		AudioSource_Stop_m318F17F17A147C77FF6E0A5A7A6BE057DB90F537(L_11, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:218>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 33080
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CameraController_get_KinematicObjectIndex_mFAF3D0AD36C07DC0EA8AAB69CAE41651B9B26998_inline (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraController.cs:93>
+		int32_t L_0 = __this->___m_KinematicObjectIndex;
+		return L_0;
+	}
+}
+// Method Definition Index: 44054
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___zeroVector;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 33082
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool CameraController_get_ZoomInput_mF3416F886D43DD9DB612EF087FCDF5B629D9FCF7_inline (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraController.cs:94>
+		bool L_0 = __this->___m_ZoomInput;
+		return L_0;
+	}
+}
+// Method Definition Index: 33068
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool CameraController_get_CanChangePerspectives_m7B307D3E1D4D86DE80DDB54F3988B20084413AA9_inline (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraController.cs:69>
+		bool L_0 = __this->___m_CanChangePerspectives;
+		return L_0;
+	}
+}
+// Method Definition Index: 30402
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ActiveInputEvent_get_EventName_mFB07AAC9AC1D4935F9F4B3BB92D26361FA13C9D6_inline (ActiveInputEvent_t1A3FA1279C52360CD553EB517B1A9865FA488AA6* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Input/ActiveInputEvent.cs:30>
+		String_t* L_0 = __this->___m_EventName;
+		return L_0;
+	}
+}
+// Method Definition Index: 43935
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ((Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields*)il2cpp_codegen_static_fields_for(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var))->___identityQuaternion;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 43999
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Lerp_m47EF2FFB7647BD0A1FDC26DC03E28B19812139B5_inline (float ___0_a, float ___1_b, float ___2_t, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = ___0_a;
+		float L_1 = ___1_b;
+		float L_2 = ___0_a;
+		float L_3 = ___2_t;
+		float L_4;
+		L_4 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_3, NULL);
+		V_0 = ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_2)), L_4))));
+		goto IL_0010;
+	}
+
+IL_0010:
+	{
+		float L_5 = V_0;
+		return L_5;
+	}
+}
+// Method Definition Index: 33064
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* CameraController_get_Anchor_mC040F49D38DEEFC37B5A51A981B6F748D3A4FC33_inline (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraController.cs:67>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___m_Anchor;
+		return L_0;
+	}
+}
+// Method Definition Index: 44002
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_SmoothStep_mEFDC738EB0AA162D71013BDBBDD157B080A8E524_inline (float ___0_from, float ___1_to, float ___2_t, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0 = ___2_t;
+		float L_1;
+		L_1 = Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline(L_0, NULL);
+		___2_t = L_1;
+		float L_2 = ___2_t;
+		float L_3 = ___2_t;
+		float L_4 = ___2_t;
+		float L_5 = ___2_t;
+		float L_6 = ___2_t;
+		___2_t = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((-2.0f), L_2)), L_3)), L_4)), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((3.0f), L_5)), L_6))));
+		float L_7 = ___1_to;
+		float L_8 = ___2_t;
+		float L_9 = ___0_from;
+		float L_10 = ___2_t;
+		V_0 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_7, L_8)), ((float)il2cpp_codegen_multiply(L_9, ((float)il2cpp_codegen_subtract((1.0f), L_10))))));
+		goto IL_0030;
+	}
+
+IL_0030:
+	{
+		float L_11 = V_0;
+		return L_11;
+	}
+}
+// Method Definition Index: 43877
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		return;
+	}
+}
+// Method Definition Index: 33066
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 CameraController_get_AnchorOffset_mDFBBC3372FF48E4B4CB8A70BBAF5D07E40B00507_inline (CameraController_t81BE1A67FE2AB805A2B7CDA85C65B951816C9040* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Camera/CameraController.cs:68>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_AnchorOffset;
+		return L_0;
+	}
+}
+// Method Definition Index: 43915
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m7F3B0FA9256CE368D7636558EFEFC4AB0E1A0F41_inline (float ___0_d, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_a, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___1_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___0_d;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___1_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___0_d;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___0_d;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		memset((&L_9), 0, sizeof(L_9));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_9), ((float)il2cpp_codegen_multiply(L_1, L_2)), ((float)il2cpp_codegen_multiply(L_4, L_5)), ((float)il2cpp_codegen_multiply(L_7, L_8)), NULL);
+		V_0 = L_9;
+		goto IL_0021;
+	}
+
+IL_0021:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
+		return L_10;
+	}
+}
+// Method Definition Index: 43911
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		memset((&L_12), 0, sizeof(L_12));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_12), ((float)il2cpp_codegen_add(L_1, L_3)), ((float)il2cpp_codegen_add(L_5, L_7)), ((float)il2cpp_codegen_add(L_9, L_11)), NULL);
+		V_0 = L_12;
+		goto IL_0030;
+	}
+
+IL_0030:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_0;
+		return L_13;
+	}
+}
+// Method Definition Index: 33258
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AudioSourcesIndex_set_ReserveCount_mF83C46E109B43E7198AB059B4850EF44D72DDFD8_inline (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:45>
+		int32_t L_0 = ___0_value;
+		__this->___m_ReserveCount = L_0;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:45>
+		return;
+	}
+}
+// Method Definition Index: 33257
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* AudioSourcesIndex_get_AudioSources_m043C618768AEB2F83072009E3D1A62B26F75D596_inline (AudioSourcesIndex_tF03084FA4935926CB37257DB998A83C69C89CE58* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/Opsive/UltimateCharacterController/Scripts/Audio/AudioManager.cs:44>
+		AudioSourceU5BU5D_tBBF6E920E0DC80D53D4BB2A8D4C80D244EF170B2* L_0 = __this->___m_AudioSources;
+		return L_0;
+	}
+}
+// Method Definition Index: 43902
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
+		V_0 = L_0;
+		goto IL_0009;
+	}
+
+IL_0009:
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = V_0;
+		return L_1;
+	}
+}
+// Method Definition Index: 9338
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____size;
+		return L_0;
+	}
+}
+// Method Definition Index: 9349
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___0_item, const RuntimeMethod* method) 
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->____version;
+		__this->____version = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = __this->____items;
+		V_0 = L_1;
+		int32_t L_2 = __this->____size;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = V_0;
+		int32_t L_7 = V_1;
+		RuntimeObject* L_8 = ___0_item;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (RuntimeObject*)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		RuntimeObject* L_9 = ___0_item;
+		List_1_AddWithResize_m79A9BF770BEF9C06BE40D5401E55E375F2726CC4(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 14));
+		return;
+	}
+}
+// Method Definition Index: 43998
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
+{
+	bool V_0 = false;
+	float V_1 = 0.0f;
+	bool V_2 = false;
+	{
+		float L_0 = ___0_value;
+		V_0 = (bool)((((float)L_0) < ((float)(0.0f)))? 1 : 0);
+		bool L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		V_1 = (0.0f);
+		goto IL_002d;
+	}
+
+IL_0015:
+	{
+		float L_2 = ___0_value;
+		V_2 = (bool)((((float)L_2) > ((float)(1.0f)))? 1 : 0);
+		bool L_3 = V_2;
+		if (!L_3)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		V_1 = (1.0f);
+		goto IL_002d;
+	}
+
+IL_0029:
+	{
+		float L_4 = ___0_value;
+		V_1 = L_4;
+		goto IL_002d;
+	}
+
+IL_002d:
+	{
+		float L_5 = V_1;
+		return L_5;
+	}
+}

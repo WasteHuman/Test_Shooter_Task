@@ -1,5 +1,21 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4562244843222643294
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e74c32144565264eb86dc7514aca7f7, type: 3}
+  m_Name: SimpleSword
+  m_EditorClassIdentifier: Opsive.UltimateCharacterController::Opsive.UltimateCharacterController.Inventory.ItemType
+  m_ID: 1
+  m_CategoryIDs: d083e96d
+  m_Description: 
+  m_Capacity: 1
 --- !u!114 &-1686429358267919123
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13,7 +29,7 @@ MonoBehaviour:
   m_Name: Simple Gun
   m_EditorClassIdentifier: Opsive.UltimateCharacterController::Opsive.UltimateCharacterController.Inventory.ItemType
   m_ID: 0
-  m_CategoryIDs: 405cdb31d083e96d
+  m_CategoryIDs: d083e96d
   m_Description: 
   m_Capacity: 1
 --- !u!114 &-1585390975357718822
@@ -42,20 +58,7 @@ MonoBehaviour:
   m_Name: MyCollection
   m_EditorClassIdentifier: Opsive.UltimateCharacterController::Opsive.UltimateCharacterController.Inventory.ItemCollection
   m_Categories:
-  - {fileID: 7529138769310491168}
   - {fileID: -1585390975357718822}
   m_ItemTypes:
   - {fileID: -1686429358267919123}
---- !u!114 &7529138769310491168
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3ee2c1a75ff367a42ba5f16bd97e5519, type: 3}
-  m_Name: Items
-  m_EditorClassIdentifier: Opsive.UltimateCharacterController::Opsive.UltimateCharacterController.Inventory.Category
-  m_ID: 836459584
+  - {fileID: -4562244843222643294}

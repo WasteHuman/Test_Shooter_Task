@@ -79,6 +79,7 @@ namespace Opsive.UltimateCharacterController.Input.VirtualControls
                 activateGameObject = unityInput.RegisterVirtualControlsManager(this);
             }
 
+            Debug.Log($"Active game object: {activateGameObject}");
             m_GameObject.SetActive(activateGameObject);
         }
 

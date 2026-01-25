@@ -9,17 +9,8 @@ namespace Scripts.Player
         public void BindViewModel(CharacterViewModel viewModel)
         {
             _viewModel = viewModel;
-            _viewModel.OnItemEquipped += HandleEquippedItem;
         }
 
-        public void Begin()
-        {
-            _viewModel.EquipsItem();
-        }
-
-        private void HandleEquippedItem()
-        {
-            Debug.Log("Item Equipped");
-        }
+        private void Update() => _viewModel?.Diagnostics();
     }
 }

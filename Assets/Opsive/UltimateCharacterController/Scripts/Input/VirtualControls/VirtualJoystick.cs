@@ -55,6 +55,7 @@ namespace Opsive.UltimateCharacterController.Input.VirtualControls
 
             // Update the joystick position.
             m_Joystick.anchoredPosition = m_JoystickStartPosition + m_DeltaPosition;
+            Debug.Log("Joystick has dragged");
         }
 
         /// <summary>

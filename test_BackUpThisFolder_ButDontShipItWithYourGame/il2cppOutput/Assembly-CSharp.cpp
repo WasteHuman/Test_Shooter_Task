@@ -1,0 +1,1865 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+
+struct Dictionary_2_t11F72CCE6D530F6555B6C627635C6C24B781F4C4;
+struct Dictionary_2_t997D8F6B41E3172229481F8F11DF01C79B94FEEF;
+struct Dictionary_2_tF13FB1D6509EC2115B2882236CE287998F57DA47;
+struct Dictionary_2_t46262226BD05F4029478B2BB9E4D432CC7229F63;
+struct Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588;
+struct List_1_t114B8E8461096CF083CC4B739865F7C0103017B8;
+struct List_1_t961FF7F44835BF2F2D5C04470AD67FBF2FF4030F;
+struct Dictionary_2U5BU5D_t2FF849CD1E7A18107B8EF4436B810CEFF1837B54;
+struct AbilityU5BU5D_tCE2A8EDF376D8D061B7D1168628EAA221C318ACB;
+struct BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct ChildAnimatorMonitorU5BU5D_t751946A5D0972DBF2055AF6510473573DFB4C82F;
+struct ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct EffectU5BU5D_tE3A3D93A2206E6D0A9BF90893ECB24BF5CA461FD;
+struct GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct ItemU5BU5D_t42C4623287253EC0C0FBC70CBDA16D3CC39DF418;
+struct ItemAbilityU5BU5D_tB267F3D884F1B7023E09B4965633D6439D116700;
+struct ItemActionU5BU5D_t1B84115BA3C5E81A381B57AD06FBAA04A64D2B0E;
+struct ItemDefinitionAmountU5BU5D_tE559DD7D9DE5855602205A09EB2C621CC9118C03;
+struct ItemDefinitionBaseU5BU5D_t629509713264728D2C135E319DF38ACD33A5ECB3;
+struct MovementTypeU5BU5D_t5BEA382E9FC4A55BFD762024C22C2EB4F4FA7589;
+struct RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8;
+struct ScheduledEventBaseU5BU5D_t58F891672597B39C4DC7AD4314A3F716E89A98BE;
+struct SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88;
+struct StateU5BU5D_tEE270E79D5D3A85D68F89BC1E5C73DF7F057627C;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct EquipUnequipActionU5BU5D_t6DC81DA2B195BE5E4A6CCADC3FDE766E1FFF6A38;
+struct AbilityStarter_tD9D17790E840AF04544E86FB9D67E951E6BCA319;
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+struct AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354;
+struct AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7;
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883;
+struct AnimatorAudioStateSet_t3F0A1CFD801E3278BF5DCBCB646A24E237AC3FBC;
+struct AnimatorMonitor_t6C7FC53121D35C74F7B60094AF46CE1B0F396831;
+struct AnimatorMotion_tD41CAC3B902ACE8FC6E6B03D22B0FD2861330551;
+struct Attribute_tBB26AE9A1B50A0DDC232CC696F97F1CC4A7A59A2;
+struct AttributeManager_tC6191069BD08AF08F57130E3957C6A546077537E;
+struct AttributeModifier_tB40D8E8DA9976479ADC9C561B1841220F35A5B63;
+struct AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01;
+struct AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE;
+struct CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B;
+struct CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB;
+struct CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024;
+struct ChildAnimatorMonitor_tB3E755BF8DB029DB405DF855DD115B32712AA5A6;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct Delegate_t;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct Effect_tCA6950BEBD3A19356A66CF9105323712C0E1F574;
+struct EntryPoint_t63FDCBCD581B28FF64B2958AF4809A844A52143C;
+struct EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct IItemIdentifier_tFA00D967C0148E81926CFE17DEF84D948098BED2;
+struct ILookSource_tF35560C2C13B694908DE431A4B72B2E64F96EF37;
+struct IShootableWeaponPerspectiveProperties_t3768D85517A6A14E68C472AAA0EE50519C9A248C;
+struct Inventory_tD05CE35CC9D8962E1DA6D31137DF6417140A210E;
+struct InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66;
+struct Item_t9882A9E06B3107905063DD86AC6F7022263C6207;
+struct ItemDefinitionBase_t914F7B1E79D9D130036C63989414B9489202E65C;
+struct ItemEquipVerifier_tC629DC9F5C56BF7E182C5BB8311FF65FB99E7566;
+struct ItemPerspectiveProperties_tD54A3086AD1012F7187081B35A2EC46536D07F45;
+struct ItemSetManagerBase_t4B1088A3FA264D82CF2D40540AD2D79CE0EB9A5E;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct MoveTowards_t9233D7CF3BB2D06C516F5EA17215A74A747F6201;
+struct MovementType_tABAABE3DAC156A1C8726B45BBC5EC650036529BF;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct PerspectiveItem_tDADFECBBDDC36C901D1A9D02A31B589E6D0059FB;
+struct Rigidbody_t268697F5A994213ED97393309870968BC1C7393C;
+struct ScheduledEventBase_t5ED9226D3080AC03239C8882BFE94A879D2FFDF5;
+struct Serialization_tC25153FAFACB3A300E231A27EDA6F99B8ACC8000;
+struct ShootableWeapon_tA93FADF493009D70C2172BCEFA5CD141D1BD0093;
+struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99;
+struct String_t;
+struct SurfaceImpact_t9CFF75465F20A3219577739E16FEA78C67E3D958;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014;
+struct UnityAbilityBoolEvent_t44B33D93826E4951EFF41811DE8743F575D80D2C;
+struct UnityBoolEvent_t7A9ED47A3EF8C7CF6D4F725111852661D9E2F600;
+struct UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977;
+struct UnityFloatEvent_tE4EFC3748D415D5BF66A0EC620A4801DEC68D8B0;
+struct UnityFloatVector3Vector3GameObjectEvent_t2F906B082AD586E728B62FABCEE2554616F4C306;
+struct UnityItemAbilityBoolEvent_t21DA60611D5D52D46681F3B95763FD0904723EAF;
+struct UnityItemEvent_tFF77CD80FAAAFCBAF73E7175772145A46D9064E2;
+struct UnityItemFloatBoolBoolEvent_tD066A42764C1FF088114F4C22733FE41A622062B;
+struct UnityItemIdentifierFloatBoolBoolEvent_t9A656AB633B3767561EC5932A71FD81CC4DDF3FC;
+struct UnityItemIdentifierFloatEvent_t64B2F64F21E3C22B0338D206A2D96AE17F4892B9;
+struct UnityItemIntEvent_tC2D03F51B1F2CA526213285418A02B14B0553B0F;
+struct UnityMovementTypeBoolEvent_t4C9071A9374FB50F14DF95DAA2E1C39F47F018C6;
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E;
+struct UnityTransformEvent_t5D3F29F7E3DBE8FD5F69D8DF30F08C12F08DA981;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct RaycastHitComparer_tF93D40633775F3247CC31C929E0BB98DA01EB5D0;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____33C57B8100B30C9B0D4572E56D80DE1D65D2E79412CE820C86B9621B63706B2F_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____AFA169F6741A68D23BC7555EB3A0206F1FA5C0711380C58E19391390F5B9230B_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral0923E4397DD5302AA05A36624A7FD020B2C0E750;
+IL2CPP_EXTERN_C String_t* _stringLiteral315533B2C12292E3618C5E1F7BE000E29CB9E12F;
+IL2CPP_EXTERN_C String_t* _stringLiteral636910D522886F84BB3B8B72CEEE4639847BBD14;
+IL2CPP_EXTERN_C String_t* _stringLiteral65B1BF62952C12DFE6409ED28C9541815C54A4B5;
+IL2CPP_EXTERN_C String_t* _stringLiteral7AE7F9D1C088E9A4A687F094C4ADD151904EAD7A;
+IL2CPP_EXTERN_C String_t* _stringLiteral8333A7C755C692EC6F0544EFDF7BC28C3C841708;
+IL2CPP_EXTERN_C String_t* _stringLiteralFBC1FBDF3F91C0637B6624C6C526B3718C7E46A2;
+IL2CPP_EXTERN_C const RuntimeMethod* CharacterViewModel_HandleEquippedItem_mEE7CD7E6CFA38C5CDAC07CA11FD68B5AF56EC61F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CharacterView_HandleEquippedItem_m35CF290B5E02019EAE7E2E6F4D48BAFCD1D7B026_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_GetComponent_TisInventory_tD05CE35CC9D8962E1DA6D31137DF6417140A210E_m9550E2082073A9B68F75E4210C72092309AB100D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GameObject_TryGetComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m505342760374F6A1C8B06DA558E592B90512F50C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ItemExtensions_GetItemAction_TisShootableWeapon_tA93FADF493009D70C2172BCEFA5CD141D1BD0093_m2ADB4432A55A1D24E731E8B173D8BD35301A35C0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* UltimateCharacterLocomotion_GetAbility_TisEquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520_mB3ED882E1215F8B6A1819CAE7B9242901F576353_RuntimeMethod_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_tBB65183F1134474D09FF49B95625D25472B9BA8B 
+{
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA  : public RuntimeObject
+{
+};
+struct CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B  : public RuntimeObject
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ____character;
+	int32_t ____itemIndex;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnItemEquipped;
+};
+struct CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024  : public RuntimeObject
+{
+	CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* ____model;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___OnItemEquipped;
+};
+struct ItemExtensions_tBF053DD7010282002C70DFC1FD6EE24F830FAD14  : public RuntimeObject
+{
+};
+struct StateObject_tA78A3CC7AC99F530A8AE019745B9D0BAD3072754  : public RuntimeObject
+{
+	StateU5BU5D_tEE270E79D5D3A85D68F89BC1E5C73DF7F057627C* ___m_States;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB 
+{
+	int32_t ___m_Mask;
+};
+struct Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D155_t574434F39D5D4B8132B9F20F15128F821F28A982 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D155_t574434F39D5D4B8132B9F20F15128F821F28A982__padding[155];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D275_t97702619EADF4FA63915992BF2971C7CC167896F 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D275_t97702619EADF4FA63915992BF2971C7CC167896F__padding[275];
+	};
+};
+#pragma pack(pop, tp)
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E 
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___FilePathsData;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	bool ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct MinMaxVector3_tDED44A52BD20AB62BF2020BAAC36C695E8CB6B2F 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MinValue;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MaxValue;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MinMagnitude;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct QueryTriggerInteraction_t5AA443202C8B671F391534A002B7CF48A1412D23 
+{
+	int32_t ___value__;
+};
+struct Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Direction;
+};
+struct RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Point;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Normal;
+	uint32_t ___m_FaceID;
+	float ___m_Distance;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_UV;
+	int32_t ___m_Collider;
+};
+struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
+{
+	intptr_t ___value;
+};
+struct AbilityBoolOverride_tBCC7DD3EDBFF3DE31AB60E07B54C9BF7A1A8F19D 
+{
+	int32_t ___value__;
+};
+struct AbilityStartType_t0F52B817D7C691A62AEA23890A3009AF34442333 
+{
+	int32_t ___value__;
+};
+struct AbilityStopType_t6EF0F84D3E2505F102B96560CBDE4BEDA40C470E 
+{
+	int32_t ___value__;
+};
+struct AutoEquipType_tDBA2517C8A388CC35F5A93D77ADBF212A36BD3FA 
+{
+	int32_t ___value__;
+};
+struct UpdateLocation_t5535D0AE166FB93BA09AE5FB8C7ED7BD179931C1 
+{
+	int32_t ___value__;
+};
+struct AutoReloadType_tD0E680EB8903F99032B1F49F1BDDE9ACC0171969 
+{
+	int32_t ___value__;
+};
+struct FireMode_t222EA5573F9DA1651818D5291F467E74903E2205 
+{
+	int32_t ___value__;
+};
+struct FireType_t11601DA7D20C6EE6F4F2CC44C11C71A1A7C58BE0 
+{
+	int32_t ___value__;
+};
+struct ProjectileVisiblityType_t8E3EF212F3E5746554882004673DFCC374C6B91C 
+{
+	int32_t ___value__;
+};
+struct ReloadClipType_t8106A36DBE00E46DC359F83DDD66CFEC953C2069 
+{
+	int32_t ___value__;
+};
+struct ShowProjectileStatus_t5BD7CD16256A8ACC5FF54BE1015273FACAF93BD1 
+{
+	int32_t ___value__;
+};
+struct Ability_t645C58C1A7412DE35745543AE834273804BC2B1F  : public StateObject_tA78A3CC7AC99F530A8AE019745B9D0BAD3072754
+{
+	bool ___m_Enabled;
+	int32_t ___m_StartType;
+	int32_t ___m_StopType;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___m_InputNames;
+	float ___m_LongPressDuration;
+	bool ___m_WaitForLongPressRelease;
+	Serialization_tC25153FAFACB3A300E231A27EDA6F99B8ACC8000* ___m_StarterData;
+	AttributeModifier_tB40D8E8DA9976479ADC9C561B1841220F35A5B63* ___m_AttributeModifier;
+	String_t* ___m_State;
+	bool ___m_StateAppendItemIdentifierName;
+	int32_t ___m_AbilityIndexParameter;
+	AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* ___m_StartAudioClipSet;
+	AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* ___m_StopAudioClipSet;
+	bool ___m_AllowPositionalInput;
+	bool ___m_AllowRotationalInput;
+	int32_t ___m_UseGravity;
+	int32_t ___m_UseRootMotionPosition;
+	int32_t ___m_UseRootMotionRotation;
+	int32_t ___m_DetectHorizontalCollisions;
+	int32_t ___m_DetectVerticalCollisions;
+	AnimatorMotion_tD41CAC3B902ACE8FC6E6B03D22B0FD2861330551* ___m_AnimatorMotion;
+	String_t* ___m_StartEffectName;
+	int32_t ___m_StartEffectIndex;
+	int32_t ___m_AllowEquippedSlotsMask;
+	ItemDefinitionBaseU5BU5D_t629509713264728D2C135E319DF38ACD33A5ECB3* ___m_AllowItemDefinitions;
+	bool ___m_ImmediateUnequip;
+	bool ___m_ReequipSlots;
+	String_t* ___m_AbilityMessageText;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_AbilityMessageIcon;
+	UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* ___m_CharacterLocomotion;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Transform;
+	AnimatorMonitor_t6C7FC53121D35C74F7B60094AF46CE1B0F396831* ___m_AnimatorMonitor;
+	CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE* ___m_CharacterLayerManager;
+	InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66* ___m_Inventory;
+	bool ___m_CheckForAbilityMessage;
+	bool ___m_AbilityMessageCanStart;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___m_ButtonUp;
+	int32_t ___m_Index;
+	int32_t ___m_ActiveIndex;
+	int32_t ___m_InputIndex;
+	float ___m_InputAxisValue;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___m_ActiveInput;
+	float ___m_StartTime;
+	int32_t ___m_ActiveCount;
+	Effect_tCA6950BEBD3A19356A66CF9105323712C0E1F574* ___m_StartEffect;
+	AbilityStarter_tD9D17790E840AF04544E86FB9D67E951E6BCA319* ___m_Starter;
+	AudioSource_t871AC2272F896738252F04EE949AEF5B241D3299* ___m_StartAudioSource;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
+{
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct ItemAbility_t97553773DD408DB68A3DFDA10A79DD48B50EC231  : public Ability_t645C58C1A7412DE35745543AE834273804BC2B1F
+{
+	int32_t ___m_ItemStateIndex;
+};
+struct ItemSetAbilityBase_t5070E1FA244E9F623A9DB9CE740E114F17CC54E7  : public ItemAbility_t97553773DD408DB68A3DFDA10A79DD48B50EC231
+{
+	uint32_t ___m_ItemSetCategoryID;
+	EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* ___m_EquipUnequipItemAbility;
+	ItemSetManagerBase_t4B1088A3FA264D82CF2D40540AD2D79CE0EB9A5E* ___m_ItemSetManager;
+	int32_t ___m_ItemSetCategoryIndex;
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* ____viewModel;
+};
+struct EntryPoint_t63FDCBCD581B28FF64B2958AF4809A844A52143C  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* ____characterView;
+	int32_t ____itemIndex;
+};
+struct EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520  : public ItemSetAbilityBase_t5070E1FA244E9F623A9DB9CE740E114F17CC54E7
+{
+	int32_t ___m_AutoEquip;
+	int32_t ___m_EquipItemStateIndex;
+	int32_t ___m_UnequipItemStateIndex;
+	int32_t ___m_AimItemSubstateIndexAddition;
+	bool ___m_StartEquipUnequip;
+	int32_t ___m_StartEquipUnequipIndex;
+	int32_t ___m_ActiveItemSetIndex;
+	int32_t ___m_PrevActiveItemSetIndex;
+	EquipUnequipActionU5BU5D_t6DC81DA2B195BE5E4A6CCADC3FDE766E1FFF6A38* ___m_EquipUnequipActions;
+	ItemU5BU5D_t42C4623287253EC0C0FBC70CBDA16D3CC39DF418* ___m_EquipItems;
+	ItemU5BU5D_t42C4623287253EC0C0FBC70CBDA16D3CC39DF418* ___m_UnequipItems;
+	ScheduledEventBaseU5BU5D_t58F891672597B39C4DC7AD4314A3F716E89A98BE* ___m_ItemEvents;
+	bool ___m_CanEquip;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___m_EquippingItems;
+	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___m_UnequippingItems;
+	Dictionary_2_t11F72CCE6D530F6555B6C627635C6C24B781F4C4* ___m_InventoryAmount;
+	bool ___m_ImmediateEquipUnequip;
+	bool ___m_PlayEquipAudio;
+	bool ___m_Aiming;
+};
+struct InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	bool ___m_RemoveAllOnDeath;
+	bool ___m_LoadDefaultLoadoutOnRespawn;
+	String_t* ___m_UnequippedStateName;
+	UnityItemEvent_tFF77CD80FAAAFCBAF73E7175772145A46D9064E2* ___m_OnAddItemEvent;
+	UnityItemIdentifierFloatBoolBoolEvent_t9A656AB633B3767561EC5932A71FD81CC4DDF3FC* ___m_OnPickupItemIdentifierEvent;
+	UnityItemFloatBoolBoolEvent_tD066A42764C1FF088114F4C22733FE41A622062B* ___m_OnPickupItemEvent;
+	UnityItemIntEvent_tC2D03F51B1F2CA526213285418A02B14B0553B0F* ___m_OnEquipItemEvent;
+	UnityItemIdentifierFloatEvent_t64B2F64F21E3C22B0338D206A2D96AE17F4892B9* ___m_OnAdjustItemIdentifierAmountEvent;
+	UnityItemIntEvent_tC2D03F51B1F2CA526213285418A02B14B0553B0F* ___m_OnUnequipItemEvent;
+	UnityItemIntEvent_tC2D03F51B1F2CA526213285418A02B14B0553B0F* ___m_OnRemoveItemEvent;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	int32_t ___m_SlotCount;
+	List_1_t961FF7F44835BF2F2D5C04470AD67FBF2FF4030F* ___m_AllItems;
+	List_1_t114B8E8461096CF083CC4B739865F7C0103017B8* ___m_AllItemIdentifiers;
+};
+struct StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	StateU5BU5D_tEE270E79D5D3A85D68F89BC1E5C73DF7F057627C* ___m_States;
+};
+struct CharacterLocomotion_t6FCD9F784CF82DD7D577575195F9774EFFDD723C  : public StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9
+{
+	bool ___m_UseRootMotionPosition;
+	float ___m_RootMotionSpeedMultiplier;
+	float ___m_RootMotionAirForceMultiplier;
+	bool ___m_UseRootMotionRotation;
+	float ___m_RootMotionRotationMultiplier;
+	float ___m_MotorRotationSpeed;
+	float ___m_Mass;
+	float ___m_SkinWidth;
+	float ___m_SlopeLimit;
+	float ___m_MaxStepHeight;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MotorAcceleration;
+	float ___m_MotorDamping;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MotorAirborneAcceleration;
+	float ___m_MotorAirborneDamping;
+	float ___m_MotorBackwardsMultiplier;
+	float ___m_PreviousAccelerationInfluence;
+	bool ___m_AdjustMotorForceOnSlope;
+	float ___m_MotorSlopeForceUp;
+	float ___m_MotorSlopeForceDown;
+	float ___m_ExternalForceDamping;
+	float ___m_ExternalForceAirDamping;
+	bool ___m_StickToGround;
+	float ___m_Stickiness;
+	float ___m_TimeScale;
+	bool ___m_UseGravity;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_GravityDirection;
+	float ___m_GravityMagnitude;
+	bool ___m_DetectHorizontalCollisions;
+	bool ___m_DetectVerticalCollisions;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___m_ColliderLayerMask;
+	int32_t ___m_MaxCollisionCount;
+	int32_t ___m_MaxSoftForceFrames;
+	int32_t ___m_RotationCollisionCheckCount;
+	int32_t ___m_MaxOverlapIterations;
+	AnimationCurve_tCBFFAAD05CEBB35EF8D8631BD99914BE1A6BB354* ___m_WallGlideCurve;
+	float ___m_WallBounceModifier;
+	bool ___m_StickToMovingPlatform;
+	float ___m_MovingPlatformSeperationVelocity;
+	float ___m_MinHorizontalMovingPlatformStickSpeed;
+	float ___m_MovingPlatformForceDamping;
+	TransformU5BU5D_tBB9C5F5686CAE82E3D97D43DF0F3D68ABF75EC24* ___m_SmoothedBones;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Transform;
+	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___m_Rigidbody;
+	AnimatorMonitor_t6C7FC53121D35C74F7B60094AF46CE1B0F396831* ___m_AnimatorMonitor;
+	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___m_Colliders;
+	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___m_IgnoredColliders;
+	int32_t ___m_ColliderCount;
+	int32_t ___m_IgnoredColliderCount;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___m_ColliderGameObjects;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___m_IgnoredColliderGameObjects;
+	CharacterLayerManager_t9D22CD7094A5E8C824007D1D452B82E6BB16D1DE* ___m_CharacterLayerManager;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_GroundRaycastHit;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_GroundRaycastOrigin;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_GroundHitTransform;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_HorizontalRaycastHit;
+	RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8* ___m_RaycastHits;
+	RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8* ___m_CombinedRaycastHits;
+	ColliderU5BU5D_t94A9D70F63D095AFF2A9B4613012A5F7F3141787* ___m_OverlapColliderHit;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_BlankRaycastHit;
+	Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 ___m_SlopeRay;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_RaycastHit;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Up;
+	float ___m_Height;
+	float ___m_Radius;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MotorThrottle;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_MotorRotation;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_PrevMotorRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MoveDirection;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_Torque;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PrevPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Velocity;
+	bool ___m_CheckRotationCollision;
+	bool ___m_AllowUseGravity;
+	bool ___m_ForceUseGravity;
+	bool ___m_AllowRootMotionPosition;
+	bool ___m_AllowRootMotionRotation;
+	bool ___m_ForceRootMotionPosition;
+	bool ___m_ForceRootMotionRotation;
+	bool ___m_AllowHorizontalCollisionDetection;
+	bool ___m_ForceHorizontalCollisionDetection;
+	bool ___m_AllowVerticalCollisionDetection;
+	bool ___m_ForceVerticalCollisionDetection;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_AnimatorDeltaPosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_AnimatorDeltaRotation;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_LocalRootMotionForce;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_LocalRootMotionRotation;
+	float ___m_SlopeFactor;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_ExternalForce;
+	float ___m_GravityAmount;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_SoftForceFrames;
+	RaycastHitComparer_tF93D40633775F3247CC31C929E0BB98DA01EB5D0* ___m_RaycastHitComparer;
+	Dictionary_2_t46262226BD05F4029478B2BB9E4D432CC7229F63* ___m_ColliderIndexMap;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_ColliderLayers;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_IgnoredColliderLayers;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_InputVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_DeltaRotation;
+	bool ___m_Grounded;
+	bool ___m_CollisionLayerEnabled;
+	bool ___m_AlignToGravity;
+	bool ___m_SmoothGravityYawDelta;
+	bool ___m_ManualMove;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_Platform;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PlatformRelativePosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_PlatformRotationOffset;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_PlatformTorque;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PlatformMovement;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_PlatformVelocity;
+	bool ___m_GroundedMovingPlatform;
+	bool ___m_PlatformOverride;
+};
+struct Inventory_tD05CE35CC9D8962E1DA6D31137DF6417140A210E  : public InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66
+{
+	ItemDefinitionAmountU5BU5D_tE559DD7D9DE5855602205A09EB2C621CC9118C03* ___m_DefaultLoadout;
+	Dictionary_2U5BU5D_t2FF849CD1E7A18107B8EF4436B810CEFF1837B54* ___m_ItemIdentifierMap;
+	Dictionary_2_t11F72CCE6D530F6555B6C627635C6C24B781F4C4* ___m_ItemIdentifierAmount;
+	ItemU5BU5D_t42C4623287253EC0C0FBC70CBDA16D3CC39DF418* ___m_ActiveItem;
+};
+struct Item_t9882A9E06B3107905063DD86AC6F7022263C6207  : public StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9
+{
+	ItemDefinitionBase_t914F7B1E79D9D130036C63989414B9489202E65C* ___m_ItemDefinition;
+	int32_t ___m_SlotID;
+	int32_t ___m_AnimatorItemID;
+	int32_t ___m_AnimatorMovementSetID;
+	bool ___m_DominantItem;
+	bool ___m_UniqueItemSet;
+	bool ___m_AllowCameraZoom;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_DropPrefab;
+	bool ___m_FullInventoryDrop;
+	bool ___m_DropConsumableItems;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_EquipEvent;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_EquipCompleteEvent;
+	AnimatorAudioStateSet_t3F0A1CFD801E3278BF5DCBCB646A24E237AC3FBC* ___m_EquipAnimatorAudioStateSet;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_UnequipEvent;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_UnequipCompleteEvent;
+	AnimatorAudioStateSet_t3F0A1CFD801E3278BF5DCBCB646A24E237AC3FBC* ___m_UnequipAnimatorAudioStateSet;
+	int32_t ___m_UIMonitorID;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_Icon;
+	bool ___m_ShowCrosshairsOnAim;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_CenterCrosshairs;
+	float ___m_QuadrantOffset;
+	float ___m_MaxQuadrantSpread;
+	float ___m_QuadrantSpreadDamping;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_LeftCrosshairs;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_TopCrosshairs;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_RightCrosshairs;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_BottomCrosshairs;
+	bool ___m_ShowFullScreenUI;
+	int32_t ___m_FullScreenUIID;
+	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___m_PickupItemEvent;
+	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___m_EquipItemEvent;
+	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___m_UnequipItemEvent;
+	UnityEvent_tDC2C3548799DBC91D1E3F3DE60083A66F4751977* ___m_DropItemEvent;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Character;
+	UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* ___m_CharacterLocomotion;
+	RuntimeObject* ___m_ItemIdentifier;
+	InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66* ___m_Inventory;
+	PerspectiveItem_tDADFECBBDDC36C901D1A9D02A31B589E6D0059FB* ___m_ActivePerspectiveItem;
+	PerspectiveItem_tDADFECBBDDC36C901D1A9D02A31B589E6D0059FB* ___m_ThirdPersonPerspectiveItem;
+	PerspectiveItem_tDADFECBBDDC36C901D1A9D02A31B589E6D0059FB* ___m_FirstPersonPerspectiveItem;
+	GameObjectU5BU5D_tFF67550DFCE87096D7A3734EA15B75896B2722CF* ___m_FirstPersonObjects;
+	ChildAnimatorMonitorU5BU5D_t751946A5D0972DBF2055AF6510473573DFB4C82F* ___m_FirstPersonObjectsAnimatorMonitor;
+	ChildAnimatorMonitor_tB3E755BF8DB029DB405DF855DD115B32712AA5A6* ___m_FirstPersonPerspectiveItemAnimatorMonitor;
+	ChildAnimatorMonitor_tB3E755BF8DB029DB405DF855DD115B32712AA5A6* ___m_ThirdPersonItemAnimatorMonitor;
+	ItemActionU5BU5D_t1B84115BA3C5E81A381B57AD06FBAA04A64D2B0E* ___m_ItemActions;
+	Dictionary_2_t997D8F6B41E3172229481F8F11DF01C79B94FEEF* ___m_IDItemActionMap;
+	bool ___m_Started;
+	bool ___m_VisibleObjectActive;
+	bool ___m_ShouldDropAfterUnequip;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_UnequpDropPosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_UnequipDropRotation;
+};
+struct ItemAction_tA9CC357F23018B7E4697F79C10893554793EAE11  : public StateBehavior_t6FE1995CF3A9DD2B86EC70E7F57A96F671127CC9
+{
+	int32_t ___m_ID;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	Item_t9882A9E06B3107905063DD86AC6F7022263C6207* ___m_Item;
+	InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66* ___m_Inventory;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Character;
+	ItemPerspectiveProperties_tD54A3086AD1012F7187081B35A2EC46536D07F45* ___m_FirstPersonPerspectiveProperties;
+	ItemPerspectiveProperties_tD54A3086AD1012F7187081B35A2EC46536D07F45* ___m_ThirdPersonPerspectiveProperties;
+	ItemPerspectiveProperties_tD54A3086AD1012F7187081B35A2EC46536D07F45* ___m_ActivePerspectiveProperties;
+};
+struct UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014  : public CharacterLocomotion_t6FCD9F784CF82DD7D577575195F9774EFFDD723C
+{
+	int32_t ___m_UpdateLocation;
+	String_t* ___m_FirstPersonStateName;
+	String_t* ___m_ThirdPersonStateName;
+	String_t* ___m_MovingStateName;
+	String_t* ___m_AirborneStateName;
+	String_t* ___m_MovementTypeFullName;
+	String_t* ___m_FirstPersonMovementTypeFullName;
+	String_t* ___m_ThirdPersonMovementTypeFullName;
+	float ___m_YawMultiplier;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_MovementTypeData;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_AbilityData;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_ItemAbilityData;
+	SerializationU5BU5D_t6259842E80E4E498754111C4A1F58703AE3D0B88* ___m_EffectData;
+	UnityMovementTypeBoolEvent_t4C9071A9374FB50F14DF95DAA2E1C39F47F018C6* ___m_OnMovementTypeActiveEvent;
+	UnityAbilityBoolEvent_t44B33D93826E4951EFF41811DE8743F575D80D2C* ___m_OnAbilityActiveEvent;
+	UnityItemAbilityBoolEvent_t21DA60611D5D52D46681F3B95763FD0904723EAF* ___m_OnItemAbilityActiveEvent;
+	UnityBoolEvent_t7A9ED47A3EF8C7CF6D4F725111852661D9E2F600* ___m_OnGroundedEvent;
+	UnityFloatEvent_tE4EFC3748D415D5BF66A0EC620A4801DEC68D8B0* ___m_OnLandEvent;
+	UnityFloatEvent_tE4EFC3748D415D5BF66A0EC620A4801DEC68D8B0* ___m_OnChangeTimeScaleEvent;
+	UnityTransformEvent_t5D3F29F7E3DBE8FD5F69D8DF30F08C12F08DA981* ___m_OnChangeMovingPlatformsEvent;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___m_Animator;
+	int32_t ___m_KinematicObjectIndex;
+	float ___m_MaxHeight;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_MaxHeightPosition;
+	float ___m_YawAngle;
+	float ___m_PrevPlatformYawOffset;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_RawInputVector;
+	bool ___m_Moving;
+	bool ___m_MovingParameter;
+	RuntimeObject* ___m_LookSource;
+	MovementTypeU5BU5D_t5BEA382E9FC4A55BFD762024C22C2EB4F4FA7589* ___m_MovementTypes;
+	AbilityU5BU5D_tCE2A8EDF376D8D061B7D1168628EAA221C318ACB* ___m_Abilities;
+	AbilityU5BU5D_tCE2A8EDF376D8D061B7D1168628EAA221C318ACB* ___m_ActiveAbilities;
+	int32_t ___m_ActiveAbilityCount;
+	bool ___m_DirtyAbilityParameter;
+	MoveTowards_t9233D7CF3BB2D06C516F5EA17215A74A747F6201* ___m_MoveTowardsAbility;
+	ItemEquipVerifier_tC629DC9F5C56BF7E182C5BB8311FF65FB99E7566* ___m_ItemEquipVerifierAbility;
+	ItemAbilityU5BU5D_tB267F3D884F1B7023E09B4965633D6439D116700* ___m_ItemAbilities;
+	ItemAbilityU5BU5D_tB267F3D884F1B7023E09B4965633D6439D116700* ___m_ActiveItemAbilities;
+	int32_t ___m_ActiveItemAbilityCount;
+	bool ___m_DirtyItemAbilityParameter;
+	EffectU5BU5D_tE3A3D93A2206E6D0A9BF90893ECB24BF5CA461FD* ___m_Effects;
+	EffectU5BU5D_tE3A3D93A2206E6D0A9BF90893ECB24BF5CA461FD* ___m_ActiveEffects;
+	int32_t ___m_ActiveEffectCount;
+	Dictionary_2_t5C8F46F5D57502270DD9E1DA8303B23C7FE85588* ___m_MovementTypeNameMap;
+	MovementType_tABAABE3DAC156A1C8726B45BBC5EC650036529BF* ___m_MovementType;
+	bool ___m_FirstPersonPerspective;
+	bool ___m_Alive;
+	bool ___m_Aiming;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_AbilityMotor;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_ItemSlotStateIndex;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___m_ItemSlotSubstateIndex;
+};
+struct UsableItem_t7705CE28EBB8CD21D39C53151A26343DE0BC59B6  : public ItemAction_tA9CC357F23018B7E4697F79C10893554793EAE11
+{
+	float ___m_UseRate;
+	bool ___m_CanEquipEmptyItem;
+	bool ___m_FaceTarget;
+	float ___m_StopUseAbilityDelay;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_UseEvent;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_UseCompleteEvent;
+	bool ___m_ForceRootMotionPosition;
+	bool ___m_ForceRootMotionRotation;
+	String_t* ___m_UseAttributeName;
+	float ___m_UseAttributeAmount;
+	bool ___m_DropWhenUseDepleted;
+	String_t* ___m_CharacterUseAttributeName;
+	float ___m_CharacterUseAttributeAmount;
+	bool ___m_PlayAudioOnStartUse;
+	AnimatorAudioStateSet_t3F0A1CFD801E3278BF5DCBCB646A24E237AC3FBC* ___m_UseAnimatorAudioStateSet;
+	RuntimeObject* ___m_LookSource;
+	AttributeManager_tC6191069BD08AF08F57130E3957C6A546077537E* ___m_AttributeManager;
+	AttributeManager_tC6191069BD08AF08F57130E3957C6A546077537E* ___m_CharacterUseAttributeManager;
+	Attribute_tBB26AE9A1B50A0DDC232CC696F97F1CC4A7A59A2* ___m_UseAttribute;
+	Attribute_tBB26AE9A1B50A0DDC232CC696F97F1CC4A7A59A2* ___m_CharacterUseAttribute;
+	float ___m_NextAllowedUseTime;
+	bool ___m_InUse;
+};
+struct ShootableWeapon_tA93FADF493009D70C2172BCEFA5CD141D1BD0093  : public UsableItem_t7705CE28EBB8CD21D39C53151A26343DE0BC59B6
+{
+	ItemDefinitionBase_t914F7B1E79D9D130036C63989414B9489202E65C* ___m_ConsumableItemDefinition;
+	int32_t ___m_FireMode;
+	int32_t ___m_FireType;
+	float ___m_MinChargeLength;
+	float ___m_FullChargeLength;
+	int32_t ___m_ChargeItemSubstateParameterValue;
+	float ___m_MinChargeStrength;
+	AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* ___m_ChargeAudioClipSet;
+	int32_t ___m_FireCount;
+	int32_t ___m_BurstCount;
+	float ___m_BurstDelay;
+	float ___m_Spread;
+	bool ___m_FireInLookSourceDirection;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Projectile;
+	float ___m_ProjectileFireVelocityMagnitude;
+	int32_t ___m_ProjectileVisibility;
+	int32_t ___m_ProjectileStartLayer;
+	int32_t ___m_ProjectileFiredLayer;
+	float ___m_LayerChangeDelay;
+	float ___m_ProjectileEnableDelayAfterOtherUse;
+	int32_t ___m_DryFireItemSubstateParameterValue;
+	AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* ___m_DryFireAudioClipSet;
+	float ___m_HitscanFireDelay;
+	float ___m_HitscanFireRange;
+	int32_t ___m_MaxHitscanCollisionCount;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___m_ImpactLayers;
+	int32_t ___m_HitscanTriggerInteraction;
+	float ___m_DamageAmount;
+	float ___m_ImpactForce;
+	int32_t ___m_ImpactForceFrames;
+	String_t* ___m_ImpactStateName;
+	float ___m_ImpactStateDisableTimer;
+	SurfaceImpact_t9CFF75465F20A3219577739E16FEA78C67E3D958* ___m_SurfaceImpact;
+	int32_t ___m_ClipSize;
+	int32_t ___m_AutoReload;
+	int32_t ___m_ReloadType;
+	bool ___m_ReloadCanCameraZoom;
+	bool ___m_ReloadCrosshairsSpread;
+	AnimatorAudioStateSet_t3F0A1CFD801E3278BF5DCBCB646A24E237AC3FBC* ___m_ReloadAnimatorAudioStateSet;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_ReloadEvent;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_ReloadCompleteEvent;
+	AudioClipSet_tB14FFEBF10907DEE5604EAF863B0657474B5CF01* ___m_ReloadCompleteAudioClipSet;
+	bool ___m_ReloadDetachAttachClip;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_ReloadDetachClipEvent;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_ReloadShowProjectileEvent;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_ReloadAttachProjectileEvent;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_ReloadDropClip;
+	float ___m_ReloadClipLayerChangeDelay;
+	int32_t ___m_ReloadClipTargetLayer;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_ReloadDropClipEvent;
+	AnimationEventTrigger_tE48A88CE07125F628AAD94A398FAC405A9C256C7* ___m_ReloadAttachClipEvent;
+	MinMaxVector3_tDED44A52BD20AB62BF2020BAAC36C695E8CB6B2F ___m_PositionRecoil;
+	MinMaxVector3_tDED44A52BD20AB62BF2020BAAC36C695E8CB6B2F ___m_RotationRecoil;
+	MinMaxVector3_tDED44A52BD20AB62BF2020BAAC36C695E8CB6B2F ___m_PositionCameraRecoil;
+	MinMaxVector3_tDED44A52BD20AB62BF2020BAAC36C695E8CB6B2F ___m_RotationCameraRecoil;
+	float ___m_CameraRecoilAccumulation;
+	bool ___m_LocalizeRecoilForce;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_MuzzleFlash;
+	bool ___m_PoolMuzzleFlash;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Shell;
+	MinMaxVector3_tDED44A52BD20AB62BF2020BAAC36C695E8CB6B2F ___m_ShellVelocity;
+	MinMaxVector3_tDED44A52BD20AB62BF2020BAAC36C695E8CB6B2F ___m_ShellTorque;
+	float ___m_ShellEjectDelay;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Smoke;
+	float ___m_SmokeSpawnDelay;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_Tracer;
+	float ___m_TracerDefaultLength;
+	float ___m_TracerSpawnDelay;
+	bool ___m_DisableScopeCameraOnNoAim;
+	UnityFloatVector3Vector3GameObjectEvent_t2F906B082AD586E728B62FABCEE2554616F4C306* ___m_OnHitscanImpactEvent;
+	UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* ___m_CharacterLocomotion;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_CharacterTransform;
+	RuntimeObject* ___m_ConsumableItemIdentifier;
+	bool ___m_FacingTarget;
+	bool ___m_Firing;
+	bool ___m_FireModeCanUse;
+	int32_t ___m_ClipRemaining;
+	int32_t ___m_UseCount;
+	float ___m_StartChargeTime;
+	bool ___m_WaitForCharge;
+	bool ___m_Charged;
+	ScheduledEventBase_t5ED9226D3080AC03239C8882BFE94A879D2FFDF5* ___m_ChargeEvent;
+	ScheduledEventBase_t5ED9226D3080AC03239C8882BFE94A879D2FFDF5* ___m_BurstEvent;
+	ScheduledEventBase_t5ED9226D3080AC03239C8882BFE94A879D2FFDF5* ___m_ReloadDetachAttachClipEvent;
+	ScheduledEventBase_t5ED9226D3080AC03239C8882BFE94A879D2FFDF5* ___m_ReloadClipEvent;
+	ScheduledEventBase_t5ED9226D3080AC03239C8882BFE94A879D2FFDF5* ___m_ReloadProjectileEvent;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_SpawnedProjectile;
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 ___m_RaycastHit;
+	RaycastHitU5BU5D_t008B8309DE422FE7567068D743D68054D5EBF1A8* ___m_HitscanRaycastHits;
+	RaycastHitComparer_tF93D40633775F3247CC31C929E0BB98DA01EB5D0* ___m_RaycastHitComparer;
+	RuntimeObject* ___m_ShootableWeaponPerspectiveProperties;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_SpawnedMuzzleFlash;
+	bool ___m_Aiming;
+	bool ___m_Reloading;
+	bool ___m_SharedConsumableItemIdentifier;
+	bool ___m_ReloadInitialized;
+	bool ___m_TryStopUse;
+	bool ___m_CanPlayDryFireAnimation;
+	bool ___m_CanPlayDryFireAudio;
+	int32_t ___m_ActiveSharedConsumableItemIdentifierAmount;
+	Dictionary_2_tF13FB1D6509EC2115B2882236CE287998F57DA47* ___m_SharedConsumableItemIdentifierAmountMap;
+	int32_t ___m_TotalReloadAmount;
+	int32_t ___m_TotalClipAmount;
+	int32_t ___m_ShowReloadProjectile;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_FirstPersonReloadableClipParent;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_FirstPersonReloadableClipLocalPosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_FirstPersonReloadableClipLocalRotation;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___m_ThirdPersonReloadableClipParent;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_ThirdPersonReloadableClipLocalPosition;
+	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___m_ThirdPersonReloadableClipLocalRotation;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_FirstPersonReloadAddClip;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_ThirdPersonReloadAddClip;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D275_t97702619EADF4FA63915992BF2971C7CC167896F ___33C57B8100B30C9B0D4572E56D80DE1D65D2E79412CE820C86B9621B63706B2F;
+	__StaticArrayInitTypeSizeU3D155_t574434F39D5D4B8132B9F20F15128F821F28A982 ___AFA169F6741A68D23BC7555EB3A0206F1FA5C0711380C58E19391390F5B9230B;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GameObject_TryGetComponent_TisRuntimeObject_m4D430300D2DFB9276DE980D78F60A05D271D3630_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, RuntimeObject** ___0_component, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UltimateCharacterLocomotion_GetAbility_TisRuntimeObject_m24532A4083C4EA7C06BC7FBB64E98C5807615BB6_gshared (UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ItemExtensions_GetItemAction_TisRuntimeObject_mBB5D93E3CC10E65BACAA55F064494DFD49BA4D4A_gshared (Item_t9882A9E06B3107905063DD86AC6F7022263C6207* ___0_item, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_set_targetFrameRate_mB90EEA60DAE55CD71C38D4B7DFDBE2B34EA6B46F (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Screen_set_sleepTimeout_mB375970159A73BB484A2B5E62A943330B83ABF9A (int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel__ctor_m258CCAD552217B479E6A3DB73C455246C1E542CB (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_character, int32_t ___1_itemIndex, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel__ctor_mD29579B22320E9D9B43ED36525FFFDA2FA996467 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* ___0_model, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterView_BindViewModel_m328B435E1788598F2F240A6DB58E2FFDDD91D0CC (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* ___0_viewModel, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterView_Begin_m8D5BDDB88307BCC972F360890CC28611D2F8F3AC (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00 (Delegate_t* ___0_a, Delegate_t* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Delegate_t* Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3 (Delegate_t* ___0_source, Delegate_t* ___1_value, const RuntimeMethod* method) ;
+inline bool GameObject_TryGetComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m505342760374F6A1C8B06DA558E592B90512F50C (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014** ___0_component, const RuntimeMethod* method)
+{
+	return ((  bool (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014**, const RuntimeMethod*))GameObject_TryGetComponent_TisRuntimeObject_m4D430300D2DFB9276DE980D78F60A05D271D3630_gshared)(__this, ___0_component, method);
+}
+inline EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* UltimateCharacterLocomotion_GetAbility_TisEquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520_mB3ED882E1215F8B6A1819CAE7B9242901F576353 (UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* __this, const RuntimeMethod* method)
+{
+	return ((  EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* (*) (UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014*, const RuntimeMethod*))UltimateCharacterLocomotion_GetAbility_TisRuntimeObject_m24532A4083C4EA7C06BC7FBB64E98C5807615BB6_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EquipUnequip_StartEquipUnequip_m396CA45CCC2FA1034E9C47068102ECE841AE5A71 (EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* __this, int32_t ___0_itemSetIndex, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetButton_m2F217DAE69DB3D1324FB848B3C9C84F19A80989E (String_t* ___0_buttonName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+inline Inventory_tD05CE35CC9D8962E1DA6D31137DF6417140A210E* GameObject_GetComponent_TisInventory_tD05CE35CC9D8962E1DA6D31137DF6417140A210E_m9550E2082073A9B68F75E4210C72092309AB100D (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, const RuntimeMethod* method)
+{
+	return ((  Inventory_tD05CE35CC9D8962E1DA6D31137DF6417140A210E* (*) (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*, const RuntimeMethod*))GameObject_GetComponent_TisRuntimeObject_m6EAED4AA356F0F48288F67899E5958792395563B_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Item_t9882A9E06B3107905063DD86AC6F7022263C6207* InventoryBase_GetActiveItem_m2D41C19C235DF9D51C844D9915C3020B84D554BE (InventoryBase_t7E60F61CC0B24A0E1B1D24B3FD0733B41FED0F66* __this, int32_t ___0_slotID, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+inline ShootableWeapon_tA93FADF493009D70C2172BCEFA5CD141D1BD0093* ItemExtensions_GetItemAction_TisShootableWeapon_tA93FADF493009D70C2172BCEFA5CD141D1BD0093_m2ADB4432A55A1D24E731E8B173D8BD35301A35C0 (Item_t9882A9E06B3107905063DD86AC6F7022263C6207* ___0_item, const RuntimeMethod* method)
+{
+	return ((  ShootableWeapon_tA93FADF493009D70C2172BCEFA5CD141D1BD0093* (*) (Item_t9882A9E06B3107905063DD86AC6F7022263C6207*, const RuntimeMethod*))ItemExtensions_GetItemAction_TisRuntimeObject_mBB5D93E3CC10E65BACAA55F064494DFD49BA4D4A_gshared)(___0_item, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_add_OnItemEquipped_mBA7122400A0780BEDF1E6C14889A77C0EE7D7C79 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_EquipsItem_mA560B1F8FBA5B7B1CB8A4DA0482AD38AB5FCF9BE (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_Diagnostics_m86CE8AABF8B011B5329B7FFB9B4CBBB5D63668B1 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_add_OnItemEquipped_m2074F3A0822BA81BE8E9CE87F4BF1F64891DE57F (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_EquipsTheItem_m275BA8A65570713DCD4EED936791F964D65140D0 (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_Diagnostics_mDDA07FDF81E173CEE62FF0FA67FC844BF92E1DA0 (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86430
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____33C57B8100B30C9B0D4572E56D80DE1D65D2E79412CE820C86B9621B63706B2F_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____AFA169F6741A68D23BC7555EB3A0206F1FA5C0711380C58E19391390F5B9230B_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)275));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____33C57B8100B30C9B0D4572E56D80DE1D65D2E79412CE820C86B9621B63706B2F_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
+		(&V_0)->___FilePathsData = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)155));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____AFA169F6741A68D23BC7555EB3A0206F1FA5C0711380C58E19391390F5B9230B_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
+		(&V_0)->___TypesData = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
+		(&V_0)->___TotalFiles = 5;
+		(&V_0)->___TotalTypes = 5;
+		(&V_0)->___IsEditorOnly = (bool)0;
+		MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 86431
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86432
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPoint_Awake_mF17839DF4E15859AF36FCE0213BD60C57935DD14 (EntryPoint_t63FDCBCD581B28FF64B2958AF4809A844A52143C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/EntryPoint.cs:13>
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		Application_set_targetFrameRate_mB90EEA60DAE55CD71C38D4B7DFDBE2B34EA6B46F(((int32_t)60), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/EntryPoint.cs:14>
+		Screen_set_sleepTimeout_mB375970159A73BB484A2B5E62A943330B83ABF9A((-1), NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/EntryPoint.cs:15>
+		return;
+	}
+}
+// Method Definition Index: 86433
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPoint_Start_m25C7E45959A177898AFFA955994D43FC4B10E84B (EntryPoint_t63FDCBCD581B28FF64B2958AF4809A844A52143C* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* V_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/EntryPoint.cs:19>
+		CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* L_0 = __this->____characterView;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/EntryPoint.cs:19>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/EntryPoint.cs:21>
+		CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* L_2 = __this->____characterView;
+		NullCheck(L_2);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3;
+		L_3 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_2, NULL);
+		int32_t L_4 = __this->____itemIndex;
+		CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* L_5 = (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B*)il2cpp_codegen_object_new(CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B_il2cpp_TypeInfo_var);
+		CharacterModel__ctor_m258CCAD552217B479E6A3DB73C455246C1E542CB(L_5, L_3, L_4, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/EntryPoint.cs:22>
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_6 = (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024*)il2cpp_codegen_object_new(CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024_il2cpp_TypeInfo_var);
+		CharacterViewModel__ctor_mD29579B22320E9D9B43ED36525FFFDA2FA996467(L_6, L_5, NULL);
+		V_0 = L_6;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/EntryPoint.cs:24>
+		CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* L_7 = __this->____characterView;
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_8 = V_0;
+		NullCheck(L_7);
+		CharacterView_BindViewModel_m328B435E1788598F2F240A6DB58E2FFDDD91D0CC(L_7, L_8, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/EntryPoint.cs:25>
+		CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* L_9 = __this->____characterView;
+		NullCheck(L_9);
+		CharacterView_Begin_m8D5BDDB88307BCC972F360890CC28611D2F8F3AC(L_9, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/EntryPoint.cs:26>
+		return;
+	}
+}
+// Method Definition Index: 86434
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EntryPoint__ctor_m960401F1350F37435D403AF9E4BB7C58EDA89EA6 (EntryPoint_t63FDCBCD581B28FF64B2958AF4809A844A52143C* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86436
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_add_OnItemEquipped_m2074F3A0822BA81BE8E9CE87F4BF1F64891DE57F (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___OnItemEquipped;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___OnItemEquipped);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86437
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_remove_OnItemEquipped_m7F471CC42584F682336228BFF5AD76F7F897C439 (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___OnItemEquipped;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___OnItemEquipped);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86438
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel__ctor_m258CCAD552217B479E6A3DB73C455246C1E542CB (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_character, int32_t ___1_itemIndex, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:17>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:19>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_character;
+		__this->____character = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____character), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:20>
+		int32_t L_1 = ___1_itemIndex;
+		__this->____itemIndex = L_1;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:21>
+		return;
+	}
+}
+// Method Definition Index: 86439
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_EquipsTheItem_m275BA8A65570713DCD4EED936791F964D65140D0 (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_TryGetComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m505342760374F6A1C8B06DA558E592B90512F50C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UltimateCharacterLocomotion_GetAbility_TisEquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520_mB3ED882E1215F8B6A1819CAE7B9242901F576353_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* V_0 = NULL;
+	EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B4_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B3_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:25>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->____character;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = GameObject_TryGetComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m505342760374F6A1C8B06DA558E592B90512F50C(L_0, (&V_0), GameObject_TryGetComponent_TisUltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014_m505342760374F6A1C8B06DA558E592B90512F50C_RuntimeMethod_var);
+		if (!L_1)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:27>
+		UltimateCharacterLocomotion_t18BD7656C0E8B7424AF3997C0706D2356391A014* L_2 = V_0;
+		NullCheck(L_2);
+		EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* L_3;
+		L_3 = UltimateCharacterLocomotion_GetAbility_TisEquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520_mB3ED882E1215F8B6A1819CAE7B9242901F576353(L_2, UltimateCharacterLocomotion_GetAbility_TisEquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520_mB3ED882E1215F8B6A1819CAE7B9242901F576353_RuntimeMethod_var);
+		V_1 = L_3;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:28>
+		EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* L_4 = V_1;
+		if (!L_4)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:30>
+		EquipUnequip_t51481230279EBEF1F78B8F9DFFA8C17278ACF520* L_5 = V_1;
+		int32_t L_6 = __this->____itemIndex;
+		NullCheck(L_5);
+		EquipUnequip_StartEquipUnequip_m396CA45CCC2FA1034E9C47068102ECE841AE5A71(L_5, L_6, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:31>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = __this->___OnItemEquipped;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8 = L_7;
+		if (L_8)
+		{
+			G_B4_0 = L_8;
+			goto IL_0030;
+		}
+		G_B3_0 = L_8;
+	}
+	{
+		return;
+	}
+
+IL_0030:
+	{
+		NullCheck(G_B4_0);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B4_0, NULL);
+	}
+
+IL_0035:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:34>
+		return;
+	}
+}
+// Method Definition Index: 86440
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterModel_Diagnostics_mDDA07FDF81E173CEE62FF0FA67FC844BF92E1DA0 (CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameObject_GetComponent_TisInventory_tD05CE35CC9D8962E1DA6D31137DF6417140A210E_m9550E2082073A9B68F75E4210C72092309AB100D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ItemExtensions_GetItemAction_TisShootableWeapon_tA93FADF493009D70C2172BCEFA5CD141D1BD0093_m2ADB4432A55A1D24E731E8B173D8BD35301A35C0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0923E4397DD5302AA05A36624A7FD020B2C0E750);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral315533B2C12292E3618C5E1F7BE000E29CB9E12F);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral636910D522886F84BB3B8B72CEEE4639847BBD14);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7AE7F9D1C088E9A4A687F094C4ADD151904EAD7A);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8333A7C755C692EC6F0544EFDF7BC28C3C841708);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFBC1FBDF3F91C0637B6624C6C526B3718C7E46A2);
+		s_Il2CppMethodInitialized = true;
+	}
+	Item_t9882A9E06B3107905063DD86AC6F7022263C6207* V_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:38>
+		bool L_0;
+		L_0 = Input_GetButton_m2F217DAE69DB3D1324FB848B3C9C84F19A80989E(_stringLiteralFBC1FBDF3F91C0637B6624C6C526B3718C7E46A2, NULL);
+		if (!L_0)
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:40>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral7AE7F9D1C088E9A4A687F094C4ADD151904EAD7A, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:41>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->____character;
+		NullCheck(L_1);
+		Inventory_tD05CE35CC9D8962E1DA6D31137DF6417140A210E* L_2;
+		L_2 = GameObject_GetComponent_TisInventory_tD05CE35CC9D8962E1DA6D31137DF6417140A210E_m9550E2082073A9B68F75E4210C72092309AB100D(L_1, GameObject_GetComponent_TisInventory_tD05CE35CC9D8962E1DA6D31137DF6417140A210E_m9550E2082073A9B68F75E4210C72092309AB100D_RuntimeMethod_var);
+		NullCheck(L_2);
+		Item_t9882A9E06B3107905063DD86AC6F7022263C6207* L_3;
+		L_3 = InventoryBase_GetActiveItem_m2D41C19C235DF9D51C844D9915C3020B84D554BE(L_2, 0, NULL);
+		V_0 = L_3;
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:43>
+		Item_t9882A9E06B3107905063DD86AC6F7022263C6207* L_4 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_006a;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:45>
+		Item_t9882A9E06B3107905063DD86AC6F7022263C6207* L_6 = V_0;
+		NullCheck(L_6);
+		String_t* L_7;
+		L_7 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_6, NULL);
+		String_t* L_8;
+		L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral636910D522886F84BB3B8B72CEEE4639847BBD14, L_7, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_8, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:46>
+		Item_t9882A9E06B3107905063DD86AC6F7022263C6207* L_9 = V_0;
+		ShootableWeapon_tA93FADF493009D70C2172BCEFA5CD141D1BD0093* L_10;
+		L_10 = ItemExtensions_GetItemAction_TisShootableWeapon_tA93FADF493009D70C2172BCEFA5CD141D1BD0093_m2ADB4432A55A1D24E731E8B173D8BD35301A35C0(L_9, ItemExtensions_GetItemAction_TisShootableWeapon_tA93FADF493009D70C2172BCEFA5CD141D1BD0093_m2ADB4432A55A1D24E731E8B173D8BD35301A35C0_RuntimeMethod_var);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:47>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_11;
+		L_11 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_10, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_11)
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:50>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral0923E4397DD5302AA05A36624A7FD020B2C0E750, NULL);
+		return;
+	}
+
+IL_005f:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:53>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral315533B2C12292E3618C5E1F7BE000E29CB9E12F, NULL);
+		return;
+	}
+
+IL_006a:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:56>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral8333A7C755C692EC6F0544EFDF7BC28C3C841708, NULL);
+	}
+
+IL_0074:
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterModel.cs:58>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86441
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterView_BindViewModel_m328B435E1788598F2F240A6DB58E2FFDDD91D0CC (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* ___0_viewModel, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CharacterView_HandleEquippedItem_m35CF290B5E02019EAE7E2E6F4D48BAFCD1D7B026_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:11>
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_0 = ___0_viewModel;
+		__this->____viewModel = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____viewModel), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:12>
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_1 = __this->____viewModel;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_2, __this, (intptr_t)((void*)CharacterView_HandleEquippedItem_m35CF290B5E02019EAE7E2E6F4D48BAFCD1D7B026_RuntimeMethod_var), NULL);
+		NullCheck(L_1);
+		CharacterViewModel_add_OnItemEquipped_mBA7122400A0780BEDF1E6C14889A77C0EE7D7C79(L_1, L_2, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:13>
+		return;
+	}
+}
+// Method Definition Index: 86442
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterView_Begin_m8D5BDDB88307BCC972F360890CC28611D2F8F3AC (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:17>
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_0 = __this->____viewModel;
+		NullCheck(L_0);
+		CharacterViewModel_EquipsItem_mA560B1F8FBA5B7B1CB8A4DA0482AD38AB5FCF9BE(L_0, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:18>
+		return;
+	}
+}
+// Method Definition Index: 86443
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterView_HandleEquippedItem_m35CF290B5E02019EAE7E2E6F4D48BAFCD1D7B026 (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral65B1BF62952C12DFE6409ED28C9541815C54A4B5);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:22>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral65B1BF62952C12DFE6409ED28C9541815C54A4B5, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:23>
+		return;
+	}
+}
+// Method Definition Index: 86444
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterView_Update_m312C42CE5CD0E91C1E32B593694D8354D6278277 (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, const RuntimeMethod* method) 
+{
+	CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* G_B2_0 = NULL;
+	CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* G_B1_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterView.cs:25>
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_0 = __this->____viewModel;
+		CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000b;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		return;
+	}
+
+IL_000b:
+	{
+		NullCheck(G_B2_0);
+		CharacterViewModel_Diagnostics_m86CE8AABF8B011B5329B7FFB9B4CBBB5D63668B1(G_B2_0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 86445
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterView__ctor_mB356E9851459869C1A819F1242E2E933C9FC24CE (CharacterView_tC214D294928D7E4611C4205DE6CC764A4F80D6DB* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 86446
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_add_OnItemEquipped_mBA7122400A0780BEDF1E6C14889A77C0EE7D7C79 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___OnItemEquipped;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Combine_m1F725AEF318BE6F0426863490691A6F4606E7D00(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___OnItemEquipped);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86447
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_remove_OnItemEquipped_mB89D9DE587B7AE320C7F12DC71C484E68BA73C11 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_1 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_2 = NULL;
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___OnItemEquipped;
+		V_0 = L_0;
+	}
+
+IL_0007:
+	{
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
+		V_1 = L_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_3 = ___0_value;
+		Delegate_t* L_4;
+		L_4 = Delegate_Remove_m8B7DD5661308FA972E23CA1CC3FC9CEB355504E3(L_2, L_3, NULL);
+		V_2 = ((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_4, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var));
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07** L_5 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07**)(&__this->___OnItemEquipped);
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = V_2;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_7 = V_1;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8;
+		L_8 = InterlockedCompareExchangeImpl<Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*>(L_5, L_6, L_7);
+		V_0 = L_8;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_9 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_10 = V_1;
+		if ((!(((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_9) == ((RuntimeObject*)(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)L_10))))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		return;
+	}
+}
+// Method Definition Index: 86448
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel__ctor_mD29579B22320E9D9B43ED36525FFFDA2FA996467 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* ___0_model, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CharacterViewModel_HandleEquippedItem_mEE7CD7E6CFA38C5CDAC07CA11FD68B5AF56EC61F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:11>
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:13>
+		CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* L_0 = ___0_model;
+		__this->____model = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____model), (void*)L_0);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:14>
+		CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* L_1 = __this->____model;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_2, __this, (intptr_t)((void*)CharacterViewModel_HandleEquippedItem_mEE7CD7E6CFA38C5CDAC07CA11FD68B5AF56EC61F_RuntimeMethod_var), NULL);
+		NullCheck(L_1);
+		CharacterModel_add_OnItemEquipped_m2074F3A0822BA81BE8E9CE87F4BF1F64891DE57F(L_1, L_2, NULL);
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:15>
+		return;
+	}
+}
+// Method Definition Index: 86449
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_HandleEquippedItem_mEE7CD7E6CFA38C5CDAC07CA11FD68B5AF56EC61F (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, const RuntimeMethod* method) 
+{
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B2_0 = NULL;
+	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* G_B1_0 = NULL;
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:17>
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = __this->___OnItemEquipped;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			goto IL_000b;
+		}
+		G_B1_0 = L_1;
+	}
+	{
+		return;
+	}
+
+IL_000b:
+	{
+		NullCheck(G_B2_0);
+		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(G_B2_0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 86450
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_EquipsItem_mA560B1F8FBA5B7B1CB8A4DA0482AD38AB5FCF9BE (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:19>
+		CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* L_0 = __this->____model;
+		NullCheck(L_0);
+		CharacterModel_EquipsTheItem_m275BA8A65570713DCD4EED936791F964D65140D0(L_0, NULL);
+		return;
+	}
+}
+// Method Definition Index: 86451
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterViewModel_Diagnostics_m86CE8AABF8B011B5329B7FFB9B4CBBB5D63668B1 (CharacterViewModel_t502D6EB4BBE4273715E23986D648F7F97681E024* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:D:/Unity/Projects/Test Shooter Task (git)/Assets/_INTERNAL/Scripts/Player/CharacterViewModel.cs:21>
+		CharacterModel_tDEBC1A237AEE7AF926DF9475338B162F99F6D26B* L_0 = __this->____model;
+		NullCheck(L_0);
+		CharacterModel_Diagnostics_mDDA07FDF81E173CEE62FF0FA67FC844BF92E1DA0(L_0, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 607
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
+}

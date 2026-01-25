@@ -17,5 +17,7 @@ namespace Scripts.Player
         private void HandleEquippedItem() => OnItemEquipped?.Invoke();
 
         public void EquipsItem() => _model.EquipsTheItem();
+
+        public void Diagnostics() => _model.Diagnostics();
     }
 }
